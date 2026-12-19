@@ -15,3 +15,8 @@ src/store/        저장소 어댑터: 게스트=IndexedDB, 2단계 회원=서�
 tests/            vitest
 
 콘텐츠 원본은 ../content (Python). `python3 build_pack.py` 후 packs/core-1.json 을 src/content/packs 로 복사.
+
+AI 음성: public/audio (w/ 단어, s/ 예문), 목록은 src/content/audio-index.json.
+만들기: content/gen_audio.py <팩.json> app/public/audio app/src/content/audio-index.json
+(Kokoro 모델 kokoro-v1.0.onnx, voices-v1.0.bin 이 현재 폴더에 있어야 함. 목소리 af_heart. 이미 있는 파일은 건너뜀)
+음성 파일이 없는 문장은 브라우저 음성 합성으로 읽는다.

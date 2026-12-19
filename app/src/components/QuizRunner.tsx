@@ -8,7 +8,7 @@ import { SETTINGS } from "@/config/settings";
 import type { Mode } from "@/engine/attempt";
 import { createSession } from "@/engine/session";
 import { getStore } from "@/store";
-import { speak } from "@/lib/speak";
+import { speak, preload } from "@/lib/speak";
 import { sfx } from "@/lib/sfx";
 import { Icon } from "./Icon";
 
@@ -39,6 +39,8 @@ export function QuizRunner({ cards, mode, variant = "normal", timerSec: fixedSec
   const wrong = useRef<QuestionCard[]>([]);
   const started = useRef(Date.now());
   const card = cards[i];
+
+  useEffect(() => { preload(cards.flatMap((c) => (c.audio ? [c.audio] : []))); }, [cards]);
 
   // 새 카드: 시간 재기 시작, 소리 문제면 자동 재생
   useEffect(() => {

@@ -2,13 +2,14 @@
 // 카드 수집: 단어 카드를 한 장씩 넘기며 소리·발음기호·뜻·예문을 익힌다.
 import { useEffect, useState } from "react";
 import type { Word } from "@/content/types";
-import { speak } from "@/lib/speak";
+import { speak, preload } from "@/lib/speak";
 import { Icon } from "./Icon";
 
 export function WordCards({ words, onDone }: { words: Word[]; onDone: () => void }) {
   const [i, setI] = useState(0);
   const [flip, setFlip] = useState(false);
   const w = words[i];
+  useEffect(() => { preload(words.flatMap((x) => [x.word, x.example])); }, [words]);
   useEffect(() => { setFlip(false); const t = setTimeout(() => speak(w.word), 200); return () => clearTimeout(t); }, [w]);
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 14, flex: 1 }}>

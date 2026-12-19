@@ -13,12 +13,17 @@ import { Header } from "@/components/Header";
 import { LessonCards, type Lesson } from "@/components/LessonCards";
 import { QuizRunner, type RunResult } from "@/components/QuizRunner";
 import { Result } from "@/components/Result";
+import { Locked } from "@/components/Locked";
+import { useMe, soundTrainingLocked } from "@/lib/me";
+import { useStudyTime } from "@/lib/studyTime";
 
 export default function TemplePage() {
   const { no } = useParams<{ no: string }>();
   const trials = ipaTrials();
   const t = trials.find((x) => x.no === Number(no));
   const { profile, finishRun } = useProfile();
+  const { me } = useMe();
+  useStudyTime("temple", t?.id);
   const [phase, setPhase] = useState<"learn" | "quiz" | "done">("learn");
   const [seed, setSeed] = useState(() => Date.now() % 10000);
   const [res, setRes] = useState<{ r: RunResult; xp: number; st: number } | null>(null);
@@ -35,6 +40,7 @@ export default function TemplePage() {
 
   if (!t) return <div className="page">수련을 찾을 수 없어요. <Link href="/map">지도로</Link></div>;
   if (!profile) return null;
+  if (soundTrainingLocked(me)) return <div className="page full"><Header sub="소리의 신전" title={t.rune_title} color="var(--orange)" back="/map" /><Locked /></div>;
   const next = trials[trials.indexOf(t) + 1];
   return (
     <div className="page full">

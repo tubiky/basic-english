@@ -12,6 +12,7 @@ import { Nav } from "@/components/Nav";
 import { Icon } from "@/components/Icon";
 import { Monster } from "@/components/QuizRunner";
 import { InstallCard } from "@/components/InstallCard";
+import { useMe, probeAvailable, soundTrainingLocked } from "@/lib/me";
 
 function nextOf<T extends { id: string }>(list: T[], stars: Record<string, number>) {
   const ids = list.map((x) => x.id);
@@ -20,6 +21,7 @@ function nextOf<T extends { id: string }>(list: T[], stars: Record<string, numbe
 
 export default function Home() {
   const { profile } = useProfile();
+  const { me } = useMe();
   const [due, setDue] = useState(0);
   const [mastered, setMastered] = useState(0);
   useEffect(() => {
@@ -54,6 +56,14 @@ export default function Home() {
             <div style={{ fontSize: 15, fontWeight: 900, color: "var(--orange)" }}>{profile.streak.count}일</div>
           </div>
         </div>
+
+        {probeAvailable(me) && (
+          <Link href="/probe" className="row" style={{ gap: 14, padding: 16, borderRadius: 18, background: "#3A3018", border: "1px solid var(--gold)" }}>
+            <Icon name="star" size={34} color="var(--gold)" />
+            <div className="grow"><div className="small" style={{ color: "#F5D27A" }}>발음 연구</div><div className="title" style={{ fontSize: 20 }}>발음 검사를 봐 주세요</div></div>
+            <span className="btn">시작</span>
+          </Link>
+        )}
 
         <Link href="/review" className="row" style={{ gap: 14, padding: 16, borderRadius: 18, background: "#3A1F3B", border: "1px solid #6B3466" }}>
           <Monster />
@@ -95,7 +105,7 @@ export default function Home() {
           </Link>
         </div>
 
-        <div className="grid2">
+        {!soundTrainingLocked(me) && <div className="grid2">
           <Link href={`/phonics/${ph.no}`} style={{ padding: 14, borderRadius: 18, background: "#1C1830", border: "1px solid #4A3A78", display: "flex", flexDirection: "column", gap: 6 }}>
             <Icon name="sound" size={28} color="#B38CFF" />
             <div className="small" style={{ color: "#CDB8FF" }}>파닉스 · {ph.no}</div>
@@ -106,7 +116,7 @@ export default function Home() {
             <div className="small" style={{ color: "#F3B79E" }}>소리의 신전 · 수련 {trial.no}</div>
             <div style={{ fontWeight: 900, fontSize: 16 }}>{trial.title}</div>
           </Link>
-        </div>
+        </div>}
 
         <Link href="/dex" className="card row" style={{ gap: 14 }}>
           <div style={{ width: 52, height: 52, borderRadius: "50%", border: "4px solid var(--gold)", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 900, fontSize: 13, color: "var(--gold)" }}>{Math.round((mastered / totalWords) * 100)}%</div>

@@ -12,12 +12,14 @@ import { Header } from "@/components/Header";
 import { LessonCards } from "@/components/LessonCards";
 import { QuizRunner, type RunResult } from "@/components/QuizRunner";
 import { Result } from "@/components/Result";
+import { useStudyTime } from "@/lib/studyTime";
 
 export default function DungeonPage() {
   const { id } = useParams<{ id: string }>();
   const units = grammarUnits();
   const unit = units.find((u) => u.id === id);
   const { profile, finishRun } = useProfile();
+  useStudyTime("dungeon", unit?.id);
   const [phase, setPhase] = useState<"learn" | "quiz" | "done">("learn");
   const [seed, setSeed] = useState(1);
   const [res, setRes] = useState<{ r: RunResult; xp: number } | null>(null);

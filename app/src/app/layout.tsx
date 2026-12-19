@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { ProfileProvider } from "@/lib/profile";
+import { MeProvider } from "@/lib/me";
 import { RegisterSW } from "@/components/RegisterSW";
 
 export const metadata: Metadata = {
@@ -23,7 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
       </head>
       <body suppressHydrationWarning>
-        <div className="app"><ProfileProvider>{children}</ProfileProvider></div>
+        <div className="app"><MeProvider><ProfileProvider>{children}</ProfileProvider></MeProvider></div>
         <RegisterSW />
       </body>
     </html>

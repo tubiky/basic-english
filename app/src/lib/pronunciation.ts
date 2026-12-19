@@ -9,7 +9,7 @@ export type PronScore = {
 };
 
 /** 녹음(webm/mp4)을 Azure 가 받는 16kHz 모노 WAV 로 바꾼다 */
-async function toWav16k(blob: Blob): Promise<Blob> {
+export async function toWav16k(blob: Blob): Promise<Blob> {
   const ctx = new AudioContext();
   const decoded = await ctx.decodeAudioData(await blob.arrayBuffer());
   await ctx.close();
@@ -26,11 +26,11 @@ async function toWav16k(blob: Blob): Promise<Blob> {
   return new Blob([buf], { type: "audio/wav" });
 }
 
-export async function scorePronunciation(audio: Blob, word: string): Promise<PronScore | null> {
+export async function scorePronunciation(audio: Blob, word: string, target?: string): Promise<PronScore | null> {
   if (!isOn("pronunciationScore")) return null;
   try {
     const fd = new FormData();
-    fd.append("audio", await toWav16k(audio)); fd.append("word", word);
+    fd.append("audio", await toWav16k(audio)); fd.append("word", word); if (target) fd.append("target", target);
     const res = await fetch("/api/pronunciation", { method: "POST", body: fd });
     return res.ok ? ((await res.json()) as PronScore) : null;
   } catch { return null; }

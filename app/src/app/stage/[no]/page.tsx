@@ -17,6 +17,7 @@ import { MemoryMatch } from "@/components/MemoryMatch";
 import { Result } from "@/components/Result";
 import { Stars } from "@/components/Stars";
 import { Icon } from "@/components/Icon";
+import { useStudyTime } from "@/lib/studyTime";
 
 const STEPS = [
   { key: "cards", name: "카드 수집", desc: "소리·발음기호·뜻·예문 익히기" },
@@ -32,6 +33,7 @@ export default function StagePage() {
   const sets = vocabSets();
   const set = sets.find((s) => s.no === Number(no));
   const { profile, finishRun } = useProfile();
+  useStudyTime("stage", set?.id);
   const [step, setStep] = useState<number | null>(null);
   const [seed, setSeed] = useState(() => Date.now() % 100000);
   const [result, setResult] = useState<{ step: number; r?: RunResult; xp: number } | null>(null);

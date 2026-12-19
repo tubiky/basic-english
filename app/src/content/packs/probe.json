@@ -1,0 +1,873 @@
+{
+ "version": 1,
+ "voice_training": "af_heart",
+ "voice_perception": "am_michael",
+ "production": [
+  {
+   "id": "P-θ-think",
+   "word": "think",
+   "ipa": "[θíŋk]",
+   "target": "θ",
+   "trained": true
+  },
+  {
+   "id": "P-z-zoo",
+   "word": "zoo",
+   "ipa": "[zúː]",
+   "target": "z",
+   "trained": true
+  },
+  {
+   "id": "P-r-right",
+   "word": "right",
+   "ipa": "[ráit]",
+   "target": "r",
+   "trained": true
+  },
+  {
+   "id": "P-l-lake",
+   "word": "lake",
+   "ipa": "[léik]",
+   "target": "l",
+   "trained": false
+  },
+  {
+   "id": "P-ð-they",
+   "word": "they",
+   "ipa": "[ðéi]",
+   "target": "ð",
+   "trained": true
+  },
+  {
+   "id": "P-s-sand",
+   "word": "sand",
+   "ipa": "[sǽnd]",
+   "target": "s",
+   "trained": false
+  },
+  {
+   "id": "P-t-tall",
+   "word": "tall",
+   "ipa": "[tɔ́ːl]",
+   "target": "t",
+   "trained": false
+  },
+  {
+   "id": "P-t-toy",
+   "word": "toy",
+   "ipa": "[tɔ́i]",
+   "target": "t",
+   "trained": false
+  },
+  {
+   "id": "P-r-road",
+   "word": "road",
+   "ipa": "[róud]",
+   "target": "r",
+   "trained": false
+  },
+  {
+   "id": "P-d-deep",
+   "word": "deep",
+   "ipa": "[díːp]",
+   "target": "d",
+   "trained": false
+  },
+  {
+   "id": "P-l-light",
+   "word": "light",
+   "ipa": "[láit]",
+   "target": "l",
+   "trained": true
+  },
+  {
+   "id": "P-l-long",
+   "word": "long",
+   "ipa": "[lɔ́ːŋ]",
+   "target": "l",
+   "trained": true
+  },
+  {
+   "id": "P-t-town",
+   "word": "town",
+   "ipa": "[táun]",
+   "target": "t",
+   "trained": true
+  },
+  {
+   "id": "P-p-pink",
+   "word": "pink",
+   "ipa": "[píŋk]",
+   "target": "p",
+   "trained": false
+  },
+  {
+   "id": "P-θ-thin",
+   "word": "thin",
+   "ipa": "[θín]",
+   "target": "θ",
+   "trained": false
+  },
+  {
+   "id": "P-s-sick",
+   "word": "sick",
+   "ipa": "[sík]",
+   "target": "s",
+   "trained": true
+  },
+  {
+   "id": "P-v-visit",
+   "word": "visit",
+   "ipa": "[vízit]",
+   "target": "v",
+   "trained": false
+  },
+  {
+   "id": "P-f-fan",
+   "word": "fan",
+   "ipa": "[fǽn]",
+   "target": "f",
+   "trained": true
+  },
+  {
+   "id": "P-l-lemon",
+   "word": "lemon",
+   "ipa": "[lémən]",
+   "target": "l",
+   "trained": false
+  },
+  {
+   "id": "P-s-soap",
+   "word": "soap",
+   "ipa": "[sóup]",
+   "target": "s",
+   "trained": false
+  },
+  {
+   "id": "P-t-try",
+   "word": "try",
+   "ipa": "[trái]",
+   "target": "t",
+   "trained": true
+  },
+  {
+   "id": "P-b-best",
+   "word": "best",
+   "ipa": "[bést]",
+   "target": "b",
+   "trained": true
+  },
+  {
+   "id": "P-v-voice",
+   "word": "voice",
+   "ipa": "[vɔ́is]",
+   "target": "v",
+   "trained": false
+  },
+  {
+   "id": "P-p-pot",
+   "word": "pot",
+   "ipa": "[pɑ́t]",
+   "target": "p",
+   "trained": false
+  },
+  {
+   "id": "P-b-boat",
+   "word": "boat",
+   "ipa": "[bóut]",
+   "target": "b",
+   "trained": true
+  },
+  {
+   "id": "P-v-very",
+   "word": "very",
+   "ipa": "[véri]",
+   "target": "v",
+   "trained": true
+  },
+  {
+   "id": "P-θ-thumb",
+   "word": "thumb",
+   "ipa": "[θʌ́m]",
+   "target": "θ",
+   "trained": false
+  },
+  {
+   "id": "P-θ-three",
+   "word": "three",
+   "ipa": "[θríː]",
+   "target": "θ",
+   "trained": true
+  },
+  {
+   "id": "P-r-rain",
+   "word": "rain",
+   "ipa": "[réin]",
+   "target": "r",
+   "trained": true
+  },
+  {
+   "id": "P-s-sink",
+   "word": "sink",
+   "ipa": "[síŋk]",
+   "target": "s",
+   "trained": true
+  },
+  {
+   "id": "P-p-pool",
+   "word": "pool",
+   "ipa": "[púːl]",
+   "target": "p",
+   "trained": true
+  },
+  {
+   "id": "P-r-rich",
+   "word": "rich",
+   "ipa": "[rítʃ]",
+   "target": "r",
+   "trained": false
+  },
+  {
+   "id": "P-ð-though",
+   "word": "though",
+   "ipa": "[ðóu]",
+   "target": "ð",
+   "trained": false
+  },
+  {
+   "id": "P-ð-then",
+   "word": "then",
+   "ipa": "[ðén]",
+   "target": "ð",
+   "trained": true
+  },
+  {
+   "id": "P-p-pan",
+   "word": "pan",
+   "ipa": "[pǽn]",
+   "target": "p",
+   "trained": true
+  },
+  {
+   "id": "P-ð-these",
+   "word": "these",
+   "ipa": "[ðíːz]",
+   "target": "ð",
+   "trained": false
+  },
+  {
+   "id": "P-z-jazz",
+   "word": "jazz",
+   "ipa": "[dʒǽz]",
+   "target": "z",
+   "trained": false
+  },
+  {
+   "id": "P-v-vote",
+   "word": "vote",
+   "ipa": "[vóut]",
+   "target": "v",
+   "trained": true
+  },
+  {
+   "id": "P-b-belt",
+   "word": "belt",
+   "ipa": "[bélt]",
+   "target": "b",
+   "trained": false
+  },
+  {
+   "id": "P-f-fog",
+   "word": "fog",
+   "ipa": "[fɑ́g]",
+   "target": "f",
+   "trained": false
+  },
+  {
+   "id": "P-b-bowl",
+   "word": "bowl",
+   "ipa": "[bóul]",
+   "target": "b",
+   "trained": false
+  },
+  {
+   "id": "P-d-duck",
+   "word": "duck",
+   "ipa": "[dʌ́k]",
+   "target": "d",
+   "trained": false
+  },
+  {
+   "id": "P-z-zip",
+   "word": "zip",
+   "ipa": "[zíp]",
+   "target": "z",
+   "trained": true
+  },
+  {
+   "id": "P-d-down",
+   "word": "down",
+   "ipa": "[dáun]",
+   "target": "d",
+   "trained": true
+  },
+  {
+   "id": "P-d-dry",
+   "word": "dry",
+   "ipa": "[drái]",
+   "target": "d",
+   "trained": true
+  },
+  {
+   "id": "P-f-foot",
+   "word": "foot",
+   "ipa": "[fút]",
+   "target": "f",
+   "trained": false
+  },
+  {
+   "id": "P-z-zone",
+   "word": "zone",
+   "ipa": "[zóun]",
+   "target": "z",
+   "trained": false
+  },
+  {
+   "id": "P-f-fine",
+   "word": "fine",
+   "ipa": "[fáin]",
+   "target": "f",
+   "trained": true
+  }
+ ],
+ "perception": [
+  {
+   "id": "S-θ-s-thumb-sum-sum",
+   "contrast": "θ-s",
+   "a": "thumb",
+   "a_ipa": "[θʌ́m]",
+   "b": "sum",
+   "b_ipa": "[sʌ́m]",
+   "answer": "sum",
+   "target": "s",
+   "trained": false
+  },
+  {
+   "id": "S-ð-d-though-dough-though",
+   "contrast": "ð-d",
+   "a": "though",
+   "a_ipa": "[ðóu]",
+   "b": "dough",
+   "b_ipa": "[dóu]",
+   "answer": "though",
+   "target": "ð",
+   "trained": false
+  },
+  {
+   "id": "S-ð-d-they-day-day",
+   "contrast": "ð-d",
+   "a": "they",
+   "a_ipa": "[ðéi]",
+   "b": "day",
+   "b_ipa": "[déi]",
+   "answer": "day",
+   "target": "d",
+   "trained": true
+  },
+  {
+   "id": "S-s-z-fussy-fuzzy-fussy",
+   "contrast": "s-z",
+   "a": "fussy",
+   "a_ipa": "[fʌ́si]",
+   "b": "fuzzy",
+   "b_ipa": "[fʌ́zi]",
+   "answer": "fussy",
+   "target": "s",
+   "trained": false
+  },
+  {
+   "id": "S-s-z-seal-zeal-seal",
+   "contrast": "s-z",
+   "a": "seal",
+   "a_ipa": "[síːl]",
+   "b": "zeal",
+   "b_ipa": "[zíːl]",
+   "answer": "seal",
+   "target": "s",
+   "trained": false
+  },
+  {
+   "id": "S-ð-d-though-dough-dough",
+   "contrast": "ð-d",
+   "a": "though",
+   "a_ipa": "[ðóu]",
+   "b": "dough",
+   "b_ipa": "[dóu]",
+   "answer": "dough",
+   "target": "d",
+   "trained": false
+  },
+  {
+   "id": "S-d-t-dime-time-time",
+   "contrast": "d-t",
+   "a": "dime",
+   "a_ipa": "[dáim]",
+   "b": "time",
+   "b_ipa": "[táim]",
+   "answer": "time",
+   "target": "t",
+   "trained": true
+  },
+  {
+   "id": "S-l-r-late-rate-rate",
+   "contrast": "l-r",
+   "a": "late",
+   "a_ipa": "[léit]",
+   "b": "rate",
+   "b_ipa": "[réit]",
+   "answer": "rate",
+   "target": "r",
+   "trained": false
+  },
+  {
+   "id": "S-b-v-bat-vat-bat",
+   "contrast": "b-v",
+   "a": "bat",
+   "a_ipa": "[bǽt]",
+   "b": "vat",
+   "b_ipa": "[vǽt]",
+   "answer": "bat",
+   "target": "b",
+   "trained": false
+  },
+  {
+   "id": "S-b-v-berry-very-very",
+   "contrast": "b-v",
+   "a": "berry",
+   "a_ipa": "[béri]",
+   "b": "very",
+   "b_ipa": "[véri]",
+   "answer": "very",
+   "target": "v",
+   "trained": true
+  },
+  {
+   "id": "S-f-p-fat-pat-pat",
+   "contrast": "f-p",
+   "a": "fat",
+   "a_ipa": "[fǽt]",
+   "b": "pat",
+   "b_ipa": "[pǽt]",
+   "answer": "pat",
+   "target": "p",
+   "trained": false
+  },
+  {
+   "id": "S-d-t-dart-tart-tart",
+   "contrast": "d-t",
+   "a": "dart",
+   "a_ipa": "[dɑ́ːrt]",
+   "b": "tart",
+   "b_ipa": "[tɑ́ːrt]",
+   "answer": "tart",
+   "target": "t",
+   "trained": false
+  },
+  {
+   "id": "S-d-t-dart-tart-dart",
+   "contrast": "d-t",
+   "a": "dart",
+   "a_ipa": "[dɑ́ːrt]",
+   "b": "tart",
+   "b_ipa": "[tɑ́ːrt]",
+   "answer": "dart",
+   "target": "d",
+   "trained": false
+  },
+  {
+   "id": "S-ð-d-breathe-breed-breathe",
+   "contrast": "ð-d",
+   "a": "breathe",
+   "a_ipa": "[bríːð]",
+   "b": "breed",
+   "b_ipa": "[bríːd]",
+   "answer": "breathe",
+   "target": "ð",
+   "trained": false
+  },
+  {
+   "id": "S-b-v-bolt-volt-volt",
+   "contrast": "b-v",
+   "a": "bolt",
+   "a_ipa": "[bóult]",
+   "b": "volt",
+   "b_ipa": "[vóult]",
+   "answer": "volt",
+   "target": "v",
+   "trained": false
+  },
+  {
+   "id": "S-f-p-fact-pact-fact",
+   "contrast": "f-p",
+   "a": "fact",
+   "a_ipa": "[fǽkt]",
+   "b": "pact",
+   "b_ipa": "[pǽkt]",
+   "answer": "fact",
+   "target": "f",
+   "trained": false
+  },
+  {
+   "id": "S-θ-s-think-sink-think",
+   "contrast": "θ-s",
+   "a": "think",
+   "a_ipa": "[θíŋk]",
+   "b": "sink",
+   "b_ipa": "[síŋk]",
+   "answer": "think",
+   "target": "θ",
+   "trained": true
+  },
+  {
+   "id": "S-f-v-fan-van-van",
+   "contrast": "f-v",
+   "a": "fan",
+   "a_ipa": "[fǽn]",
+   "b": "van",
+   "b_ipa": "[vǽn]",
+   "answer": "van",
+   "target": "v",
+   "trained": true
+  },
+  {
+   "id": "S-s-z-sip-zip-sip",
+   "contrast": "s-z",
+   "a": "sip",
+   "a_ipa": "[síp]",
+   "b": "zip",
+   "b_ipa": "[zíp]",
+   "answer": "sip",
+   "target": "s",
+   "trained": true
+  },
+  {
+   "id": "S-b-v-bat-vat-vat",
+   "contrast": "b-v",
+   "a": "bat",
+   "a_ipa": "[bǽt]",
+   "b": "vat",
+   "b_ipa": "[vǽt]",
+   "answer": "vat",
+   "target": "v",
+   "trained": false
+  },
+  {
+   "id": "S-s-z-seal-zeal-zeal",
+   "contrast": "s-z",
+   "a": "seal",
+   "a_ipa": "[síːl]",
+   "b": "zeal",
+   "b_ipa": "[zíːl]",
+   "answer": "zeal",
+   "target": "z",
+   "trained": false
+  },
+  {
+   "id": "S-ð-d-they-day-they",
+   "contrast": "ð-d",
+   "a": "they",
+   "a_ipa": "[ðéi]",
+   "b": "day",
+   "b_ipa": "[déi]",
+   "answer": "they",
+   "target": "ð",
+   "trained": true
+  },
+  {
+   "id": "S-b-v-berry-very-berry",
+   "contrast": "b-v",
+   "a": "berry",
+   "a_ipa": "[béri]",
+   "b": "very",
+   "b_ipa": "[véri]",
+   "answer": "berry",
+   "target": "b",
+   "trained": true
+  },
+  {
+   "id": "S-s-z-sip-zip-zip",
+   "contrast": "s-z",
+   "a": "sip",
+   "a_ipa": "[síp]",
+   "b": "zip",
+   "b_ipa": "[zíp]",
+   "answer": "zip",
+   "target": "z",
+   "trained": true
+  },
+  {
+   "id": "S-l-r-light-right-right",
+   "contrast": "l-r",
+   "a": "light",
+   "a_ipa": "[láit]",
+   "b": "right",
+   "b_ipa": "[ráit]",
+   "answer": "right",
+   "target": "r",
+   "trained": true
+  },
+  {
+   "id": "S-θ-s-theme-seem-theme",
+   "contrast": "θ-s",
+   "a": "theme",
+   "a_ipa": "[θíːm]",
+   "b": "seem",
+   "b_ipa": "[síːm]",
+   "answer": "theme",
+   "target": "θ",
+   "trained": false
+  },
+  {
+   "id": "S-f-p-fan-pan-pan",
+   "contrast": "f-p",
+   "a": "fan",
+   "a_ipa": "[fǽn]",
+   "b": "pan",
+   "b_ipa": "[pǽn]",
+   "answer": "pan",
+   "target": "p",
+   "trained": true
+  },
+  {
+   "id": "S-θ-s-think-sink-sink",
+   "contrast": "θ-s",
+   "a": "think",
+   "a_ipa": "[θíŋk]",
+   "b": "sink",
+   "b_ipa": "[síŋk]",
+   "answer": "sink",
+   "target": "s",
+   "trained": true
+  },
+  {
+   "id": "S-f-p-fan-pan-fan",
+   "contrast": "f-p",
+   "a": "fan",
+   "a_ipa": "[fǽn]",
+   "b": "pan",
+   "b_ipa": "[pǽn]",
+   "answer": "fan",
+   "target": "f",
+   "trained": true
+  },
+  {
+   "id": "S-f-v-proof-prove-prove",
+   "contrast": "f-v",
+   "a": "proof",
+   "a_ipa": "[prúːf]",
+   "b": "prove",
+   "b_ipa": "[prúːv]",
+   "answer": "prove",
+   "target": "v",
+   "trained": false
+  },
+  {
+   "id": "S-d-t-dime-time-dime",
+   "contrast": "d-t",
+   "a": "dime",
+   "a_ipa": "[dáim]",
+   "b": "time",
+   "b_ipa": "[táim]",
+   "answer": "dime",
+   "target": "d",
+   "trained": true
+  },
+  {
+   "id": "S-l-r-late-rate-late",
+   "contrast": "l-r",
+   "a": "late",
+   "a_ipa": "[léit]",
+   "b": "rate",
+   "b_ipa": "[réit]",
+   "answer": "late",
+   "target": "l",
+   "trained": false
+  },
+  {
+   "id": "S-l-r-lid-rid-lid",
+   "contrast": "l-r",
+   "a": "lid",
+   "a_ipa": "[líd]",
+   "b": "rid",
+   "b_ipa": "[ríd]",
+   "answer": "lid",
+   "target": "l",
+   "trained": false
+  },
+  {
+   "id": "S-d-t-code-coat-code",
+   "contrast": "d-t",
+   "a": "code",
+   "a_ipa": "[kóud]",
+   "b": "coat",
+   "b_ipa": "[kóut]",
+   "answer": "code",
+   "target": "d",
+   "trained": false
+  },
+  {
+   "id": "S-f-v-proof-prove-proof",
+   "contrast": "f-v",
+   "a": "proof",
+   "a_ipa": "[prúːf]",
+   "b": "prove",
+   "b_ipa": "[prúːv]",
+   "answer": "proof",
+   "target": "f",
+   "trained": false
+  },
+  {
+   "id": "S-b-v-bolt-volt-bolt",
+   "contrast": "b-v",
+   "a": "bolt",
+   "a_ipa": "[bóult]",
+   "b": "volt",
+   "b_ipa": "[vóult]",
+   "answer": "bolt",
+   "target": "b",
+   "trained": false
+  },
+  {
+   "id": "S-l-r-light-right-light",
+   "contrast": "l-r",
+   "a": "light",
+   "a_ipa": "[láit]",
+   "b": "right",
+   "b_ipa": "[ráit]",
+   "answer": "light",
+   "target": "l",
+   "trained": true
+  },
+  {
+   "id": "S-d-t-code-coat-coat",
+   "contrast": "d-t",
+   "a": "code",
+   "a_ipa": "[kóud]",
+   "b": "coat",
+   "b_ipa": "[kóut]",
+   "answer": "coat",
+   "target": "t",
+   "trained": false
+  },
+  {
+   "id": "S-θ-s-theme-seem-seem",
+   "contrast": "θ-s",
+   "a": "theme",
+   "a_ipa": "[θíːm]",
+   "b": "seem",
+   "b_ipa": "[síːm]",
+   "answer": "seem",
+   "target": "s",
+   "trained": false
+  },
+  {
+   "id": "S-f-v-fault-vault-fault",
+   "contrast": "f-v",
+   "a": "fault",
+   "a_ipa": "[fɔ́ːlt]",
+   "b": "vault",
+   "b_ipa": "[vɔ́ːlt]",
+   "answer": "fault",
+   "target": "f",
+   "trained": false
+  },
+  {
+   "id": "S-f-p-fat-pat-fat",
+   "contrast": "f-p",
+   "a": "fat",
+   "a_ipa": "[fǽt]",
+   "b": "pat",
+   "b_ipa": "[pǽt]",
+   "answer": "fat",
+   "target": "f",
+   "trained": false
+  },
+  {
+   "id": "S-f-v-fan-van-fan",
+   "contrast": "f-v",
+   "a": "fan",
+   "a_ipa": "[fǽn]",
+   "b": "van",
+   "b_ipa": "[vǽn]",
+   "answer": "fan",
+   "target": "f",
+   "trained": true
+  },
+  {
+   "id": "S-θ-s-thumb-sum-thumb",
+   "contrast": "θ-s",
+   "a": "thumb",
+   "a_ipa": "[θʌ́m]",
+   "b": "sum",
+   "b_ipa": "[sʌ́m]",
+   "answer": "thumb",
+   "target": "θ",
+   "trained": false
+  },
+  {
+   "id": "S-f-p-fact-pact-pact",
+   "contrast": "f-p",
+   "a": "fact",
+   "a_ipa": "[fǽkt]",
+   "b": "pact",
+   "b_ipa": "[pǽkt]",
+   "answer": "pact",
+   "target": "p",
+   "trained": false
+  },
+  {
+   "id": "S-f-v-fault-vault-vault",
+   "contrast": "f-v",
+   "a": "fault",
+   "a_ipa": "[fɔ́ːlt]",
+   "b": "vault",
+   "b_ipa": "[vɔ́ːlt]",
+   "answer": "vault",
+   "target": "v",
+   "trained": false
+  },
+  {
+   "id": "S-s-z-fussy-fuzzy-fuzzy",
+   "contrast": "s-z",
+   "a": "fussy",
+   "a_ipa": "[fʌ́si]",
+   "b": "fuzzy",
+   "b_ipa": "[fʌ́zi]",
+   "answer": "fuzzy",
+   "target": "z",
+   "trained": false
+  },
+  {
+   "id": "S-l-r-lid-rid-rid",
+   "contrast": "l-r",
+   "a": "lid",
+   "a_ipa": "[líd]",
+   "b": "rid",
+   "b_ipa": "[ríd]",
+   "answer": "rid",
+   "target": "r",
+   "trained": false
+  },
+  {
+   "id": "S-ð-d-breathe-breed-breed",
+   "contrast": "ð-d",
+   "a": "breathe",
+   "a_ipa": "[bríːð]",
+   "b": "breed",
+   "b_ipa": "[bríːd]",
+   "answer": "breed",
+   "target": "d",
+   "trained": false
+  }
+ ]
+}

@@ -32,7 +32,7 @@ export function RecordPractice({ items, color, onDone }: { items: PracticeItem[]
       stopRef.current = null;
       setMine(got); setState("done"); setCount((c) => c + 1); sfx.right();
       new Audio(got.url).play().catch(() => {});
-      scorePronunciation(got.blob, it.word).then(setScore);
+      scorePronunciation(got.blob, it.word, it.target).then(setScore);
     } catch {
       setState("idle");
       setError("마이크를 쓸 수 없어요. 브라우저에서 마이크 권한을 허용해 주세요.");

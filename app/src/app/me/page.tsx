@@ -8,6 +8,7 @@ import { titleFor } from "@/config/settings";
 import { Nav } from "@/components/Nav";
 import { Icon } from "@/components/Icon";
 import { InstallCard } from "@/components/InstallCard";
+import { AccountCard } from "@/components/AccountCard";
 
 export default function Me() {
   const { profile, update } = useProfile();
@@ -20,10 +21,11 @@ export default function Me() {
     <>
       <div className="page">
         <div>
-          <div className="small muted">내 정보 · 게스트 모드</div>
+          <div className="small muted">내 정보</div>
           <h1 className="title" style={{ fontSize: 30, color: "var(--gold)" }}>{profile.nickname}</h1>
           <div className="muted">Lv.{lv.level} {titleFor(lv.level)}</div>
         </div>
+        <AccountCard />
         <InstallCard />
         <div className="grid2">
           <div className="card"><div className="small muted">총 XP</div><div style={{ fontSize: 22, fontWeight: 900 }}>{profile.xp}</div></div>
@@ -44,7 +46,7 @@ export default function Me() {
           <span className="chip" style={{ color: profile.sound ? "var(--green)" : "var(--dim)" }}>{profile.sound ? "켜짐" : "꺼짐"}</span>
         </button>
         <div className="card small muted" style={{ lineHeight: 1.7 }}>
-          게스트 모드의 학습 기록은 <b>이 기기의 이 브라우저에만</b> 저장돼요. 선생님께 학습 관리를 받으려면 회원 기능이 열린 뒤 가입하면 돼요.
+          게스트 모드의 학습 기록은 <b>이 기기의 이 브라우저에만</b> 저장돼요. 가입하면 계정에도 저장돼요.
         </div>
         {!confirm ? (
           <button className="btn ghost wide" onClick={() => setConfirm(true)}>기록 모두 지우기</button>

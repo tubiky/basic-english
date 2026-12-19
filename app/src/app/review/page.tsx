@@ -4,21 +4,31 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { getStore } from "@/store";
 import { reviewCards } from "@/lib/review";
+import { useMe, soundTrainingLocked } from "@/lib/me";
 import type { QuestionCard } from "@/engine/card";
 import { useProfile } from "@/lib/profile";
 import { Header } from "@/components/Header";
 import { QuizRunner, Monster, type RunResult } from "@/components/QuizRunner";
 import { Result } from "@/components/Result";
+import { useStudyTime } from "@/lib/studyTime";
 
 export default function ReviewPage() {
   const { finishRun } = useProfile();
+  useStudyTime("review");
+  const { me } = useMe();
+  const locked = soundTrainingLocked(me);
   const [cards, setCards] = useState<QuestionCard[] | null>(null);
   const [total, setTotal] = useState(0);
   const [res, setRes] = useState<{ r: RunResult } | null>(null);
   const [round, setRound] = useState(0);
   useEffect(() => {
-    getStore().dueSrs(Date.now()).then((d) => { setTotal(d.length); setCards(reviewCards(d, Date.now() % 9973)); });
-  }, [round]);
+    getStore().dueSrs(Date.now()).then((d) => {
+      // 통제집단은 연구 기간 동안 소리 연습 복습도 빼고 낸다
+      const due = locked ? d.filter((x) => !/^(pair|letter|homo|stress)/.test(x.itemId)) : d;
+      const cards = reviewCards(due, Date.now() % 9973).filter((c) => !locked || !["listening", "stress"].includes(c.skill) && !c.id.startsWith("homo"));
+      setTotal(due.length); setCards(cards);
+    });
+  }, [round, locked]);
 
   return (
     <div className="page full">

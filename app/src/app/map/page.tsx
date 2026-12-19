@@ -8,6 +8,8 @@ import { unlocked } from "@/lib/progress";
 import { Nav } from "@/components/Nav";
 import { Stars } from "@/components/Stars";
 import { Icon } from "@/components/Icon";
+import { Locked } from "@/components/Locked";
+import { useMe, soundTrainingLocked } from "@/lib/me";
 
 type Node = { id: string; label: string; sub: string; href: string };
 const TABS = [
@@ -19,6 +21,7 @@ const TABS = [
 
 export default function MapPage() {
   const { profile } = useProfile();
+  const { me } = useMe();
   const [tab, setTab] = useState<(typeof TABS)[number]["key"]>("forest");
   if (!profile) return null;
   const nodes: Node[] =
@@ -44,7 +47,7 @@ export default function MapPage() {
           <div className="small muted" style={{ marginTop: 8 }}>{T.desc} · 앞으로 바람의 산맥, 시간의 탑, 하늘 섬이 열려요</div>
         </div>
 
-        <div style={{ position: "relative", borderRadius: 22, background: T.bg, padding: "20px 10px 30px", overflow: "hidden" }}>
+        {soundTrainingLocked(me) && (tab === "phonics" || tab === "temple") ? <Locked /> : <div style={{ position: "relative", borderRadius: 22, background: T.bg, padding: "20px 10px 30px", overflow: "hidden" }}>
           {nodes.map((n, i) => {
             const open = unlocked(profile, ids, i);
             const st = profile.stars[n.id] ?? 0;
@@ -71,7 +74,7 @@ export default function MapPage() {
             );
           })}
           <div className="small dim" style={{ textAlign: "center", marginTop: 10 }}>다음 지역은 곧 열려요</div>
-        </div>
+        </div>}
       </div>
       <Nav />
     </>

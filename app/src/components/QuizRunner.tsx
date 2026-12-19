@@ -153,9 +153,11 @@ function Prompt({ card }: { card: QuestionCard }) {
   };
   return (
     <div className="card" style={{ padding: "24px 18px", display: "flex", flexDirection: "column", alignItems: "center", gap: 10, borderRadius: 24 }}>
-      {(card.label ?? label[card.skill]) && <div className="small muted">{card.label ?? label[card.skill]}</div>}
+      {(card.label ?? label[card.skill]) && (card.skill === "grammar"
+        ? <div style={{ fontSize: 15, fontWeight: 700, color: "var(--mint)", textAlign: "center" }}>{card.label}</div>
+        : <div className="small muted">{card.label ?? label[card.skill]}</div>)}
       {card.skill === "grammar" ? (
-        <div style={{ fontSize: 19, fontWeight: 700, lineHeight: 1.5, textAlign: "center", whiteSpace: "pre-wrap" }}>{card.prompt}</div>
+        card.prompt ? <div style={{ fontSize: 19, fontWeight: 700, lineHeight: 1.5, textAlign: "center", whiteSpace: "pre-wrap" }}>{card.prompt}</div> : null
       ) : card.skill === "listening" ? null : card.skill === "stress" ? (
         <div className="big" style={{ fontSize: 32 }}>{card.audio}</div>
       ) : (

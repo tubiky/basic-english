@@ -24,11 +24,12 @@ export type PhonicsUnit = {
   pairs: { a: string; a_ipa: string; b: string; b_ipa: string }[];
 };
 
-export type GrammarQuiz =
+// 모든 문제에 instruction(무엇을 하라는지)이 붙는다
+export type GrammarQuiz = { instruction: string } & (
   | { id: string; type: "choice"; prompt: string; answer: string; options: string[]; explain: string }
   | { id: string; type: "order"; prompt: string; answer: string; tokens: string[]; explain: string }
   | { id: string; type: "fix"; prompt: string; answer: string; wrong_part: string; explain: string }
-  | { id: string; type: "blank" | "write"; prompt: string; answer: string; also_accept?: string[]; explain: string };
+  | { id: string; type: "blank" | "write"; prompt: string; answer: string; also_accept?: string[]; explain: string });
 
 export type GrammarUnit = {
   id: string; title: string; floor: string;

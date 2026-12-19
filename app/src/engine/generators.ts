@@ -88,11 +88,11 @@ export function stressCards(trial: IpaTrial): QuestionCard[] {
 export function grammarCards(unit: GrammarUnit, seed = 1): QuestionCard[] {
   const r = rng(seed);
   return unit.quiz.map((q) => {
-    const base = { id: q.id, itemId: q.id, skill: "grammar" as const, prompt: q.prompt, explain: q.explain };
+    const base = { id: q.id, itemId: q.id, skill: "grammar" as const, label: q.instruction, prompt: q.prompt, explain: q.explain };
     switch (q.type) {
       case "choice": return { ...base, answer: { kind: "pick", options: shuffle(q.options, r), answer: q.answer } };
       case "order": return { ...base, answer: { kind: "order", tokens: shuffle(q.tokens, r), answer: q.answer } };
-      case "fix": return { ...base, sub: `틀린 부분: ${q.wrong_part}`, answer: { kind: "type", answer: q.answer } };
+      case "fix": return { ...base, sub: `힌트: '${q.wrong_part}' 부분이 틀렸어요`, answer: { kind: "type", answer: q.answer } };
       default: return { ...base, answer: { kind: "type", answer: q.answer, accept: q.also_accept } };
     }
   });
@@ -102,7 +102,7 @@ export function grammarCards(unit: GrammarUnit, seed = 1): QuestionCard[] {
 export function battleGrammarCards(unit: GrammarUnit, seed = 1): QuestionCard[] {
   const r = rng(seed);
   return unit.battle.map((b) => ({
-    id: b.id, itemId: b.id, skill: "grammar", prompt: b.sentence,
+    id: b.id, itemId: b.id, skill: "grammar", label: "빈칸에 알맞은 말을 고르세요.", prompt: b.sentence,
     answer: { kind: "pick", options: shuffle([b.answer, ...b.wrong], r), answer: b.answer },
   }));
 }

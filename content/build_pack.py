@@ -94,7 +94,21 @@ def build():
             # 영작은 채점이 흔들리므로 단어 배열로 낸다 (2026-12-19 결정)
             if typ == "write":
                 typ, prompt, opts = "order", prompt.replace("영작하세요: ", ""), ans.rstrip(".?!").split()
-            q = {"id": f"{u['id']}-q{n:02d}", "type": typ, "prompt": prompt, "answer": ans, "explain": expl}
+            # 지시문을 분명하게: "지시: 문제" 형태면 나누고, 없으면 유형별 기본 지시문을 붙인다
+            instr = None
+            if ": " in prompt and re.search(r"[가-힣]", prompt.split(": ", 1)[0]):
+                instr, prompt = prompt.split(": ", 1)
+            if typ == "choice" and "___" not in prompt and not instr:
+                instr, prompt = prompt, ""  # "올바른 문장을 고르세요." 처럼 문제 자체가 지시문
+            if typ == "fix":
+                instr = "틀린 곳을 고쳐서 문장 전체를 바르게 다시 쓰세요."
+            elif typ == "order":
+                instr = "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요."
+            elif not instr:
+                instr = "빈칸에 알맞은 말을 고르세요." if typ == "choice" else "빈칸에 알맞은 말을 쓰세요."
+            else:
+                instr = instr.rstrip(".") + "."
+            q = {"id": f"{u['id']}-q{n:02d}", "type": typ, "instruction": instr, "prompt": prompt, "answer": ans, "explain": expl}
             if typ == "choice":
                 q["options"] = opts
             elif typ == "order":

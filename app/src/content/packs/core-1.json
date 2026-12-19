@@ -4051,7 +4051,8 @@
     {
      "id": "A1-q01",
      "type": "choice",
-     "prompt": "다음 문장에서 주어를 고르세요: My sister sleeps early.",
+     "instruction": "다음 문장에서 주어를 고르세요.",
+     "prompt": "My sister sleeps early.",
      "answer": "My sister",
      "explain": "'누가' 자는지 → My sister",
      "options": [
@@ -4063,7 +4064,8 @@
     {
      "id": "A1-q02",
      "type": "choice",
-     "prompt": "다음 문장에서 동사를 고르세요: The boy reads a book.",
+     "instruction": "다음 문장에서 동사를 고르세요.",
+     "prompt": "The boy reads a book.",
      "answer": "reads",
      "explain": "'읽는다'가 동사",
      "options": [
@@ -4075,7 +4077,8 @@
     {
      "id": "A1-q03",
      "type": "choice",
-     "prompt": "올바른 문장을 고르세요.",
+     "instruction": "올바른 문장을 고르세요.",
+     "prompt": "",
      "answer": "I like music.",
      "explain": "주어 + 동사 + 목적어 순서",
      "options": [
@@ -4087,7 +4090,8 @@
     {
      "id": "A1-q04",
      "type": "choice",
-     "prompt": "올바른 문장을 고르세요.",
+     "instruction": "올바른 문장을 고르세요.",
+     "prompt": "",
      "answer": "We play soccer.",
      "explain": "주어 We, 동사 play",
      "options": [
@@ -4099,6 +4103,7 @@
     {
      "id": "A1-q05",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "나는 매일 아침 달린다.",
      "answer": "I run every morning.",
      "explain": "주어 I → 동사 run → 언제",
@@ -4112,6 +4117,7 @@
     {
      "id": "A1-q06",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "그녀는 영어를 가르친다.",
      "answer": "She teaches English.",
      "explain": "주어 → 동사 → 목적어",
@@ -4124,6 +4130,7 @@
     {
      "id": "A1-q07",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "우리 아버지는 저녁을 요리하신다.",
      "answer": "My father cooks dinner.",
      "explain": "주어 My father",
@@ -4137,21 +4144,24 @@
     {
      "id": "A1-q08",
      "type": "blank",
-     "prompt": "빈칸에 알맞은 동사를 쓰세요: I ___ water. (나는 물을 마신다.)",
+     "instruction": "빈칸에 알맞은 동사를 쓰세요.",
+     "prompt": "I ___ water. (나는 물을 마신다.)",
      "answer": "drink",
      "explain": "마시다 = drink"
     },
     {
      "id": "A1-q09",
      "type": "blank",
-     "prompt": "빈칸에 알맞은 주어를 쓰세요: ___ love my family. (나는 우리 가족을 사랑한다.)",
+     "instruction": "빈칸에 알맞은 주어를 쓰세요.",
+     "prompt": "___ love my family. (나는 우리 가족을 사랑한다.)",
      "answer": "I",
      "explain": "나는 = I (항상 대문자)"
     },
     {
      "id": "A1-q10",
      "type": "fix",
-     "prompt": "틀린 곳을 고치세요: i walk to school.",
+     "instruction": "틀린 곳을 고쳐서 문장 전체를 바르게 다시 쓰세요.",
+     "prompt": "i walk to school.",
      "answer": "I walk to school.",
      "explain": "문장 첫 글자와 I 는 대문자",
      "wrong_part": "i"
@@ -4159,6 +4169,7 @@
     {
      "id": "A1-q11",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "나는 책을 읽는다.",
      "answer": "I read books.",
      "explain": "주어 I + 동사 read + 목적어",
@@ -4171,6 +4182,7 @@
     {
      "id": "A1-q12",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "아기가 잔다.",
      "answer": "The baby sleeps.",
      "explain": "주어 The baby + 동사 sleeps",
@@ -4308,6 +4320,7 @@
     {
      "id": "A2-q01",
      "type": "choice",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
      "prompt": "I ___ a student.",
      "answer": "am",
      "explain": "I 는 am",
@@ -4320,6 +4333,7 @@
     {
      "id": "A2-q02",
      "type": "choice",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
      "prompt": "She ___ my sister.",
      "answer": "is",
      "explain": "She 는 is",
@@ -4332,6 +4346,7 @@
     {
      "id": "A2-q03",
      "type": "choice",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
      "prompt": "They ___ my friends.",
      "answer": "are",
      "explain": "They 는 are",
@@ -4344,6 +4359,7 @@
     {
      "id": "A2-q04",
      "type": "choice",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
      "prompt": "My mother ___ a teacher.",
      "answer": "is",
      "explain": "My mother = she → is",
@@ -4356,6 +4372,7 @@
     {
      "id": "A2-q05",
      "type": "choice",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
      "prompt": "Tom and I ___ in the same class.",
      "answer": "are",
      "explain": "Tom and I = we → are",
@@ -4368,6 +4385,7 @@
     {
      "id": "A2-q06",
      "type": "blank",
+     "instruction": "빈칸에 알맞은 be동사를 쓰세요.",
      "prompt": "The weather ___ cold today.",
      "answer": "is",
      "explain": "The weather = it → is"
@@ -4375,6 +4393,7 @@
     {
      "id": "A2-q07",
      "type": "blank",
+     "instruction": "빈칸에 알맞은 be동사를 쓰세요.",
      "prompt": "We ___ happy.",
      "answer": "are",
      "explain": "We 는 are"
@@ -4382,13 +4401,15 @@
     {
      "id": "A2-q08",
      "type": "blank",
-     "prompt": "줄여 쓰세요: It is hot. → ___ hot.",
+     "instruction": "빈칸에 줄임말을 쓰세요.",
+     "prompt": "It is hot. → ___ hot.",
      "answer": "It's",
      "explain": "it is → it's"
     },
     {
      "id": "A2-q09",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "그 책들은 책상 위에 있다.",
      "answer": "The books are on the desk.",
      "explain": "복수 주어 → are",
@@ -4404,7 +4425,8 @@
     {
      "id": "A2-q10",
      "type": "fix",
-     "prompt": "틀린 곳을 고치세요: He are tall.",
+     "instruction": "틀린 곳을 고쳐서 문장 전체를 바르게 다시 쓰세요.",
+     "prompt": "He are tall.",
      "answer": "He is tall.",
      "explain": "He 는 is",
      "wrong_part": "are"
@@ -4412,7 +4434,8 @@
     {
      "id": "A2-q11",
      "type": "fix",
-     "prompt": "틀린 곳을 고치세요: I is hungry.",
+     "instruction": "틀린 곳을 고쳐서 문장 전체를 바르게 다시 쓰세요.",
+     "prompt": "I is hungry.",
      "answer": "I am hungry.",
      "explain": "I 는 am",
      "wrong_part": "is"
@@ -4420,6 +4443,7 @@
     {
      "id": "A2-q12",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "우리 아버지는 의사이다.",
      "answer": "My father is a doctor.",
      "explain": "My father + is + a doctor",
@@ -4559,7 +4583,8 @@
     {
      "id": "A3-q01",
      "type": "choice",
-     "prompt": "부정문을 바르게 쓴 것은?",
+     "instruction": "부정문을 바르게 쓴 문장을 고르세요.",
+     "prompt": "",
      "answer": "I am not sick.",
      "explain": "be동사 뒤에 not",
      "options": [
@@ -4571,6 +4596,7 @@
     {
      "id": "A3-q02",
      "type": "choice",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
      "prompt": "___ you a student?",
      "answer": "Are",
      "explain": "you 는 are",
@@ -4583,6 +4609,7 @@
     {
      "id": "A3-q03",
      "type": "choice",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
      "prompt": "Is he your brother? - No, he ___.",
      "answer": "isn't",
      "explain": "he → is not",
@@ -4595,6 +4622,7 @@
     {
      "id": "A3-q04",
      "type": "choice",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
      "prompt": "Are they at home? - Yes, they ___.",
      "answer": "are",
      "explain": "they → are",
@@ -4607,14 +4635,16 @@
     {
      "id": "A3-q05",
      "type": "blank",
-     "prompt": "줄여 쓰세요: The test is not easy. → The test ___ easy.",
+     "instruction": "빈칸에 줄임말을 쓰세요.",
+     "prompt": "The test is not easy. → The test ___ easy.",
      "answer": "isn't",
      "explain": "is not → isn't"
     },
     {
      "id": "A3-q06",
      "type": "blank",
-     "prompt": "We ___ late. (우리는 늦지 않았다.) — 두 단어",
+     "instruction": "빈칸에 알맞은 말을 두 단어로 쓰세요.",
+     "prompt": "We ___ late. (우리는 늦지 않았다.)",
      "answer": "are not",
      "explain": "are + not",
      "also_accept": [
@@ -4624,6 +4654,7 @@
     {
      "id": "A3-q07",
      "type": "blank",
+     "instruction": "빈칸에 알맞은 be동사를 쓰세요.",
      "prompt": "___ it cold today? (오늘 춥니?)",
      "answer": "Is",
      "explain": "it 은 is, 맨 앞이니 대문자"
@@ -4631,6 +4662,7 @@
     {
      "id": "A3-q08",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "너는 배고프니?",
      "answer": "Are you hungry?",
      "explain": "be동사가 맨 앞",
@@ -4643,6 +4675,7 @@
     {
      "id": "A3-q09",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "그녀는 교실에 없다.",
      "answer": "She is not in the classroom.",
      "explain": "be동사 + not",
@@ -4658,7 +4691,8 @@
     {
      "id": "A3-q10",
      "type": "fix",
-     "prompt": "틀린 곳을 고치세요: Is you happy?",
+     "instruction": "틀린 곳을 고쳐서 문장 전체를 바르게 다시 쓰세요.",
+     "prompt": "Is you happy?",
      "answer": "Are you happy?",
      "explain": "you 는 are",
      "wrong_part": "Is"
@@ -4666,7 +4700,8 @@
     {
      "id": "A3-q11",
      "type": "fix",
-     "prompt": "틀린 곳을 고치세요: He not is tall.",
+     "instruction": "틀린 곳을 고쳐서 문장 전체를 바르게 다시 쓰세요.",
+     "prompt": "He not is tall.",
      "answer": "He is not tall.",
      "explain": "not 은 be동사 뒤",
      "wrong_part": "not is"
@@ -4674,6 +4709,7 @@
     {
      "id": "A3-q12",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "이 상자는 무겁지 않다.",
      "answer": "This box is not heavy.",
      "explain": "be동사 + not",
@@ -4813,7 +4849,8 @@
     {
      "id": "A4-q01",
      "type": "choice",
-     "prompt": "일반동사를 고르세요.",
+     "instruction": "다음 중 일반동사를 고르세요.",
+     "prompt": "",
      "answer": "eat",
      "explain": "is 는 be동사, happy 는 형용사",
      "options": [
@@ -4825,7 +4862,8 @@
     {
      "id": "A4-q02",
      "type": "choice",
-     "prompt": "올바른 문장을 고르세요.",
+     "instruction": "올바른 문장을 고르세요.",
+     "prompt": "",
      "answer": "I like music.",
      "explain": "be동사와 일반동사를 함께 쓰지 않음",
      "options": [
@@ -4837,6 +4875,7 @@
     {
      "id": "A4-q03",
      "type": "choice",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
      "prompt": "They ___ in a small town.",
      "answer": "live",
      "explain": "They + 동사원형",
@@ -4849,6 +4888,7 @@
     {
      "id": "A4-q04",
      "type": "blank",
+     "instruction": "괄호 속 뜻의 동사를 빈칸에 쓰세요.",
      "prompt": "We ___ English every day. (공부하다)",
      "answer": "study",
      "explain": "We + 동사원형"
@@ -4856,6 +4896,7 @@
     {
      "id": "A4-q05",
      "type": "blank",
+     "instruction": "괄호 속 뜻의 동사를 빈칸에 쓰세요.",
      "prompt": "I ___ up early. (일어나다)",
      "answer": "get",
      "explain": "get up 일어나다"
@@ -4863,6 +4904,7 @@
     {
      "id": "A4-q06",
      "type": "blank",
+     "instruction": "괄호 속 뜻의 동사를 빈칸에 쓰세요.",
      "prompt": "My friends ___ to school. (걷다)",
      "answer": "walk",
      "explain": "복수 주어 + 동사원형"
@@ -4870,6 +4912,7 @@
     {
      "id": "A4-q07",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "나는 물이 필요하다.",
      "answer": "I need water.",
      "explain": "주어 + 동사 + 목적어",
@@ -4882,6 +4925,7 @@
     {
      "id": "A4-q08",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "그들은 매주 토요일에 축구를 한다.",
      "answer": "They play soccer every Saturday.",
      "explain": "주어 + 동사 + 목적어 + 언제",
@@ -4896,7 +4940,8 @@
     {
      "id": "A4-q09",
      "type": "fix",
-     "prompt": "틀린 곳을 고치세요: I am want a new bike.",
+     "instruction": "틀린 곳을 고쳐서 문장 전체를 바르게 다시 쓰세요.",
+     "prompt": "I am want a new bike.",
      "answer": "I want a new bike.",
      "explain": "be동사 am 을 빼야 함",
      "wrong_part": "am"
@@ -4904,7 +4949,8 @@
     {
      "id": "A4-q10",
      "type": "fix",
-     "prompt": "틀린 곳을 고치세요: We are go to the park.",
+     "instruction": "틀린 곳을 고쳐서 문장 전체를 바르게 다시 쓰세요.",
+     "prompt": "We are go to the park.",
      "answer": "We go to the park.",
      "explain": "are 를 빼야 함",
      "wrong_part": "are"
@@ -4912,6 +4958,7 @@
     {
      "id": "A4-q11",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "나는 우리 개를 사랑한다.",
      "answer": "I love my dog.",
      "explain": "I + love + my dog",
@@ -4925,6 +4972,7 @@
     {
      "id": "A4-q12",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "우리는 7시에 아침을 먹는다.",
      "answer": "We eat breakfast at seven.",
      "explain": "eat/have breakfast",
@@ -5064,6 +5112,7 @@
     {
      "id": "A5-q01",
      "type": "choice",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
      "prompt": "She ___ English.",
      "answer": "teaches",
      "explain": "-ch 로 끝나면 -es",
@@ -5076,6 +5125,7 @@
     {
      "id": "A5-q02",
      "type": "choice",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
      "prompt": "My father ___ a new car.",
      "answer": "has",
      "explain": "have → has",
@@ -5088,6 +5138,7 @@
     {
      "id": "A5-q03",
      "type": "choice",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
      "prompt": "Tom ___ to school by bus.",
      "answer": "goes",
      "explain": "-o 로 끝나면 -es",
@@ -5100,6 +5151,7 @@
     {
      "id": "A5-q04",
      "type": "choice",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
      "prompt": "The baby ___ a lot.",
      "answer": "cries",
      "explain": "자음 + y → ies",
@@ -5112,6 +5164,7 @@
     {
      "id": "A5-q05",
      "type": "blank",
+     "instruction": "괄호 속 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
      "prompt": "He ___ soccer after school. (play)",
      "answer": "plays",
      "explain": "모음 + y → s"
@@ -5119,6 +5172,7 @@
     {
      "id": "A5-q06",
      "type": "blank",
+     "instruction": "괄호 속 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
      "prompt": "My sister ___ hard. (study)",
      "answer": "studies",
      "explain": "자음 + y → ies"
@@ -5126,6 +5180,7 @@
     {
      "id": "A5-q07",
      "type": "blank",
+     "instruction": "괄호 속 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
      "prompt": "The store ___ at ten. (open)",
      "answer": "opens",
      "explain": "The store = it → opens"
@@ -5133,6 +5188,7 @@
     {
      "id": "A5-q08",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "그녀는 매일 아침 그녀의 얼굴을 씻는다.",
      "answer": "She washes her face every morning.",
      "explain": "wash → washes",
@@ -5148,7 +5204,8 @@
     {
      "id": "A5-q09",
      "type": "fix",
-     "prompt": "틀린 곳을 고치세요: He like ice cream.",
+     "instruction": "틀린 곳을 고쳐서 문장 전체를 바르게 다시 쓰세요.",
+     "prompt": "He like ice cream.",
      "answer": "He likes ice cream.",
      "explain": "He 뒤에서 likes",
      "wrong_part": "like"
@@ -5156,7 +5213,8 @@
     {
      "id": "A5-q10",
      "type": "fix",
-     "prompt": "틀린 곳을 고치세요: My mother cook dinner.",
+     "instruction": "틀린 곳을 고쳐서 문장 전체를 바르게 다시 쓰세요.",
+     "prompt": "My mother cook dinner.",
      "answer": "My mother cooks dinner.",
      "explain": "My mother 뒤에서 cooks",
      "wrong_part": "cook"
@@ -5164,6 +5222,7 @@
     {
      "id": "A5-q11",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "그는 서울에 산다.",
      "answer": "He lives in Seoul.",
      "explain": "live → lives",
@@ -5177,6 +5236,7 @@
     {
      "id": "A5-q12",
      "type": "order",
+     "instruction": "단어를 순서대로 눌러서 우리말 뜻에 맞는 영어 문장을 만드세요.",
      "prompt": "우리 고양이는 많이 잔다.",
      "answer": "My cat sleeps a lot.",
      "explain": "sleep → sleeps",

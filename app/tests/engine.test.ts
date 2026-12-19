@@ -61,6 +61,16 @@ describe("소리 구별", () => {
   });
 });
 
+describe("문법 문제 지시문", () => {
+  it("모든 문제에 무엇을 하라는지 지시문이 있다", () => {
+    for (const u of grammarUnits()) for (const q of u.quiz) {
+      expect(q.instruction, q.id).toMatch(/[.?]$/);
+      expect(q.instruction.length, q.id).toBeGreaterThan(5);
+      if (q.type === "fix") expect(q.instruction).toContain("다시 쓰세요");
+    }
+  });
+});
+
 describe("파닉스", () => {
   it("12단원, 소리 비교 7단원", () => {
     expect(phonicsUnits()).toHaveLength(12);

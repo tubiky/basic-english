@@ -4025,22 +4025,26 @@
     {
      "title": "문장 = 주어 + 동사",
      "body": "영어 문장에는 '누가'(주어)와 '~하다/~이다'(동사)가 꼭 있어야 한다.",
-     "example": "I run. 나는 달린다. / Birds sing. 새들이 노래한다."
+     "example": "I run. 나는 달린다. / Birds sing. 새들이 노래한다.",
+     "example_en": "I run. Birds sing."
     },
     {
      "title": "순서가 중요하다",
      "body": "우리말은 '나는 사과를 먹는다'처럼 동사가 끝에 오지만, 영어는 주어 바로 뒤에 동사가 온다.",
-     "example": "I eat an apple. (나는 / 먹는다 / 사과를)"
+     "example": "I eat an apple. (나는 / 먹는다 / 사과를)",
+     "example_en": "I eat an apple."
     },
     {
      "title": "동사 뒤에 오는 것",
      "body": "동사 뒤에는 '무엇을'(목적어)이나 '어떠하다'(보어), '언제·어디서'가 붙는다.",
-     "example": "She reads books. / He is happy. / We play in the park."
+     "example": "She reads books. / He is happy. / We play in the park.",
+     "example_en": "She reads books. He is happy. We play in the park."
     },
     {
      "title": "문장의 시작과 끝",
      "body": "문장은 대문자로 시작하고 마침표(.)나 물음표(?)로 끝난다.",
-     "example": "My friend is kind."
+     "example": "My friend is kind.",
+     "example_en": "My friend is kind."
     }
    ],
    "quiz": [
@@ -4278,22 +4282,26 @@
     {
      "title": "be동사의 뜻",
      "body": "be동사는 '~이다', '~에 있다'라는 뜻이다.",
-     "example": "I am a student. 나는 학생이다. / She is in the kitchen. 그녀는 부엌에 있다."
+     "example": "I am a student. 나는 학생이다. / She is in the kitchen. 그녀는 부엌에 있다.",
+     "example_en": "I am a student. She is in the kitchen."
     },
     {
      "title": "주어에 따라 모양이 바뀐다",
      "body": "I → am / you, we, they, 복수 → are / he, she, it, 단수 → is",
-     "example": "I am happy. You are kind. He is tall. They are friends."
+     "example": "I am happy. You are kind. He is tall. They are friends.",
+     "example_en": "I am happy. You are kind. He is tall. They are friends."
     },
     {
      "title": "줄여 쓰기",
      "body": "I am → I'm, you are → you're, he is → he's, she is → she's, it is → it's, we are → we're, they are → they're",
-     "example": "I'm fine. It's cold today."
+     "example": "I'm fine. It's cold today.",
+     "example_en": "I'm fine. It's cold today."
     },
     {
      "title": "be동사 뒤에 오는 것",
      "body": "명사(누구·무엇), 형용사(어떠한), 장소(어디에)가 온다.",
-     "example": "He is a doctor. / The water is cold. / My bag is on the desk."
+     "example": "He is a doctor. / The water is cold. / My bag is on the desk.",
+     "example_en": "He is a doctor. The water is cold. My bag is on the desk."
     }
    ],
    "quiz": [
@@ -4525,22 +4533,26 @@
     {
      "title": "부정문: be동사 + not",
      "body": "be동사 바로 뒤에 not 을 붙인다.",
-     "example": "I am not tired. / He is not a teacher. / They are not here."
+     "example": "I am not tired. / He is not a teacher. / They are not here.",
+     "example_en": "I am not tired. He is not a teacher. They are not here."
     },
     {
      "title": "줄여 쓰기",
      "body": "is not → isn't, are not → aren't (am not 은 줄이지 않는다: I'm not)",
-     "example": "She isn't sad. We aren't late. I'm not hungry."
+     "example": "She isn't sad. We aren't late. I'm not hungry.",
+     "example_en": "She isn't sad. We aren't late. I'm not hungry."
     },
     {
      "title": "의문문: be동사를 맨 앞으로",
      "body": "주어와 be동사의 자리를 바꾸고 물음표를 붙인다.",
-     "example": "You are happy. → Are you happy?"
+     "example": "You are happy. → Are you happy?",
+     "example_en": "You are happy. , Are you happy?"
     },
     {
      "title": "대답하기",
      "body": "Yes, 주어 + be동사. / No, 주어 + be동사 + not.",
-     "example": "Is she your sister? - Yes, she is. / No, she isn't."
+     "example": "Is she your sister? - Yes, she is. / No, she isn't.",
+     "example_en": "Is she your sister? - Yes, she is. No, she isn't."
     }
    ],
    "quiz": [
@@ -4775,22 +4787,26 @@
     {
      "title": "일반동사란?",
      "body": "be동사(am, are, is)가 아닌 동사는 모두 일반동사다. 움직임이나 상태를 나타낸다.",
-     "example": "go, eat, like, read, live, want ..."
+     "example": "go, eat, like, read, live, want ...",
+     "example_en": "go, eat, like, read, live, want."
     },
     {
      "title": "현재 시제는 습관과 사실",
      "body": "늘 하는 일, 사실을 말할 때 현재 시제를 쓴다.",
-     "example": "I get up at seven. 나는 7시에 일어난다. / Cats like fish. 고양이는 생선을 좋아한다."
+     "example": "I get up at seven. 나는 7시에 일어난다. / Cats like fish. 고양이는 생선을 좋아한다.",
+     "example_en": "I get up at seven. Cats like fish."
     },
     {
      "title": "be동사와 같이 쓰지 않는다",
      "body": "한 문장의 동사는 하나다. 일반동사 앞에 am, are, is 를 붙이지 않는다.",
-     "example": "I like music. (O) / I am like music. (X)"
+     "example": "I like music. (O) / I am like music. (X)",
+     "example_en": "I like music."
     },
     {
      "title": "I, you, we, they, 복수 주어",
      "body": "이 주어들 뒤에서는 동사 원래 모양 그대로 쓴다.",
-     "example": "We play soccer. They live in Busan. My friends walk to school."
+     "example": "We play soccer. They live in Busan. My friends walk to school.",
+     "example_en": "We play soccer. They live in Busan. My friends walk to school."
     }
    ],
    "quiz": [
@@ -5022,22 +5038,26 @@
     {
      "title": "3인칭 단수란?",
      "body": "나(I)와 너(you)가 아닌 '한 사람, 한 개'가 주어일 때다. he, she, it, Tom, my mother, the dog 등.",
-     "example": "He plays. / My mother cooks. / The dog runs."
+     "example": "He plays. / My mother cooks. / The dog runs.",
+     "example_en": "He plays. My mother cooks. The dog runs."
     },
     {
      "title": "동사 뒤에 -s",
      "body": "현재 시제에서 3인칭 단수 주어 뒤의 동사에는 -s 를 붙인다.",
-     "example": "I like → She likes / They live → He lives"
+     "example": "I like → She likes / They live → He lives",
+     "example_en": "I like , She likes. They live , He lives."
     },
     {
      "title": "-es 를 붙이는 경우",
      "body": "-s, -x, -sh, -ch, -o 로 끝나면 -es: watch → watches, go → goes, do → does, wash → washes",
-     "example": "He watches TV. She goes to school."
+     "example": "He watches TV. She goes to school.",
+     "example_en": "He watches TV. She goes to school."
     },
     {
      "title": "y 로 끝나는 동사, have",
      "body": "자음 + y → y 를 i 로 바꾸고 -es: study → studies, cry → cries (모음 + y 는 -s: play → plays). have → has",
-     "example": "She studies hard. He has a cat."
+     "example": "She studies hard. He has a cat.",
+     "example_en": "She studies hard. He has a cat."
     }
    ],
    "quiz": [

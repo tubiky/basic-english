@@ -4,7 +4,7 @@ import { useState } from "react";
 import { speak } from "@/lib/speak";
 import { Icon } from "./Icon";
 
-export type Lesson = { title: string; body: string; example?: string; words?: { word: string; ipa: string }[] };
+export type Lesson = { title: string; body: string; example?: string; example_en?: string; words?: { word: string; ipa: string }[] };
 export function LessonCards({ cards, color, onDone, doneLabel = "문제 풀러 가기" }: { cards: Lesson[]; color: string; onDone: () => void; doneLabel?: string }) {
   const [i, setI] = useState(0);
   const c = cards[i];
@@ -17,7 +17,7 @@ export function LessonCards({ cards, color, onDone, doneLabel = "문제 풀러 �
         {c.example && (
           <div className="row" style={{ background: "#0B1030", borderRadius: 14, padding: 12, alignItems: "flex-start" }}>
             <div className="grow" style={{ lineHeight: 1.6 }}>{c.example}</div>
-            <button className="iconbtn" style={{ width: 36, height: 36 }} onClick={() => speak(c.example!.split(/[가-힣(]/)[0].replace(/\s*\/\s*$/, ""))} aria-label="예문 듣기"><Icon name="sound" size={18} color="var(--blue)" /></button>
+            <button className="iconbtn" style={{ width: 36, height: 36 }} onClick={() => speak(c.example_en || c.example!.split(/[가-힣(]/)[0].replace(/\s*\/\s*$/, ""), 0.9)} aria-label="예문 듣기"><Icon name="sound" size={18} color="var(--blue)" /></button>
           </div>
         )}
         {c.words && (

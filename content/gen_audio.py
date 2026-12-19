@@ -21,6 +21,8 @@ for t in p["ipa_trials"]:
     for h in t.get("homophones", []): words.update([h["a"], h["b"], *(w["word"] for w in h["wrong"])])
     words.update(x["word"] for x in t["decode"]); words.update(x["word"] for x in t["stress"])
 
+for g in p.get("grammar_units", []):
+    sents.update(c["example_en"] for c in g["cards"] if c.get("example_en"))
 for u in p.get("phonics_units", []):
     for snd in u["sounds"]: words.update(w["word"] for w in snd["words"])
     for x in u["pairs"]: words.update([x["a"], x["b"]])

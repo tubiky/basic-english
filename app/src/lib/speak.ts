@@ -31,10 +31,12 @@ export function preload(texts: string[]) {
 function synth(text: string, rate: number) {
   if (typeof speechSynthesis === "undefined") return;
   speechSynthesis.cancel();
+  if (!voice) pickVoice();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = "en-US"; u.rate = rate;
   if (voice) u.voice = voice;
-  speechSynthesis.speak(u);
+  // 크롬은 cancel 직후 바로 speak 하면 소리가 안 날 때가 있어서 잠깐 띄운다
+  setTimeout(() => speechSynthesis.speak(u), 60);
 }
 
 export function speak(text: string, rate = 0.85) {

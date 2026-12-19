@@ -32,7 +32,7 @@ export type GrammarQuiz =
 
 export type GrammarUnit = {
   id: string; title: string; floor: string;
-  cards: { title: string; body: string; example: string }[];
+  cards: { title: string; body: string; example: string; example_en?: string }[];
   quiz: GrammarQuiz[];
   battle: { id: string; sentence: string; answer: string; wrong: string[] }[];
 };

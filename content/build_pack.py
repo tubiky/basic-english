@@ -1,5 +1,5 @@
 """1차 내용(어휘 1~10세트, 발음 수련 1~5, 문법 A1~A5)을 앱용 콘텐츠 팩 JSON으로 만든다."""
-import json, sys, unicodedata
+import json, re, sys, unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -42,6 +42,23 @@ def ipa_of(word):
     if not prons:
         raise SystemExit(f"발음 없음: {word}")
     return to_ipa(prons[0])
+
+
+HANGUL = re.compile(r"[\uac00-\ud7a3(]")
+
+
+def english_of(example: str) -> str:
+    """설명 카드 예문에서 소리 내어 읽을 영어만 뽑는다 (우리말 해석, (X) 표시한 틀린 문장, 화살표 제외)"""
+    parts = []
+    for seg in example.split("/"):
+        if "(X)" in seg:
+            continue
+        seg = seg.replace("(O)", "")
+        m = HANGUL.search(seg)
+        seg = (seg[: m.start()] if m else seg).replace("→", ",").replace("...", "").strip(" ,-")
+        if seg:
+            parts.append(seg if seg[-1] in ".?!" else seg + ".")
+    return " ".join(parts)
 
 
 def build():
@@ -89,7 +106,7 @@ def build():
             quiz.append(q)
         units.append({
             "id": u["id"], "title": u["title"], "floor": u["floor"],
-            "cards": [{"title": a, "body": b, "example": c} for a, b, c in u["cards"]],
+            "cards": [{"title": a, "body": b, "example": c, "example_en": english_of(c)} for a, b, c in u["cards"]],
             "quiz": quiz,
             "battle": [{"id": f"{u['id']}-b{n:02d}", "sentence": s, "answer": a, "wrong": w}
                        for n, (s, a, w) in enumerate(u["battle"], 1)],

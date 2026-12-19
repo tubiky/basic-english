@@ -7,7 +7,10 @@ export type Profile = {
   nickname: string; xp: number; coins: number;
   streak: { count: number; lastDay: string; shields: number };
   stars: Record<string, 0 | 1 | 2 | 3>;   // 스테이지 id → 별
+  progress: Record<string, number>;          // 스테이지 id → 끝낸 단계 수
+  daily: { day: string; reviewed: number; cleared: number; dungeon: number; minutes: number };
   badges: string[];
+  sound: boolean;
   createdAt: number;
 };
 
@@ -19,5 +22,6 @@ export interface Store {
   getSrs(itemId: string): Promise<SrsState | undefined>;
   putSrs(s: SrsState[]): Promise<void>;
   dueSrs(now: number): Promise<SrsState[]>;
+  allSrs(): Promise<SrsState[]>;
   clear(): Promise<void>;
 }

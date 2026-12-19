@@ -1,42 +1,35 @@
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+:root{
+  --bg:#0E1328; --panel:#161D3D; --panel2:#1E2650; --line:#2A3366; --text:#EEF0FA; --muted:#A9B0D6; --dim:#7F88B5;
+  --gold:#E8B84A; --blue:#6FC3FF; --mint:#7FE0B4; --green:#3FBF8F; --orange:#FF8A5B; --red:#FF6B6B; --purple:#B38CFF;
+  --title:'Black Han Sans','Noto Sans KR',sans-serif;
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
-}
+*{box-sizing:border-box}
+html,body{margin:0;background:#070A18;color:var(--text);font-family:'Noto Sans KR',system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:disabled{cursor:default;opacity:.5}
+.app{max-width:480px;min-height:100dvh;margin:0 auto;background:var(--bg);display:flex;flex-direction:column;position:relative}
+.page{flex:1;padding:18px 18px 96px;display:flex;flex-direction:column;gap:14px}
+.page.full{padding-bottom:26px}
+.title{font-family:var(--title);font-weight:400;letter-spacing:.5px;margin:0}
+.muted{color:var(--muted)} .dim{color:var(--dim)} .small{font-size:12px}
+.card{padding:16px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:10px} .grow{flex:1;min-width:0}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.bar{height:8px;border-radius:4px;background:#252D5A;overflow:hidden}.bar>div{height:100%;background:var(--gold);transition:width .3s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:13px 18px;border-radius:14px;background:var(--gold);color:#1B1030;font-weight:900;font-size:15px}
+.btn.ghost{background:var(--panel2);color:var(--text)} .btn.blue{background:var(--blue);color:#0E1328} .btn.wide{width:100%}
+.iconbtn{width:44px;height:44px;border-radius:12px;background:var(--panel);display:flex;align-items:center;justify-content:center}
+.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;display:grid;grid-template-columns:repeat(4,1fr);padding:8px 8px calc(14px + env(safe-area-inset-bottom));background:#0A0E1F;border-top:1px solid var(--panel2);font-size:11px;text-align:center;z-index:10}
+.nav a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;color:var(--dim)} .nav a.on{color:var(--gold)}
+.opt{min-height:64px;padding:12px;border-radius:16px;border:2px solid var(--line);background:var(--panel);font-size:17px;font-weight:700;text-align:center;transition:transform .08s}
+.opt:active{transform:scale(.97)} .opt.ok,.opt.no{opacity:1} .opt.ok{border-color:var(--green);background:#16392E} .opt.no{border-color:var(--red);background:#3A1C24}
+.input{width:100%;padding:14px;border-radius:14px;border:2px solid var(--line);background:#0B1030;color:var(--text);font-size:20px;font-weight:700;text-align:center;outline:none}
+.input:focus{border-color:var(--blue)}
+.chip{padding:8px 12px;border-radius:12px;background:var(--panel2);font-weight:700;font-size:16px}
+.ipa{color:#FFD36B;font-family:'Noto Sans','Segoe UI','Arial Unicode MS',sans-serif}
+.big{font-size:40px;font-weight:900;letter-spacing:.3px;text-align:center;word-break:break-word}
+.feedback{text-align:center;font-weight:900;font-size:16px;min-height:24px}
+.star{color:var(--gold)} .star.off{color:#3A4270}
+@keyframes pop{0%{transform:scale(.8);opacity:0}100%{transform:scale(1);opacity:1}} .pop{animation:pop .25s ease-out}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}} .shake{animation:shake .25s}

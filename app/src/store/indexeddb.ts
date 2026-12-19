@@ -48,6 +48,7 @@ export function indexedDbStore(): Store {
       const idx = (await tx(["srs"], "readonly")).objectStore("srs").index("due");
       return wrap(idx.getAll(IDBKeyRange.upperBound(now))) as Promise<SrsState[]>;
     },
+    async allSrs() { return wrap((await tx(["srs"], "readonly")).objectStore("srs").getAll()) as Promise<SrsState[]>; },
     async clear() { const t = await tx(["kv", "attempts", "srs"], "readwrite"); ["kv", "attempts", "srs"].forEach((n) => t.objectStore(n).clear()); await done(t); },
   };
 }

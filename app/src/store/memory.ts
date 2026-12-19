@@ -15,6 +15,7 @@ export function memoryStore(): Store {
     async getSrs(id) { return srs.get(id); },
     async putSrs(list) { for (const s of list) srs.set(s.itemId, s); },
     async dueSrs(now) { return [...srs.values()].filter((s) => s.due <= now).sort((a, b) => a.due - b.due); },
+    async allSrs() { return [...srs.values()]; },
     async clear() { profile = undefined; log = []; srs.clear(); },
   };
 }

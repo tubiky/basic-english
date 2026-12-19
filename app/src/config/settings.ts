@@ -10,3 +10,20 @@ export const SETTINGS = {
   dailyGoalMinutes: 15,
 } as const;
 export type Settings = typeof SETTINGS;
+
+// 레벨 칭호 (이 레벨부터)
+export const TITLES: [number, string][] = [
+  [1, "견습 모험가"], [3, "숲의 탐험가"], [6, "룬 해독자"], [10, "바람의 기사"],
+  [15, "문장 마법사"], [20, "시간의 수호자"], [30, "하늘섬의 현자"], [40, "전설의 언어술사"],
+];
+export const titleFor = (level: number) => [...TITLES].reverse().find(([l]) => level >= l)![1];
+
+// 모험 지도 지역
+export const REGIONS = [
+  { id: "forest", name: "시작의 숲", kind: "vocab", from: 1, to: 20, color: "#3FBF8F" },
+  { id: "mountain", name: "바람의 산맥", kind: "vocab", from: 21, to: 40, color: "#6FC3FF" },
+  { id: "village", name: "문장 마을", kind: "grammar", stage: "A", color: "#7FE0B4" },
+  { id: "tower", name: "시간의 탑", kind: "grammar", stage: "B", color: "#E8B84A" },
+  { id: "island", name: "하늘 섬", kind: "vocab", from: 41, to: 100, color: "#B38CFF" },
+  { id: "temple", name: "소리의 신전", kind: "ipa", color: "#FF8A5B" },
+] as const;

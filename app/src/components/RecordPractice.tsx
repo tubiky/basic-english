@@ -99,7 +99,12 @@ export function RecordPractice({ items, color, onDone }: { items: PracticeItem[]
                   <span key={k} className="chip small" style={{ color: p.score >= 80 ? "var(--green)" : p.score >= 60 ? "var(--gold)" : "var(--red)" }}>[{p.ipa}] {Math.round(p.score)}</span>
                 ))}
               </div>
-              {score.heard && score.heard.toLowerCase() !== it.word.toLowerCase() && <div className="small" style={{ marginTop: 8, color: "var(--orange)" }}>&lsquo;{score.heard}&rsquo;(으)로 들렸어요</div>}
+              {(() => {
+                const low = [...score.phonemes].sort((a, b) => a.score - b.score)[0];
+                if (score.accuracy >= 85) return <div className="small" style={{ marginTop: 8, color: "var(--green)" }}>아주 좋아요! 원어민에 가까운 발음이에요.</div>;
+                if (low && low.score < 70) return <div className="small" style={{ marginTop: 8, color: "var(--orange)" }}>[{low.ipa}] 소리를 더 연습해 보세요.{it.partner ? ` ${it.partner.word} 처럼 들렸을 수 있어요.` : ""}</div>;
+                return null;
+              })()}
             </div>
           ) : (
             <div className="small muted" style={{ marginTop: 10 }}>두 소리를 번갈아 들으며 {it.target} 소리가 비슷한지 비교해 보세요.</div>

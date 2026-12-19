@@ -4,7 +4,7 @@ import { isOn } from "@/config/flags";
 
 export type PronScore = {
   accuracy: number;                       // 단어 전체 정확도 0~100
-  heard?: string;                         // 실제로 알아들은 단어
+  error?: string | null;                  // Mispronunciation 등 (없으면 null)
   phonemes: { ipa: string; score: number }[]; // 소리별 점수
 };
 

@@ -5,8 +5,11 @@ import { NextResponse } from "next/server";
 export const runtime = "nodejs";
 const MAX_BYTES = 400_000; // 약 12초 분량
 
-type AzureWord = { Word: string; PronunciationAssessment?: { AccuracyScore: number; ErrorType?: string }; Phonemes?: { Phoneme: string; PronunciationAssessment?: { AccuracyScore: number } }[] };
-type AzureResult = { RecognitionStatus: string; DisplayText?: string; NBest?: { Display?: string; PronunciationAssessment?: { AccuracyScore: number }; Words?: AzureWord[] }[] };
+// 짧은 음성 REST 는 점수를 바로 붙여서(AccuracyScore), SDK 는 PronunciationAssessment 아래에 준다. 둘 다 읽는다.
+type Scored = { AccuracyScore?: number; ErrorType?: string; PronunciationAssessment?: { AccuracyScore?: number; ErrorType?: string } };
+type AzureWord = Scored & { Word: string; Phonemes?: (Scored & { Phoneme: string })[] };
+type AzureResult = { RecognitionStatus: string; DisplayText?: string; NBest?: (Scored & { Display?: string; Lexical?: string; Words?: AzureWord[] })[] };
+const acc = (x?: Scored) => x?.PronunciationAssessment?.AccuracyScore ?? x?.AccuracyScore ?? 0;
 
 export async function POST(req: Request) {
   const key = process.env.AZURE_SPEECH_KEY, region = process.env.AZURE_SPEECH_REGION;
@@ -31,9 +34,11 @@ export async function POST(req: Request) {
   const best = data.NBest?.[0];
   if (data.RecognitionStatus !== "Success" || !best) return NextResponse.json({ accuracy: 0, heard: "", phonemes: [] });
   const words = best.Words ?? [];
+  const err = words.map((w) => w.PronunciationAssessment?.ErrorType ?? w.ErrorType).find((e) => e && e !== "None");
   return NextResponse.json({
-    accuracy: best.PronunciationAssessment?.AccuracyScore ?? 0,
-    heard: (data.DisplayText ?? best.Display ?? "").replace(/[.?!,]/g, "").trim(),
-    phonemes: words.flatMap((w) => (w.Phonemes ?? []).map((p) => ({ ipa: p.Phoneme, score: p.PronunciationAssessment?.AccuracyScore ?? 0 }))),
+    accuracy: acc(best),
+    error: err ?? null, // Mispronunciation(잘못 발음) / Omission(빠뜨림) 등
+    phonemes: words.flatMap((w) => (w.Phonemes ?? []).map((p) => ({ ipa: p.Phoneme, score: acc(p) }))),
+    ...(process.env.PRON_DEBUG === "1" ? { raw: data } : {}),
   });
 }

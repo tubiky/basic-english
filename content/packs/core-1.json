@@ -4095,22 +4095,26 @@
     },
     {
      "id": "A1-q11",
-     "type": "write",
-     "prompt": "영작하세요: 나는 책을 읽는다.",
+     "type": "order",
+     "prompt": "나는 책을 읽는다.",
      "answer": "I read books.",
      "explain": "주어 I + 동사 read + 목적어",
-     "also_accept": [
-      "I read a book."
+     "tokens": [
+      "I",
+      "read",
+      "books"
      ]
     },
     {
      "id": "A1-q12",
-     "type": "write",
-     "prompt": "영작하세요: 아기가 잔다.",
+     "type": "order",
+     "prompt": "아기가 잔다.",
      "answer": "The baby sleeps.",
      "explain": "주어 The baby + 동사 sleeps",
-     "also_accept": [
-      "A baby sleeps."
+     "tokens": [
+      "The",
+      "baby",
+      "sleeps"
      ]
     }
    ],
@@ -4348,10 +4352,17 @@
     },
     {
      "id": "A2-q12",
-     "type": "write",
-     "prompt": "영작하세요: 우리 아버지는 의사이다.",
+     "type": "order",
+     "prompt": "우리 아버지는 의사이다.",
      "answer": "My father is a doctor.",
-     "explain": "My father + is + a doctor"
+     "explain": "My father + is + a doctor",
+     "tokens": [
+      "My",
+      "father",
+      "is",
+      "a",
+      "doctor"
+     ]
     }
    ],
    "battle": [
@@ -4591,12 +4602,16 @@
     },
     {
      "id": "A3-q12",
-     "type": "write",
-     "prompt": "영작하세요: 이 상자는 무겁지 않다.",
+     "type": "order",
+     "prompt": "이 상자는 무겁지 않다.",
      "answer": "This box is not heavy.",
      "explain": "be동사 + not",
-     "also_accept": [
-      "This box isn't heavy."
+     "tokens": [
+      "This",
+      "box",
+      "is",
+      "not",
+      "heavy"
      ]
     }
    ],
@@ -4821,19 +4836,29 @@
     },
     {
      "id": "A4-q11",
-     "type": "write",
-     "prompt": "영작하세요: 나는 우리 개를 사랑한다.",
+     "type": "order",
+     "prompt": "나는 우리 개를 사랑한다.",
      "answer": "I love my dog.",
-     "explain": "I + love + my dog"
+     "explain": "I + love + my dog",
+     "tokens": [
+      "I",
+      "love",
+      "my",
+      "dog"
+     ]
     },
     {
      "id": "A4-q12",
-     "type": "write",
-     "prompt": "영작하세요: 우리는 7시에 아침을 먹는다.",
+     "type": "order",
+     "prompt": "우리는 7시에 아침을 먹는다.",
      "answer": "We eat breakfast at seven.",
      "explain": "eat/have breakfast",
-     "also_accept": [
-      "We have breakfast at seven."
+     "tokens": [
+      "We",
+      "eat",
+      "breakfast",
+      "at",
+      "seven"
      ]
     }
    ],
@@ -5059,19 +5084,29 @@
     },
     {
      "id": "A5-q11",
-     "type": "write",
-     "prompt": "영작하세요: 그는 서울에 산다.",
+     "type": "order",
+     "prompt": "그는 서울에 산다.",
      "answer": "He lives in Seoul.",
-     "explain": "live → lives"
+     "explain": "live → lives",
+     "tokens": [
+      "He",
+      "lives",
+      "in",
+      "Seoul"
+     ]
     },
     {
      "id": "A5-q12",
-     "type": "write",
-     "prompt": "영작하세요: 우리 고양이는 많이 잔다.",
+     "type": "order",
+     "prompt": "우리 고양이는 많이 잔다.",
      "answer": "My cat sleeps a lot.",
      "explain": "sleep → sleeps",
-     "also_accept": [
-      "Our cat sleeps a lot."
+     "tokens": [
+      "My",
+      "cat",
+      "sleeps",
+      "a",
+      "lot"
      ]
     }
    ],

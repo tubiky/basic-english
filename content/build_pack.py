@@ -71,6 +71,9 @@ def build():
     for u in UNITS:
         quiz = []
         for n, (typ, prompt, ans, opts, expl) in enumerate(u["quiz"], 1):
+            # 영작은 채점이 흔들리므로 단어 배열로 낸다 (2026-12-19 결정)
+            if typ == "write":
+                typ, prompt, opts = "order", prompt.replace("영작하세요: ", ""), ans.rstrip(".?!").split()
             q = {"id": f"{u['id']}-q{n:02d}", "type": typ, "prompt": prompt, "answer": ans, "explain": expl}
             if typ == "choice":
                 q["options"] = opts

@@ -88,25 +88,43 @@ export function RecordPractice({ items, color, onDone }: { items: PracticeItem[]
             <button className="btn ghost grow" onClick={() => speak(it.word)}><Icon name="sound" size={18} />원어민</button>
             <button className="btn ghost grow" onClick={() => new Audio(mine.url).play()}><Icon name="sound" size={18} />내 목소리</button>
           </div>
-          {score ? (
-            <div style={{ marginTop: 12 }}>
-              <div className="row" style={{ justifyContent: "space-between" }}>
-                <span className="muted small">AI 발음 점수</span>
-                <span className="title" style={{ fontSize: 28, color: score.accuracy >= 80 ? "var(--green)" : score.accuracy >= 60 ? "var(--gold)" : "var(--red)" }}>{Math.round(score.accuracy)}%</span>
+          {score ? (() => {
+            // 이 단원에서 연습하는 소리의 점수를 크게 보여 준다 (Azure 는 [r] 을 ɹ 로 표기)
+            const want = it.target.replace(/[[\]]/g, "");
+            const alias: Record<string, string[]> = { r: ["r", "ɹ"], "dʒ": ["dʒ", "ʤ"], "tʃ": ["tʃ", "ʧ"] };
+            const keys = alias[want] ?? [want];
+            const tp = score.phonemes.find((p) => keys.includes(p.ipa));
+            const col = (n: number) => (n >= 70 ? "var(--green)" : n >= 40 ? "var(--gold)" : "var(--red)");
+            return (
+              <div style={{ marginTop: 12 }}>
+                <div className="grid2">
+                  {tp && (
+                    <div style={{ textAlign: "center" }}>
+                      <div className="small muted">{it.target} 소리</div>
+                      <div className="title" style={{ fontSize: 32, color: col(tp.score) }}>{Math.round(tp.score)}%</div>
+                    </div>
+                  )}
+                  <div style={{ textAlign: "center", gridColumn: tp ? undefined : "1 / -1" }}>
+                    <div className="small muted">단어 전체</div>
+                    <div className="title" style={{ fontSize: 32, color: col(score.accuracy) }}>{Math.round(score.accuracy)}%</div>
+                  </div>
+                </div>
+                <div className="row" style={{ flexWrap: "wrap", gap: 6, marginTop: 8, justifyContent: "center" }}>
+                  {score.phonemes.map((p, k) => (
+                    <span key={k} className="chip small" style={{ color: col(p.score), outline: p === tp ? `2px solid ${color}` : undefined }}>[{p.ipa === "ɹ" ? "r" : p.ipa}] {Math.round(p.score)}</span>
+                  ))}
+                </div>
+                <div className="small" style={{ marginTop: 8, textAlign: "center", color: tp ? col(tp.score) : col(score.accuracy) }}>
+                  {tp
+                    ? tp.score >= 70 ? `${it.target} 소리를 잘 냈어요!`
+                      : tp.score >= 40 ? `${it.target} 소리가 조금 약해요. 소리 카드의 입 모양을 다시 확인해 보세요.`
+                      : `${it.target} 소리가 잘 안 들려요.${it.partner ? ` ${it.partner.word} 처럼 들렸을 수 있어요.` : ""}`
+                    : score.accuracy >= 80 ? "잘했어요!" : "원어민 소리를 다시 듣고 따라 해 보세요."}
+                </div>
+                <div className="small dim" style={{ marginTop: 6, textAlign: "center" }}>AI 점수는 연습용 참고 점수예요.</div>
               </div>
-              <div className="row" style={{ flexWrap: "wrap", gap: 6, marginTop: 8 }}>
-                {score.phonemes.map((p, k) => (
-                  <span key={k} className="chip small" style={{ color: p.score >= 80 ? "var(--green)" : p.score >= 60 ? "var(--gold)" : "var(--red)" }}>[{p.ipa}] {Math.round(p.score)}</span>
-                ))}
-              </div>
-              {(() => {
-                const low = [...score.phonemes].sort((a, b) => a.score - b.score)[0];
-                if (score.accuracy >= 85) return <div className="small" style={{ marginTop: 8, color: "var(--green)" }}>아주 좋아요! 원어민에 가까운 발음이에요.</div>;
-                if (low && low.score < 70) return <div className="small" style={{ marginTop: 8, color: "var(--orange)" }}>[{low.ipa}] 소리를 더 연습해 보세요.{it.partner ? ` ${it.partner.word} 처럼 들렸을 수 있어요.` : ""}</div>;
-                return null;
-              })()}
-            </div>
-          ) : (
+            );
+          })() : (
             <div className="small muted" style={{ marginTop: 10 }}>두 소리를 번갈아 들으며 {it.target} 소리가 비슷한지 비교해 보세요.</div>
           )}
         </div>

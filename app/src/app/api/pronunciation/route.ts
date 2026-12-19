@@ -32,7 +32,7 @@ export async function POST(req: Request) {
   if (!res.ok) return NextResponse.json({ error: "azure " + res.status }, { status: 502 });
   const data = (await res.json()) as AzureResult;
   const best = data.NBest?.[0];
-  if (data.RecognitionStatus !== "Success" || !best) return NextResponse.json({ accuracy: 0, heard: "", phonemes: [] });
+  if (data.RecognitionStatus !== "Success" || !best) return NextResponse.json({ accuracy: 0, error: "NoMatch", phonemes: [] });
   const words = best.Words ?? [];
   const err = words.map((w) => w.PronunciationAssessment?.ErrorType ?? w.ErrorType).find((e) => e && e !== "None");
   return NextResponse.json({

@@ -17,6 +17,13 @@ export type IpaTrial = {
   stress: { word: string; syllables: string[]; stressed: number }[];
 };
 
+export type PhonicsUnit = {
+  id: string; no: number; kind: "letters" | "contrast"; title: string; quiz_label: string;
+  cards: { title: string; body: string }[];
+  sounds: { label: string; symbol: string; desc: string; words: IpaWord[] }[];
+  pairs: { a: string; a_ipa: string; b: string; b_ipa: string }[];
+};
+
 export type GrammarQuiz =
   | { id: string; type: "choice"; prompt: string; answer: string; options: string[]; explain: string }
   | { id: string; type: "order"; prompt: string; answer: string; tokens: string[]; explain: string }
@@ -32,5 +39,5 @@ export type GrammarUnit = {
 
 export type ContentPack = {
   pack: string; version: number;
-  vocab_sets: VocabSet[]; ipa_trials: IpaTrial[]; grammar_units: GrammarUnit[];
+  vocab_sets: VocabSet[]; ipa_trials: IpaTrial[]; grammar_units: GrammarUnit[]; phonics_units: PhonicsUnit[];
 };

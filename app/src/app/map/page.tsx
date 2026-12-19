@@ -2,7 +2,7 @@
 // 모험 지도: 지역별 스테이지. 앞 스테이지를 깨야 다음이 열린다.
 import { useState } from "react";
 import Link from "next/link";
-import { vocabSets, grammarUnits, ipaTrials } from "@/content";
+import { vocabSets, grammarUnits, ipaTrials, phonicsUnits } from "@/content";
 import { useProfile } from "@/lib/profile";
 import { unlocked } from "@/lib/progress";
 import { Nav } from "@/components/Nav";
@@ -13,6 +13,7 @@ type Node = { id: string; label: string; sub: string; href: string };
 const TABS = [
   { key: "forest", name: "시작의 숲", color: "#3FBF8F", bg: "#10251E", desc: "초등 기초 어휘" },
   { key: "village", name: "문장 마을", color: "#7FE0B4", bg: "#12262A", desc: "문법 A단계 · 문장의 기초" },
+  { key: "phonics", name: "파닉스", color: "#B38CFF", bg: "#1C1830", desc: "글자와 소리 · 비슷한 소리 비교와 녹음" },
   { key: "temple", name: "소리의 신전", color: "#FF8A5B", bg: "#2A1A16", desc: "발음기호 수련" },
 ] as const;
 
@@ -23,6 +24,7 @@ export default function MapPage() {
   const nodes: Node[] =
     tab === "forest" ? vocabSets().map((s) => ({ id: s.id, label: String(s.no), sub: s.theme, href: `/stage/${s.no}` }))
     : tab === "village" ? grammarUnits().map((u) => ({ id: u.id, label: u.id, sub: u.title, href: `/dungeon/${u.id}` }))
+    : tab === "phonics" ? phonicsUnits().map((u) => ({ id: u.id, label: String(u.no), sub: u.title, href: `/phonics/${u.no}` }))
     : ipaTrials().map((t) => ({ id: t.id, label: String(t.no), sub: t.title, href: `/temple/${t.no}` }));
   const T = TABS.find((x) => x.key === tab)!;
   const ids = nodes.map((n) => n.id);

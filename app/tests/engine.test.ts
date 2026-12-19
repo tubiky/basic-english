@@ -1,8 +1,8 @@
 import { describe, it, expect } from "vitest";
-import { PACKS, vocabSets, grammarUnits, ipaTrials } from "@/content";
+import { PACKS, vocabSets, grammarUnits, ipaTrials, phonicsUnits } from "@/content";
 import { validatePack } from "@/content/validate";
 import { grade, nearMiss } from "@/engine/card";
-import { meaningCards, ipaCards, spellingCards, pairCards, stressCards, grammarCards, battleGrammarCards, homophoneCards } from "@/engine/generators";
+import { meaningCards, ipaCards, spellingCards, pairCards, stressCards, grammarCards, battleGrammarCards, homophoneCards, soundLetterCards } from "@/engine/generators";
 import { nextSrs } from "@/engine/srs";
 import { levelFromXp, stars } from "@/engine/xp";
 import { memoryStore } from "@/store/memory";
@@ -58,6 +58,25 @@ describe("소리 구별", () => {
   });
   it("같은 소리 찾기는 수련 3에 6문제", () => {
     expect(homophoneCards(ipaTrials()[2])).toHaveLength(6);
+  });
+});
+
+describe("파닉스", () => {
+  it("12단원, 소리 비교 7단원", () => {
+    expect(phonicsUnits()).toHaveLength(12);
+    expect(phonicsUnits().filter((u) => u.kind === "contrast")).toHaveLength(7);
+  });
+  it("듣고 철자 고르기: 오답 보기는 정답과 소리가 다른 철자만", () => {
+    for (const u of phonicsUnits()) for (const c of soundLetterCards(u, 5)) {
+      if (c.answer.kind !== "pick") throw 0;
+      const sym = (l: string) => u.sounds.find((s) => s.label === l)!.symbol;
+      const ans = sym(c.answer.answer);
+      expect(c.answer.options.filter((o) => sym(o) === ans)).toHaveLength(1);
+      expect(grade(c, c.answer.answer)).toBe(true);
+    }
+  });
+  it("소리 비교 단어쌍은 발음기호가 다르다", () => {
+    for (const u of phonicsUnits()) for (const x of u.pairs) expect(x.a_ipa, `${x.a}/${x.b}`).not.toBe(x.b_ipa);
   });
 });
 

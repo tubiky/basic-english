@@ -1,6 +1,6 @@
 {
  "pack": "core-1",
- "version": 1,
+ "version": 2,
  "vocab_sets": [
   {
    "id": "V001",
@@ -5259,6 +5259,1758 @@
       "washs",
       "wash"
      ]
+    }
+   ]
+  }
+ ],
+ "phonics_units": [
+  {
+   "id": "F01",
+   "no": 1,
+   "kind": "letters",
+   "title": "자음 글자 1 (b ~ k)",
+   "quiz_label": "들리는 단어의 첫 글자는?",
+   "cards": [
+    {
+     "title": "글자에는 이름과 소리가 있다",
+     "body": "b 의 이름은 '비'지만, 단어 안에서 내는 소리는 [b] 하나다. 파닉스는 글자의 '소리'를 익히는 공부다."
+    },
+    {
+     "title": "소리만 짧게",
+     "body": "[b] 를 '브'처럼 길게 '으'를 붙이지 말고, 입술만 붙였다 떼며 짧게 낸다. 단어 끝 소리도 마찬가지다: bag 은 '배그'가 아니라 [bǽg]."
+    }
+   ],
+   "sounds": [
+    {
+     "label": "b",
+     "symbol": "[b]",
+     "desc": "두 입술을 붙였다가 떼면서 목을 울린다",
+     "words": [
+      {
+       "word": "bag",
+       "ipa": "[bǽg]"
+      },
+      {
+       "word": "bed",
+       "ipa": "[béd]"
+      },
+      {
+       "word": "bus",
+       "ipa": "[bʌ́s]"
+      }
+     ]
+    },
+    {
+     "label": "c",
+     "symbol": "[k]",
+     "desc": "혀 뒤쪽을 입천장에 붙였다 뗀다. c 뒤에 e, i, y 가 오면 [s] 소리 (city)",
+     "words": [
+      {
+       "word": "cat",
+       "ipa": "[kǽt]"
+      },
+      {
+       "word": "cup",
+       "ipa": "[kʌ́p]"
+      },
+      {
+       "word": "cake",
+       "ipa": "[kéik]"
+      }
+     ]
+    },
+    {
+     "label": "d",
+     "symbol": "[d]",
+     "desc": "혀끝을 윗잇몸에 붙였다 떼면서 목을 울린다",
+     "words": [
+      {
+       "word": "dog",
+       "ipa": "[dɔ́ːg]"
+      },
+      {
+       "word": "desk",
+       "ipa": "[désk]"
+      },
+      {
+       "word": "door",
+       "ipa": "[dɔ́ːr]"
+      }
+     ]
+    },
+    {
+     "label": "f",
+     "symbol": "[f]",
+     "desc": "윗니를 아랫입술에 살짝 대고 바람을 내보낸다 (ㅍ 이 아니다)",
+     "words": [
+      {
+       "word": "fish",
+       "ipa": "[fíʃ]"
+      },
+      {
+       "word": "five",
+       "ipa": "[fáiv]"
+      },
+      {
+       "word": "face",
+       "ipa": "[féis]"
+      }
+     ]
+    },
+    {
+     "label": "g",
+     "symbol": "[g]",
+     "desc": "혀 뒤쪽을 입천장에 붙였다 떼면서 목을 울린다",
+     "words": [
+      {
+       "word": "game",
+       "ipa": "[géim]"
+      },
+      {
+       "word": "girl",
+       "ipa": "[gə́ːrl]"
+      },
+      {
+       "word": "gold",
+       "ipa": "[góuld]"
+      }
+     ]
+    },
+    {
+     "label": "h",
+     "symbol": "[h]",
+     "desc": "입을 벌리고 목에서 바람만 '하' 하고 내보낸다",
+     "words": [
+      {
+       "word": "hat",
+       "ipa": "[hǽt]"
+      },
+      {
+       "word": "home",
+       "ipa": "[hóum]"
+      },
+      {
+       "word": "head",
+       "ipa": "[héd]"
+      }
+     ]
+    },
+    {
+     "label": "j",
+     "symbol": "[dʒ]",
+     "desc": "입술을 조금 내밀고 '쥐' 처럼 낸다",
+     "words": [
+      {
+       "word": "jam",
+       "ipa": "[dʒǽm]"
+      },
+      {
+       "word": "job",
+       "ipa": "[dʒɑ́b]"
+      },
+      {
+       "word": "jump",
+       "ipa": "[dʒʌ́mp]"
+      }
+     ]
+    },
+    {
+     "label": "k",
+     "symbol": "[k]",
+     "desc": "c 와 같은 소리. 혀 뒤쪽을 입천장에 붙였다 뗀다",
+     "words": [
+      {
+       "word": "kid",
+       "ipa": "[kíd]"
+      },
+      {
+       "word": "key",
+       "ipa": "[kíː]"
+      },
+      {
+       "word": "king",
+       "ipa": "[kíŋ]"
+      }
+     ]
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "id": "F02",
+   "no": 2,
+   "kind": "letters",
+   "title": "자음 글자 2 (l ~ z)",
+   "quiz_label": "들리는 단어의 첫 글자는?",
+   "cards": [
+    {
+     "title": "헷갈리는 짝은 따로 연습",
+     "body": "l 과 r, f 와 p, v 와 b, s 와 z 처럼 우리말에 없는 소리는 뒤의 '소리 비교' 수련에서 녹음하며 연습한다."
+    },
+    {
+     "title": "두 소리가 합쳐진 글자",
+     "body": "q 는 거의 언제나 u 와 함께 [kw] (queen), x 는 단어 끝에서 [ks] (box) 소리가 난다."
+    }
+   ],
+   "sounds": [
+    {
+     "label": "l",
+     "symbol": "[l]",
+     "desc": "혀끝을 윗니 뒤 잇몸에 붙인 채 소리 낸다",
+     "words": [
+      {
+       "word": "leg",
+       "ipa": "[lég]"
+      },
+      {
+       "word": "lion",
+       "ipa": "[láiən]"
+      },
+      {
+       "word": "look",
+       "ipa": "[lúk]"
+      }
+     ]
+    },
+    {
+     "label": "m",
+     "symbol": "[m]",
+     "desc": "입술을 다물고 콧소리를 낸다",
+     "words": [
+      {
+       "word": "man",
+       "ipa": "[mǽn]"
+      },
+      {
+       "word": "milk",
+       "ipa": "[mílk]"
+      },
+      {
+       "word": "moon",
+       "ipa": "[múːn]"
+      }
+     ]
+    },
+    {
+     "label": "n",
+     "symbol": "[n]",
+     "desc": "혀끝을 윗잇몸에 대고 콧소리를 낸다",
+     "words": [
+      {
+       "word": "nose",
+       "ipa": "[nóuz]"
+      },
+      {
+       "word": "nine",
+       "ipa": "[náin]"
+      },
+      {
+       "word": "name",
+       "ipa": "[néim]"
+      }
+     ]
+    },
+    {
+     "label": "p",
+     "symbol": "[p]",
+     "desc": "두 입술을 붙였다가 바람과 함께 터뜨린다 (목은 울리지 않음)",
+     "words": [
+      {
+       "word": "pen",
+       "ipa": "[pén]"
+      },
+      {
+       "word": "pig",
+       "ipa": "[píg]"
+      },
+      {
+       "word": "park",
+       "ipa": "[pɑ́ːrk]"
+      }
+     ]
+    },
+    {
+     "label": "qu",
+     "symbol": "[kw]",
+     "desc": "[k] 와 [w] 를 빠르게 이어서",
+     "words": [
+      {
+       "word": "queen",
+       "ipa": "[kwíːn]"
+      },
+      {
+       "word": "quick",
+       "ipa": "[kwík]"
+      },
+      {
+       "word": "quiet",
+       "ipa": "[kwáiət]"
+      }
+     ]
+    },
+    {
+     "label": "r",
+     "symbol": "[r]",
+     "desc": "혀끝을 뒤로 살짝 말고 어디에도 닿지 않게, 입술은 조금 오므린다",
+     "words": [
+      {
+       "word": "red",
+       "ipa": "[réd]"
+      },
+      {
+       "word": "run",
+       "ipa": "[rʌ́n]"
+      },
+      {
+       "word": "rain",
+       "ipa": "[réin]"
+      }
+     ]
+    },
+    {
+     "label": "s",
+     "symbol": "[s]",
+     "desc": "혀끝을 윗잇몸 가까이 두고 바람을 '스-' 하고 낸다",
+     "words": [
+      {
+       "word": "sun",
+       "ipa": "[sʌ́n]"
+      },
+      {
+       "word": "sit",
+       "ipa": "[sít]"
+      },
+      {
+       "word": "sock",
+       "ipa": "[sɑ́k]"
+      }
+     ]
+    },
+    {
+     "label": "t",
+     "symbol": "[t]",
+     "desc": "혀끝을 윗잇몸에 붙였다가 바람과 함께 뗀다 (목은 울리지 않음)",
+     "words": [
+      {
+       "word": "ten",
+       "ipa": "[tén]"
+      },
+      {
+       "word": "top",
+       "ipa": "[tɑ́p]"
+      },
+      {
+       "word": "tiger",
+       "ipa": "[táigər]"
+      }
+     ]
+    },
+    {
+     "label": "v",
+     "symbol": "[v]",
+     "desc": "윗니를 아랫입술에 대고 목을 울린다 (ㅂ 이 아니다)",
+     "words": [
+      {
+       "word": "van",
+       "ipa": "[vǽn]"
+      },
+      {
+       "word": "very",
+       "ipa": "[véri]"
+      },
+      {
+       "word": "vest",
+       "ipa": "[vést]"
+      }
+     ]
+    },
+    {
+     "label": "w",
+     "symbol": "[w]",
+     "desc": "입술을 동그랗게 오므렸다가 펴면서 '우' 로 시작",
+     "words": [
+      {
+       "word": "win",
+       "ipa": "[wín]"
+      },
+      {
+       "word": "water",
+       "ipa": "[wɔ́ːtər]"
+      },
+      {
+       "word": "week",
+       "ipa": "[wíːk]"
+      }
+     ]
+    },
+    {
+     "label": "x",
+     "symbol": "[ks]",
+     "desc": "단어 끝에서 [k] 와 [s] 를 이어서",
+     "words": [
+      {
+       "word": "box",
+       "ipa": "[bɑ́ks]"
+      },
+      {
+       "word": "six",
+       "ipa": "[síks]"
+      },
+      {
+       "word": "fox",
+       "ipa": "[fɑ́ks]"
+      }
+     ]
+    },
+    {
+     "label": "y",
+     "symbol": "[j]",
+     "desc": "혀를 '이' 자리에 두고 다음 모음으로 넘어간다",
+     "words": [
+      {
+       "word": "yes",
+       "ipa": "[jés]"
+      },
+      {
+       "word": "yellow",
+       "ipa": "[jélou]"
+      },
+      {
+       "word": "young",
+       "ipa": "[jʌ́ŋ]"
+      }
+     ]
+    },
+    {
+     "label": "z",
+     "symbol": "[z]",
+     "desc": "s 와 같은 자리에서 목을 울리며 '즈-' (벌 소리 zzz)",
+     "words": [
+      {
+       "word": "zoo",
+       "ipa": "[zúː]"
+      },
+      {
+       "word": "zero",
+       "ipa": "[zírou]"
+      },
+      {
+       "word": "zebra",
+       "ipa": "[zíːbrə]"
+      }
+     ]
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "id": "F03",
+   "no": 3,
+   "kind": "letters",
+   "title": "짧은 모음 (a e i o u)",
+   "quiz_label": "들리는 단어의 모음 글자는?",
+   "cards": [
+    {
+     "title": "자음 사이의 모음 하나",
+     "body": "cat, bed, sit, hot, cup 처럼 자음 사이에 모음 글자가 하나만 있으면 대개 '짧은 모음' 소리가 난다."
+    },
+    {
+     "title": "다섯 가지 짧은 소리",
+     "body": "a [æ] 입을 크게 벌린 '애', e [e] '에', i [i] 짧고 힘 뺀 '이', o [ɑ] 입을 크게 벌린 '아', u [ʌ] 짧고 힘 뺀 '어'"
+    }
+   ],
+   "sounds": [
+    {
+     "label": "a",
+     "symbol": "[æ]",
+     "desc": "턱을 아래로 크게 내리고 '애'",
+     "words": [
+      {
+       "word": "cat",
+       "ipa": "[kǽt]"
+      },
+      {
+       "word": "bag",
+       "ipa": "[bǽg]"
+      },
+      {
+       "word": "map",
+       "ipa": "[mǽp]"
+      }
+     ]
+    },
+    {
+     "label": "e",
+     "symbol": "[e]",
+     "desc": "입을 조금 열고 '에'",
+     "words": [
+      {
+       "word": "bed",
+       "ipa": "[béd]"
+      },
+      {
+       "word": "pen",
+       "ipa": "[pén]"
+      },
+      {
+       "word": "ten",
+       "ipa": "[tén]"
+      }
+     ]
+    },
+    {
+     "label": "i",
+     "symbol": "[i]",
+     "desc": "짧고 힘을 뺀 '이'",
+     "words": [
+      {
+       "word": "sit",
+       "ipa": "[sít]"
+      },
+      {
+       "word": "pig",
+       "ipa": "[píg]"
+      },
+      {
+       "word": "milk",
+       "ipa": "[mílk]"
+      }
+     ]
+    },
+    {
+     "label": "o",
+     "symbol": "[ɑ]",
+     "desc": "입을 크게 벌리고 '아'",
+     "words": [
+      {
+       "word": "hot",
+       "ipa": "[hɑ́t]"
+      },
+      {
+       "word": "box",
+       "ipa": "[bɑ́ks]"
+      },
+      {
+       "word": "top",
+       "ipa": "[tɑ́p]"
+      }
+     ]
+    },
+    {
+     "label": "u",
+     "symbol": "[ʌ]",
+     "desc": "입을 조금 벌리고 짧게 '어'",
+     "words": [
+      {
+       "word": "cup",
+       "ipa": "[kʌ́p]"
+      },
+      {
+       "word": "bus",
+       "ipa": "[bʌ́s]"
+      },
+      {
+       "word": "sun",
+       "ipa": "[sʌ́n]"
+      }
+     ]
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "id": "F04",
+   "no": 4,
+   "kind": "letters",
+   "title": "긴 모음과 마법의 e",
+   "quiz_label": "들리는 모음 소리의 철자는?",
+   "cards": [
+    {
+     "title": "마법의 e",
+     "body": "단어 끝의 e 는 소리가 나지 않지만, 앞 모음을 '자기 이름 소리'로 바꾼다. cap [kǽp] → cape [kéip], kit [kít] → kite [káit]"
+    },
+    {
+     "title": "모음 두 개가 나란히",
+     "body": "ee, ea 는 대개 길게 [iː]. see, tree, eat, sea"
+    }
+   ],
+   "sounds": [
+    {
+     "label": "a_e",
+     "symbol": "[ei]",
+     "desc": "'에이'",
+     "words": [
+      {
+       "word": "cake",
+       "ipa": "[kéik]"
+      },
+      {
+       "word": "name",
+       "ipa": "[néim]"
+      },
+      {
+       "word": "game",
+       "ipa": "[géim]"
+      }
+     ]
+    },
+    {
+     "label": "i_e",
+     "symbol": "[ai]",
+     "desc": "'아이'",
+     "words": [
+      {
+       "word": "five",
+       "ipa": "[fáiv]"
+      },
+      {
+       "word": "bike",
+       "ipa": "[báik]"
+      },
+      {
+       "word": "time",
+       "ipa": "[táim]"
+      }
+     ]
+    },
+    {
+     "label": "o_e",
+     "symbol": "[ou]",
+     "desc": "'오우'",
+     "words": [
+      {
+       "word": "home",
+       "ipa": "[hóum]"
+      },
+      {
+       "word": "nose",
+       "ipa": "[nóuz]"
+      },
+      {
+       "word": "rope",
+       "ipa": "[róup]"
+      }
+     ]
+    },
+    {
+     "label": "u_e",
+     "symbol": "[juː]",
+     "desc": "'유-'",
+     "words": [
+      {
+       "word": "cute",
+       "ipa": "[kjúːt]"
+      },
+      {
+       "word": "huge",
+       "ipa": "[hjúːdʒ]"
+      },
+      {
+       "word": "cube",
+       "ipa": "[kjúːb]"
+      }
+     ]
+    },
+    {
+     "label": "ee",
+     "symbol": "[iː]",
+     "desc": "길게 '이-'",
+     "words": [
+      {
+       "word": "see",
+       "ipa": "[síː]"
+      },
+      {
+       "word": "tree",
+       "ipa": "[tríː]"
+      },
+      {
+       "word": "sleep",
+       "ipa": "[slíːp]"
+      }
+     ]
+    }
+   ],
+   "pairs": [
+    {
+     "a": "cap",
+     "a_ipa": "[kǽp]",
+     "b": "cape",
+     "b_ipa": "[kéip]"
+    },
+    {
+     "a": "kit",
+     "a_ipa": "[kít]",
+     "b": "kite",
+     "b_ipa": "[káit]"
+    },
+    {
+     "a": "hop",
+     "a_ipa": "[hɑ́p]",
+     "b": "hope",
+     "b_ipa": "[hóup]"
+    },
+    {
+     "a": "cut",
+     "a_ipa": "[kʌ́t]",
+     "b": "cute",
+     "b_ipa": "[kjúːt]"
+    },
+    {
+     "a": "not",
+     "a_ipa": "[nɑ́t]",
+     "b": "note",
+     "b_ipa": "[nóut]"
+    },
+    {
+     "a": "pin",
+     "a_ipa": "[pín]",
+     "b": "pine",
+     "b_ipa": "[páin]"
+    }
+   ]
+  },
+  {
+   "id": "F05",
+   "no": 5,
+   "kind": "letters",
+   "title": "두 글자가 내는 한 소리",
+   "quiz_label": "들리는 소리의 철자는?",
+   "cards": [
+    {
+     "title": "두 글자, 한 소리",
+     "body": "sh, ch, th, ph, ck, ng, wh 는 두 글자가 합쳐 새로운 소리 하나를 낸다."
+    },
+    {
+     "title": "th 는 두 가지 소리",
+     "body": "think 의 th [θ] 는 목이 울리지 않고, this 의 th [ð] 는 목이 울린다. 혀끝을 윗니와 아랫니 사이에 살짝 내민다."
+    }
+   ],
+   "sounds": [
+    {
+     "label": "sh",
+     "symbol": "[ʃ]",
+     "desc": "입술을 내밀고 '쉬-' (조용히 하라는 소리)",
+     "words": [
+      {
+       "word": "ship",
+       "ipa": "[ʃíp]"
+      },
+      {
+       "word": "fish",
+       "ipa": "[fíʃ]"
+      },
+      {
+       "word": "shop",
+       "ipa": "[ʃɑ́p]"
+      }
+     ]
+    },
+    {
+     "label": "ch",
+     "symbol": "[tʃ]",
+     "desc": "입술을 내밀고 '취'",
+     "words": [
+      {
+       "word": "chair",
+       "ipa": "[tʃɛ́ər]"
+      },
+      {
+       "word": "lunch",
+       "ipa": "[lʌ́ntʃ]"
+      },
+      {
+       "word": "cheese",
+       "ipa": "[tʃíːz]"
+      }
+     ]
+    },
+    {
+     "label": "th (무성)",
+     "symbol": "[θ]",
+     "desc": "혀끝을 이 사이에 내밀고 바람만 (목 울림 없음)",
+     "words": [
+      {
+       "word": "think",
+       "ipa": "[θíŋk]"
+      },
+      {
+       "word": "three",
+       "ipa": "[θríː]"
+      },
+      {
+       "word": "bath",
+       "ipa": "[bǽθ]"
+      }
+     ]
+    },
+    {
+     "label": "th (유성)",
+     "symbol": "[ð]",
+     "desc": "혀끝을 이 사이에 내밀고 목을 울린다",
+     "words": [
+      {
+       "word": "this",
+       "ipa": "[ðís]"
+      },
+      {
+       "word": "that",
+       "ipa": "[ðǽt]"
+      },
+      {
+       "word": "mother",
+       "ipa": "[mʌ́ðər]"
+      }
+     ]
+    },
+    {
+     "label": "ph",
+     "symbol": "[f]",
+     "desc": "f 와 같은 소리",
+     "words": [
+      {
+       "word": "phone",
+       "ipa": "[fóun]"
+      },
+      {
+       "word": "photo",
+       "ipa": "[fóutou]"
+      },
+      {
+       "word": "graph",
+       "ipa": "[grǽf]"
+      }
+     ]
+    },
+    {
+     "label": "ng",
+     "symbol": "[ŋ]",
+     "desc": "혀 뒤쪽을 입천장에 대고 콧소리 '응' (g 를 따로 터뜨리지 않음)",
+     "words": [
+      {
+       "word": "sing",
+       "ipa": "[síŋ]"
+      },
+      {
+       "word": "ring",
+       "ipa": "[ríŋ]"
+      },
+      {
+       "word": "long",
+       "ipa": "[lɔ́ːŋ]"
+      }
+     ]
+    },
+    {
+     "label": "wh",
+     "symbol": "[w]",
+     "desc": "w 와 같은 소리",
+     "words": [
+      {
+       "word": "what",
+       "ipa": "[wʌ́t]"
+      },
+      {
+       "word": "when",
+       "ipa": "[wén]"
+      },
+      {
+       "word": "white",
+       "ipa": "[wáit]"
+      }
+     ]
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "id": "F06",
+   "no": 6,
+   "kind": "contrast",
+   "title": "[l] 과 [r]",
+   "quiz_label": "들리는 단어는?",
+   "cards": [
+    {
+     "title": "[l]: 혀끝이 닿는다",
+     "body": "혀끝을 윗니 뒤 잇몸에 꼭 붙인 채 소리 낸다. 우리말 '을라' 의 'ㄹㄹ' 느낌. 혀가 닿아 있는 것을 느껴 보자."
+    },
+    {
+     "title": "[r]: 혀끝이 어디에도 닿지 않는다",
+     "body": "혀끝을 뒤로 살짝 말고 공중에 띄운 채, 입술을 조금 오므려 '우' 로 시작하듯 낸다. right 는 '롸잇'에 가깝다."
+    },
+    {
+     "title": "연습 방법",
+     "body": "light 와 right 를 번갈아 말해 보자. 혀가 닿으면 [l], 닿지 않으면 [r]. 녹음해서 원어민 소리와 비교해 보자."
+    }
+   ],
+   "sounds": [
+    {
+     "label": "l",
+     "symbol": "[l]",
+     "desc": "혀끝을 윗잇몸에 붙인다",
+     "words": [
+      {
+       "word": "light",
+       "ipa": "[láit]"
+      },
+      {
+       "word": "long",
+       "ipa": "[lɔ́ːŋ]"
+      },
+      {
+       "word": "glass",
+       "ipa": "[glǽs]"
+      }
+     ]
+    },
+    {
+     "label": "r",
+     "symbol": "[r]",
+     "desc": "혀끝을 말고 띄운다, 입술은 오므림",
+     "words": [
+      {
+       "word": "right",
+       "ipa": "[ráit]"
+      },
+      {
+       "word": "wrong",
+       "ipa": "[rɔ́ːŋ]"
+      },
+      {
+       "word": "grass",
+       "ipa": "[grǽs]"
+      }
+     ]
+    }
+   ],
+   "pairs": [
+    {
+     "a": "light",
+     "a_ipa": "[láit]",
+     "b": "right",
+     "b_ipa": "[ráit]"
+    },
+    {
+     "a": "long",
+     "a_ipa": "[lɔ́ːŋ]",
+     "b": "wrong",
+     "b_ipa": "[rɔ́ːŋ]"
+    },
+    {
+     "a": "lane",
+     "a_ipa": "[léin]",
+     "b": "rain",
+     "b_ipa": "[réin]"
+    },
+    {
+     "a": "lock",
+     "a_ipa": "[lɑ́k]",
+     "b": "rock",
+     "b_ipa": "[rɑ́k]"
+    },
+    {
+     "a": "glass",
+     "a_ipa": "[glǽs]",
+     "b": "grass",
+     "b_ipa": "[grǽs]"
+    },
+    {
+     "a": "fly",
+     "a_ipa": "[flái]",
+     "b": "fry",
+     "b_ipa": "[frái]"
+    },
+    {
+     "a": "play",
+     "a_ipa": "[pléi]",
+     "b": "pray",
+     "b_ipa": "[préi]"
+    },
+    {
+     "a": "collect",
+     "a_ipa": "[kəlékt]",
+     "b": "correct",
+     "b_ipa": "[kərékt]"
+    },
+    {
+     "a": "law",
+     "a_ipa": "[lɔ́ː]",
+     "b": "raw",
+     "b_ipa": "[rɔ́ː]"
+    },
+    {
+     "a": "lamp",
+     "a_ipa": "[lǽmp]",
+     "b": "ramp",
+     "b_ipa": "[rǽmp]"
+    }
+   ]
+  },
+  {
+   "id": "F07",
+   "no": 7,
+   "kind": "contrast",
+   "title": "[f] 와 [p]",
+   "quiz_label": "들리는 단어는?",
+   "cards": [
+    {
+     "title": "[f]: 윗니 + 아랫입술",
+     "body": "윗니를 아랫입술 안쪽에 살짝 대고 그 틈으로 바람을 '프-' 하고 길게 내보낸다. 입술끼리는 붙지 않는다."
+    },
+    {
+     "title": "[p]: 두 입술",
+     "body": "두 입술을 꼭 붙였다가 바람과 함께 '퍼' 하고 터뜨린다. 소리를 길게 늘일 수 없다."
+    },
+    {
+     "title": "우리말 ㅍ 주의",
+     "body": "coffee 를 '커피' 로, fan 을 '팬' 으로 읽으면 [p] 소리가 된다. [f] 는 소리를 길게 늘일 수 있는지로 확인하자."
+    }
+   ],
+   "sounds": [
+    {
+     "label": "f",
+     "symbol": "[f]",
+     "desc": "윗니를 아랫입술에, 바람을 길게",
+     "words": [
+      {
+       "word": "fan",
+       "ipa": "[fǽn]"
+      },
+      {
+       "word": "fine",
+       "ipa": "[fáin]"
+      },
+      {
+       "word": "coffee",
+       "ipa": "[kɔ́ːfi]"
+      }
+     ]
+    },
+    {
+     "label": "p",
+     "symbol": "[p]",
+     "desc": "두 입술을 붙였다 터뜨림",
+     "words": [
+      {
+       "word": "pan",
+       "ipa": "[pǽn]"
+      },
+      {
+       "word": "pine",
+       "ipa": "[páin]"
+      },
+      {
+       "word": "copy",
+       "ipa": "[kɑ́pi]"
+      }
+     ]
+    }
+   ],
+   "pairs": [
+    {
+     "a": "fan",
+     "a_ipa": "[fǽn]",
+     "b": "pan",
+     "b_ipa": "[pǽn]"
+    },
+    {
+     "a": "fast",
+     "a_ipa": "[fǽst]",
+     "b": "past",
+     "b_ipa": "[pǽst]"
+    },
+    {
+     "a": "fine",
+     "a_ipa": "[fáin]",
+     "b": "pine",
+     "b_ipa": "[páin]"
+    },
+    {
+     "a": "fork",
+     "a_ipa": "[fɔ́ːrk]",
+     "b": "pork",
+     "b_ipa": "[pɔ́ːrk]"
+    },
+    {
+     "a": "feel",
+     "a_ipa": "[fíːl]",
+     "b": "peel",
+     "b_ipa": "[píːl]"
+    },
+    {
+     "a": "fool",
+     "a_ipa": "[fúːl]",
+     "b": "pool",
+     "b_ipa": "[púːl]"
+    },
+    {
+     "a": "fair",
+     "a_ipa": "[fɛ́ər]",
+     "b": "pair",
+     "b_ipa": "[pɛ́ər]"
+    },
+    {
+     "a": "full",
+     "a_ipa": "[fúl]",
+     "b": "pull",
+     "b_ipa": "[púl]"
+    },
+    {
+     "a": "wife",
+     "a_ipa": "[wáif]",
+     "b": "wipe",
+     "b_ipa": "[wáip]"
+    },
+    {
+     "a": "leaf",
+     "a_ipa": "[líːf]",
+     "b": "leap",
+     "b_ipa": "[líːp]"
+    }
+   ]
+  },
+  {
+   "id": "F08",
+   "no": 8,
+   "kind": "contrast",
+   "title": "[f] 와 [v]",
+   "quiz_label": "들리는 단어는?",
+   "cards": [
+    {
+     "title": "입 모양은 같다",
+     "body": "[f] 와 [v] 모두 윗니를 아랫입술에 대고 낸다."
+    },
+    {
+     "title": "차이는 목의 떨림",
+     "body": "목에 손을 대 보자. [f] 는 바람만 나오고 떨리지 않는다. [v] 는 '브-' 하고 목이 떨린다."
+    },
+    {
+     "title": "단어 끝에서도",
+     "body": "safe [séif] 와 save [séiv], leaf 와 leave 처럼 끝소리에서도 뜻이 바뀐다. [v] 앞의 모음은 조금 더 길게 들린다."
+    }
+   ],
+   "sounds": [
+    {
+     "label": "f",
+     "symbol": "[f]",
+     "desc": "떨림 없음",
+     "words": [
+      {
+       "word": "fan",
+       "ipa": "[fǽn]"
+      },
+      {
+       "word": "safe",
+       "ipa": "[séif]"
+      },
+      {
+       "word": "few",
+       "ipa": "[fjúː]"
+      }
+     ]
+    },
+    {
+     "label": "v",
+     "symbol": "[v]",
+     "desc": "목이 떨림",
+     "words": [
+      {
+       "word": "van",
+       "ipa": "[vǽn]"
+      },
+      {
+       "word": "save",
+       "ipa": "[séiv]"
+      },
+      {
+       "word": "view",
+       "ipa": "[vjúː]"
+      }
+     ]
+    }
+   ],
+   "pairs": [
+    {
+     "a": "fan",
+     "a_ipa": "[fǽn]",
+     "b": "van",
+     "b_ipa": "[vǽn]"
+    },
+    {
+     "a": "fine",
+     "a_ipa": "[fáin]",
+     "b": "vine",
+     "b_ipa": "[váin]"
+    },
+    {
+     "a": "few",
+     "a_ipa": "[fjúː]",
+     "b": "view",
+     "b_ipa": "[vjúː]"
+    },
+    {
+     "a": "fast",
+     "a_ipa": "[fǽst]",
+     "b": "vast",
+     "b_ipa": "[vǽst]"
+    },
+    {
+     "a": "safe",
+     "a_ipa": "[séif]",
+     "b": "save",
+     "b_ipa": "[séiv]"
+    },
+    {
+     "a": "leaf",
+     "a_ipa": "[líːf]",
+     "b": "leave",
+     "b_ipa": "[líːv]"
+    },
+    {
+     "a": "half",
+     "a_ipa": "[hǽf]",
+     "b": "have",
+     "b_ipa": "[hǽv]"
+    },
+    {
+     "a": "fail",
+     "a_ipa": "[féil]",
+     "b": "veil",
+     "b_ipa": "[véil]"
+    },
+    {
+     "a": "ferry",
+     "a_ipa": "[féri]",
+     "b": "very",
+     "b_ipa": "[véri]"
+    }
+   ]
+  },
+  {
+   "id": "F09",
+   "no": 9,
+   "kind": "contrast",
+   "title": "[b] 와 [v]",
+   "quiz_label": "들리는 단어는?",
+   "cards": [
+    {
+     "title": "[b]: 두 입술",
+     "body": "두 입술을 붙였다가 떼며 목을 울린다. 우리말 ㅂ 과 비슷하다."
+    },
+    {
+     "title": "[v]: 윗니 + 아랫입술",
+     "body": "입술끼리 붙이지 않는다. 윗니를 아랫입술에 대고 목을 울리며 '브-' 하고 길게 낸다."
+    },
+    {
+     "title": "very 는 '베리'가 아니다",
+     "body": "very, voice, love 의 v 를 ㅂ 으로 읽으면 berry(산딸기) 처럼 들린다."
+    }
+   ],
+   "sounds": [
+    {
+     "label": "b",
+     "symbol": "[b]",
+     "desc": "두 입술을 붙였다 뗌",
+     "words": [
+      {
+       "word": "best",
+       "ipa": "[bést]"
+      },
+      {
+       "word": "boat",
+       "ipa": "[bóut]"
+      },
+      {
+       "word": "berry",
+       "ipa": "[béri]"
+      }
+     ]
+    },
+    {
+     "label": "v",
+     "symbol": "[v]",
+     "desc": "윗니를 아랫입술에, 길게",
+     "words": [
+      {
+       "word": "vest",
+       "ipa": "[vést]"
+      },
+      {
+       "word": "vote",
+       "ipa": "[vóut]"
+      },
+      {
+       "word": "very",
+       "ipa": "[véri]"
+      }
+     ]
+    }
+   ],
+   "pairs": [
+    {
+     "a": "best",
+     "a_ipa": "[bést]",
+     "b": "vest",
+     "b_ipa": "[vést]"
+    },
+    {
+     "a": "ban",
+     "a_ipa": "[bǽn]",
+     "b": "van",
+     "b_ipa": "[vǽn]"
+    },
+    {
+     "a": "boat",
+     "a_ipa": "[bóut]",
+     "b": "vote",
+     "b_ipa": "[vóut]"
+    },
+    {
+     "a": "berry",
+     "a_ipa": "[béri]",
+     "b": "very",
+     "b_ipa": "[véri]"
+    },
+    {
+     "a": "bet",
+     "a_ipa": "[bét]",
+     "b": "vet",
+     "b_ipa": "[vét]"
+    },
+    {
+     "a": "base",
+     "a_ipa": "[béis]",
+     "b": "vase",
+     "b_ipa": "[véis]"
+    },
+    {
+     "a": "curb",
+     "a_ipa": "[kə́ːrb]",
+     "b": "curve",
+     "b_ipa": "[kə́ːrv]"
+    },
+    {
+     "a": "bent",
+     "a_ipa": "[bént]",
+     "b": "vent",
+     "b_ipa": "[vént]"
+    }
+   ]
+  },
+  {
+   "id": "F10",
+   "no": 10,
+   "kind": "contrast",
+   "title": "[s] 와 [z]",
+   "quiz_label": "들리는 단어는?",
+   "cards": [
+    {
+     "title": "입 모양은 같다",
+     "body": "혀끝을 윗잇몸 가까이 두고 좁은 틈으로 바람을 낸다."
+    },
+    {
+     "title": "[s] 는 바람, [z] 는 벌 소리",
+     "body": "[s] 는 '스-' 하고 바람만 나온다. [z] 는 같은 자리에서 목을 울려 '즈-' (벌이 날아가는 zzz 소리). 우리말 ㅈ 이 아니다."
+    },
+    {
+     "title": "단어 끝 -s 소리",
+     "body": "bus [bʌ́s] 와 buzz [bʌ́z], ice [áis] 와 eyes [áiz] 처럼 끝소리도 구별하자."
+    }
+   ],
+   "sounds": [
+    {
+     "label": "s",
+     "symbol": "[s]",
+     "desc": "바람만, 떨림 없음",
+     "words": [
+      {
+       "word": "sip",
+       "ipa": "[síp]"
+      },
+      {
+       "word": "bus",
+       "ipa": "[bʌ́s]"
+      },
+      {
+       "word": "price",
+       "ipa": "[práis]"
+      }
+     ]
+    },
+    {
+     "label": "z",
+     "symbol": "[z]",
+     "desc": "목이 떨림 (zzz)",
+     "words": [
+      {
+       "word": "zip",
+       "ipa": "[zíp]"
+      },
+      {
+       "word": "buzz",
+       "ipa": "[bʌ́z]"
+      },
+      {
+       "word": "prize",
+       "ipa": "[práiz]"
+      }
+     ]
+    }
+   ],
+   "pairs": [
+    {
+     "a": "sip",
+     "a_ipa": "[síp]",
+     "b": "zip",
+     "b_ipa": "[zíp]"
+    },
+    {
+     "a": "sue",
+     "a_ipa": "[súː]",
+     "b": "zoo",
+     "b_ipa": "[zúː]"
+    },
+    {
+     "a": "bus",
+     "a_ipa": "[bʌ́s]",
+     "b": "buzz",
+     "b_ipa": "[bʌ́z]"
+    },
+    {
+     "a": "ice",
+     "a_ipa": "[áis]",
+     "b": "eyes",
+     "b_ipa": "[áiz]"
+    },
+    {
+     "a": "race",
+     "a_ipa": "[réis]",
+     "b": "raise",
+     "b_ipa": "[réiz]"
+    },
+    {
+     "a": "price",
+     "a_ipa": "[práis]",
+     "b": "prize",
+     "b_ipa": "[práiz]"
+    },
+    {
+     "a": "place",
+     "a_ipa": "[pléis]",
+     "b": "plays",
+     "b_ipa": "[pléiz]"
+    },
+    {
+     "a": "rice",
+     "a_ipa": "[ráis]",
+     "b": "rise",
+     "b_ipa": "[ráiz]"
+    },
+    {
+     "a": "peace",
+     "a_ipa": "[píːs]",
+     "b": "peas",
+     "b_ipa": "[píːz]"
+    },
+    {
+     "a": "loose",
+     "a_ipa": "[lúːs]",
+     "b": "lose",
+     "b_ipa": "[lúːz]"
+    }
+   ]
+  },
+  {
+   "id": "F11",
+   "no": 11,
+   "kind": "contrast",
+   "title": "th 의 두 소리 [θ] [ð]",
+   "quiz_label": "들리는 단어는?",
+   "cards": [
+    {
+     "title": "혀끝을 이 사이로",
+     "body": "th 는 혀끝을 윗니와 아랫니 사이에 살짝 내밀고 낸다. 혀를 내밀지 않으면 [s] 나 [d] 로 들린다."
+    },
+    {
+     "title": "[θ]: 목이 울리지 않는다",
+     "body": "think, three, mouth 의 th. 혀를 내민 채 바람만 '쓰-'. think 를 '씽크' 로 읽으면 sink(싱크대) 가 된다."
+    },
+    {
+     "title": "[ð]: 목이 울린다",
+     "body": "this, they, mother 의 th. 혀를 내민 채 목을 울려 '드-'. they 를 '데이' 로 읽으면 day 가 된다."
+    },
+    {
+     "title": "같은 철자, 다른 소리",
+     "body": "bath [bǽθ] 목욕 / bathe [béið] 목욕하다, cloth [klɔ́ːθ] 천 / clothe [klóuð] 옷을 입히다"
+    }
+   ],
+   "sounds": [
+    {
+     "label": "th (무성)",
+     "symbol": "[θ]",
+     "desc": "혀를 이 사이에, 바람만",
+     "words": [
+      {
+       "word": "think",
+       "ipa": "[θíŋk]"
+      },
+      {
+       "word": "three",
+       "ipa": "[θríː]"
+      },
+      {
+       "word": "mouth",
+       "ipa": "[máuθ]"
+      }
+     ]
+    },
+    {
+     "label": "th (유성)",
+     "symbol": "[ð]",
+     "desc": "혀를 이 사이에, 목이 떨림",
+     "words": [
+      {
+       "word": "this",
+       "ipa": "[ðís]"
+      },
+      {
+       "word": "they",
+       "ipa": "[ðéi]"
+      },
+      {
+       "word": "mother",
+       "ipa": "[mʌ́ðər]"
+      }
+     ]
+    },
+    {
+     "label": "s",
+     "symbol": "[s]",
+     "desc": "혀를 내밀지 않음 (비교용)",
+     "words": [
+      {
+       "word": "sink",
+       "ipa": "[síŋk]"
+      },
+      {
+       "word": "sick",
+       "ipa": "[sík]"
+      },
+      {
+       "word": "mouse",
+       "ipa": "[máus]"
+      }
+     ]
+    },
+    {
+     "label": "d",
+     "symbol": "[d]",
+     "desc": "혀끝을 잇몸에 (비교용)",
+     "words": [
+      {
+       "word": "day",
+       "ipa": "[déi]"
+      },
+      {
+       "word": "dare",
+       "ipa": "[dɛ́ər]"
+      },
+      {
+       "word": "den",
+       "ipa": "[dén]"
+      }
+     ]
+    }
+   ],
+   "pairs": [
+    {
+     "a": "think",
+     "a_ipa": "[θíŋk]",
+     "b": "sink",
+     "b_ipa": "[síŋk]"
+    },
+    {
+     "a": "thank",
+     "a_ipa": "[θǽŋk]",
+     "b": "sank",
+     "b_ipa": "[sǽŋk]"
+    },
+    {
+     "a": "thick",
+     "a_ipa": "[θík]",
+     "b": "sick",
+     "b_ipa": "[sík]"
+    },
+    {
+     "a": "mouth",
+     "a_ipa": "[máuθ]",
+     "b": "mouse",
+     "b_ipa": "[máus]"
+    },
+    {
+     "a": "path",
+     "a_ipa": "[pǽθ]",
+     "b": "pass",
+     "b_ipa": "[pǽs]"
+    },
+    {
+     "a": "they",
+     "a_ipa": "[ðéi]",
+     "b": "day",
+     "b_ipa": "[déi]"
+    },
+    {
+     "a": "then",
+     "a_ipa": "[ðén]",
+     "b": "den",
+     "b_ipa": "[dén]"
+    },
+    {
+     "a": "those",
+     "a_ipa": "[ðóuz]",
+     "b": "doze",
+     "b_ipa": "[dóuz]"
+    },
+    {
+     "a": "there",
+     "a_ipa": "[ðɛ́ər]",
+     "b": "dare",
+     "b_ipa": "[dɛ́ər]"
+    },
+    {
+     "a": "bath",
+     "a_ipa": "[bǽθ]",
+     "b": "bathe",
+     "b_ipa": "[béið]"
+    },
+    {
+     "a": "cloth",
+     "a_ipa": "[klɔ́ːθ]",
+     "b": "clothe",
+     "b_ipa": "[klóuð]"
+    }
+   ]
+  },
+  {
+   "id": "F12",
+   "no": 12,
+   "kind": "contrast",
+   "title": "[d] 와 [t]",
+   "quiz_label": "들리는 단어는?",
+   "cards": [
+    {
+     "title": "같은 자리, 다른 떨림",
+     "body": "둘 다 혀끝을 윗잇몸에 붙였다 뗀다. [d] 는 목이 울리고, [t] 는 목이 울리지 않고 바람이 '트' 하고 나온다."
+    },
+    {
+     "title": "단어 끝이 더 어렵다",
+     "body": "bed 와 bet, card 와 cart 는 끝소리만 다르다. [d] 로 끝나면 앞 모음이 조금 길고 부드럽게, [t] 로 끝나면 짧게 끊긴다."
+    },
+    {
+     "title": "'으' 를 붙이지 않기",
+     "body": "bed 를 '베드', bet 을 '베트' 처럼 '으' 를 붙이면 영어답게 들리지 않는다. 혀만 닿고 끝낸다."
+    }
+   ],
+   "sounds": [
+    {
+     "label": "d",
+     "symbol": "[d]",
+     "desc": "목이 울림",
+     "words": [
+      {
+       "word": "down",
+       "ipa": "[dáun]"
+      },
+      {
+       "word": "dry",
+       "ipa": "[drái]"
+      },
+      {
+       "word": "bed",
+       "ipa": "[béd]"
+      }
+     ]
+    },
+    {
+     "label": "t",
+     "symbol": "[t]",
+     "desc": "목 울림 없이 바람",
+     "words": [
+      {
+       "word": "town",
+       "ipa": "[táun]"
+      },
+      {
+       "word": "try",
+       "ipa": "[trái]"
+      },
+      {
+       "word": "bet",
+       "ipa": "[bét]"
+      }
+     ]
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dime",
+     "a_ipa": "[dáim]",
+     "b": "time",
+     "b_ipa": "[táim]"
+    },
+    {
+     "a": "down",
+     "a_ipa": "[dáun]",
+     "b": "town",
+     "b_ipa": "[táun]"
+    },
+    {
+     "a": "dry",
+     "a_ipa": "[drái]",
+     "b": "try",
+     "b_ipa": "[trái]"
+    },
+    {
+     "a": "bed",
+     "a_ipa": "[béd]",
+     "b": "bet",
+     "b_ipa": "[bét]"
+    },
+    {
+     "a": "card",
+     "a_ipa": "[kɑ́ːrd]",
+     "b": "cart",
+     "b_ipa": "[kɑ́ːrt]"
+    },
+    {
+     "a": "sad",
+     "a_ipa": "[sǽd]",
+     "b": "sat",
+     "b_ipa": "[sǽt]"
+    },
+    {
+     "a": "ride",
+     "a_ipa": "[ráid]",
+     "b": "write",
+     "b_ipa": "[ráit]"
+    },
+    {
+     "a": "wide",
+     "a_ipa": "[wáid]",
+     "b": "white",
+     "b_ipa": "[wáit]"
+    },
+    {
+     "a": "need",
+     "a_ipa": "[níːd]",
+     "b": "neat",
+     "b_ipa": "[níːt]"
+    },
+    {
+     "a": "dent",
+     "a_ipa": "[dént]",
+     "b": "tent",
+     "b_ipa": "[tént]"
     }
    ]
   }

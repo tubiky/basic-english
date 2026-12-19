@@ -21,6 +21,10 @@ for t in p["ipa_trials"]:
     for h in t.get("homophones", []): words.update([h["a"], h["b"], *(w["word"] for w in h["wrong"])])
     words.update(x["word"] for x in t["decode"]); words.update(x["word"] for x in t["stress"])
 
+for u in p.get("phonics_units", []):
+    for snd in u["sounds"]: words.update(w["word"] for w in snd["words"])
+    for x in u["pairs"]: words.update([x["a"], x["b"]])
+
 k = Kokoro("kokoro-v1.0.onnx", "voices-v1.0.bin")
 index = json.loads(INDEX.read_text()) if INDEX.exists() else {}
 jobs = [(w, f"w/{w}.mp3", 0.85) for w in sorted(words)] + [(s, f"s/{hashlib.sha1(norm(s).encode()).hexdigest()[:12]}.mp3", 0.9) for s in sorted(sents)]

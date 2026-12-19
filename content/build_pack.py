@@ -9,6 +9,7 @@ from sets_1_10 import SETS
 from vocab_1_10 import V
 from ipa_trials_1_5 import TRIALS
 from grammar_a1_a5 import UNITS
+from phonics import PHONICS
 from ipa import to_ipa
 import cmudict
 
@@ -23,7 +24,7 @@ IPA_PICK = {
     "before": "[bifɔ́ːr]", "weekend": "[wíːkènd]", "live": "[lív]", "get": "[gét]",
     "want": "[wɔ́ːnt]", "use": "[júːz]", "new": "[njúː]", "good": "[gúd]", "nice": "[náis]",
     "every": "[évri]", "market": "[mɑ́ːrkit]", "restaurant": "[réstərənt]", "library": "[láibrèri]", "pencil": "[pénsəl]", "thirty": "[θə́ːrti]", "ear": "[íər]",
-    "doctor": "[dɑ́ktər]", "spring": "[spríŋ]", "sorry": "[sɔ́ːri]", "wind": "[wínd]", "umbrella": "[ʌmbrélə]",
+    "doctor": "[dɑ́ktər]", "spring": "[spríŋ]", "sorry": "[sɔ́ːri]", "coffee": "[kɔ́ːfi]", "raw": "[rɔ́ː]", "wind": "[wínd]", "umbrella": "[ʌmbrélə]",
 }
 POS = {"명": "noun", "동": "verb", "형": "adj", "부": "adv", "전": "prep", "감": "interj", "수": "num", "대": "pron"}
 
@@ -93,7 +94,15 @@ def build():
             "battle": [{"id": f"{u['id']}-b{n:02d}", "sentence": s, "answer": a, "wrong": w}
                        for n, (s, a, w) in enumerate(u["battle"], 1)],
         })
-    return {"pack": "core-1", "version": 1, "vocab_sets": vocab_sets, "ipa_trials": trials, "grammar_units": units}
+    phonics = []
+    for ph in PHONICS:
+        phonics.append({
+            "id": f"F{ph['no']:02d}", "no": ph["no"], "kind": ph["kind"], "title": ph["title"], "quiz_label": ph["quiz_label"],
+            "cards": [{"title": a, "body": b} for a, b in ph["cards"]],
+            "sounds": [{"label": l, "symbol": sym, "desc": d, "words": [{"word": w, "ipa": nfc(ipa_of(w))} for w in ws]} for l, sym, d, ws in ph["sounds"]],
+            "pairs": [{"a": a, "a_ipa": nfc(ipa_of(a)), "b": b, "b_ipa": nfc(ipa_of(b))} for a, b in ph["pairs"]],
+        })
+    return {"pack": "core-1", "version": 2, "vocab_sets": vocab_sets, "ipa_trials": trials, "grammar_units": units, "phonics_units": phonics}
 
 
 def validate(p):
@@ -124,6 +133,13 @@ def validate(p):
             if any(w["ipa"] == h["ipa"] for w in h["wrong"]): errs.append(f"{t['id']} 보기도 같은 소리: {h['a']}")
         for st in t["stress"]:
             if "".join(st["syllables"]).lower() != st["word"]: errs.append(f"{t['id']} 음절 {st['word']}")
+    bare = lambda x: "".join(c for c in unicodedata.normalize("NFD", x) if c not in "\u0301\u0300").strip("[]")
+    for ph in p["phonics_units"]:
+        for x in ph["pairs"]:
+            if x["a_ipa"] == x["b_ipa"]: errs.append(f"{ph['id']} 소리 구별 불가 (발음 같음): {x['a']}/{x['b']}")
+        for snd in ph["sounds"]:
+            for w in snd["words"]:
+                if bare(snd["symbol"]) not in bare(w["ipa"]): errs.append(f"{ph['id']} {snd['label']} {snd['symbol']} 소리가 {w['word']} {w['ipa']} 에 없음")
     raw = json.dumps(p, ensure_ascii=False)
     if "[[" in raw or "]]" in raw: errs.append("발음기호 괄호 중복")
     return errs

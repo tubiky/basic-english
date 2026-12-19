@@ -1,5 +1,5 @@
 // 콘텐츠 → 문제 카드. 새 게임·새 문제 유형은 여기에 생성기를 하나 추가한다.
-import type { VocabSet, Word, GrammarUnit, IpaTrial } from "@/content/types";
+import type { VocabSet, Word, GrammarUnit, IpaTrial, PhonicsUnit } from "@/content/types";
 import type { QuestionCard } from "./card";
 import { rng, sample, shuffle } from "./random";
 
@@ -37,7 +37,7 @@ export function spellingCards(set: VocabSet): QuestionCard[] {
 }
 
 /** 소리 구별(최소대립쌍): 들은 단어 고르기 */
-export function pairCards(trial: IpaTrial, seed = 1): QuestionCard[] {
+export function pairCards(trial: { id: string; pairs: IpaTrial["pairs"] }, seed = 1): QuestionCard[] {
   const r = rng(seed);
   return trial.pairs.map((p) => {
     const pickA = r() < 0.5;
@@ -59,6 +59,20 @@ export function homophoneCards(trial: IpaTrial, seed = 1): QuestionCard[] {
     prompt: h.a, sub: h.ipa, audio: h.a,
     answer: { kind: "pick", options: shuffle([h.b, ...h.wrong.map((w) => w.word)], r), answer: h.b },
     explain: `${h.a}와 ${h.b}는 철자는 달라도 둘 다 ${h.ipa}. ` + h.wrong.map((w) => `${w.word} ${w.ipa}`).join(", "),
+  }));
+}
+
+/** 파닉스: 단어를 듣고 그 소리의 철자 고르기 (보기는 소리가 다른 철자만) */
+export function soundLetterCards(unit: PhonicsUnit, seed = 1): QuestionCard[] {
+  const r = rng(seed);
+  return unit.sounds.flatMap((s) => s.words.map((w) => {
+    const wrong = sample(unit.sounds, 3, r, (x) => x.symbol === s.symbol).map((x) => x.label);
+    return {
+      id: `letter:${unit.id}:${w.word}`, itemId: `letter:${unit.id}:${s.label}`, skill: "listening" as const, label: unit.quiz_label,
+      prompt: "", audio: w.word,
+      answer: { kind: "pick" as const, options: shuffle([s.label, ...wrong], r), answer: s.label },
+      explain: `${w.word} ${w.ipa} — ${s.label} ${s.symbol}`,
+    };
   }));
 }
 

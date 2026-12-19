@@ -35,5 +35,10 @@ export function validatePack(p: ContentPack): string[] {
     for (const x of t.pairs) if (x.a_ipa === x.b_ipa) errs.push(`${t.id}: ${x.a}/${x.b} 발음이 같아 소리로 구별 불가`);
     for (const s of t.stress) if (s.syllables.join("").toLowerCase() !== s.word) errs.push(`${t.id}: ${s.word} 음절`);
   }
+  for (const u of p.phonics_units ?? []) {
+    dup(u.id);
+    for (const x of u.pairs) if (x.a_ipa === x.b_ipa) errs.push(`${u.id}: ${x.a}/${x.b} 발음이 같아 소리로 구별 불가`);
+    if (u.kind === "letters" && new Set(u.sounds.map((s) => s.label)).size !== u.sounds.length) errs.push(`${u.id}: 철자 이름 중복`);
+  }
   return errs;
 }

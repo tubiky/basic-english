@@ -2,7 +2,7 @@
 // 오늘: 내 상태, 몬스터 복습, 오늘의 목표, 이어서 할 곳
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { vocabSets, grammarUnits, ipaTrials } from "@/content";
+import { vocabSets, grammarUnits, ipaTrials, phonicsUnits } from "@/content";
 import { getStore } from "@/store";
 import { useProfile } from "@/lib/profile";
 import { quests, unlocked } from "@/lib/progress";
@@ -33,6 +33,7 @@ export default function Home() {
   const set = nextOf(vocabSets(), profile.stars);
   const unit = nextOf(grammarUnits(), profile.stars);
   const trial = nextOf(ipaTrials(), profile.stars);
+  const ph = nextOf(phonicsUnits(), profile.stars);
   const totalWords = 2000;
 
   return (
@@ -94,14 +95,18 @@ export default function Home() {
           </Link>
         </div>
 
-        <Link href={`/temple/${trial.no}`} className="row" style={{ padding: "14px 16px", borderRadius: 18, background: "#2A1A16", border: "1px solid #6A3A28", gap: 14 }}>
-          <Icon name="rune" size={30} color="var(--orange)" />
-          <div className="grow">
+        <div className="grid2">
+          <Link href={`/phonics/${ph.no}`} style={{ padding: 14, borderRadius: 18, background: "#1C1830", border: "1px solid #4A3A78", display: "flex", flexDirection: "column", gap: 6 }}>
+            <Icon name="sound" size={28} color="#B38CFF" />
+            <div className="small" style={{ color: "#CDB8FF" }}>파닉스 · {ph.no}</div>
+            <div style={{ fontWeight: 900, fontSize: 16 }}>{ph.title}</div>
+          </Link>
+          <Link href={`/temple/${trial.no}`} style={{ padding: 14, borderRadius: 18, background: "#2A1A16", border: "1px solid #6A3A28", display: "flex", flexDirection: "column", gap: 6 }}>
+            <Icon name="rune" size={28} color="var(--orange)" />
             <div className="small" style={{ color: "#F3B79E" }}>소리의 신전 · 수련 {trial.no}</div>
-            <div style={{ fontWeight: 900, fontSize: 17 }}>{trial.title}</div>
-          </div>
-          <Icon name="next" color="var(--muted)" />
-        </Link>
+            <div style={{ fontWeight: 900, fontSize: 16 }}>{trial.title}</div>
+          </Link>
+        </div>
 
         <Link href="/dex" className="card row" style={{ gap: 14 }}>
           <div style={{ width: 52, height: 52, borderRadius: "50%", border: "4px solid var(--gold)", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 900, fontSize: 13, color: "var(--gold)" }}>{Math.round((mastered / totalWords) * 100)}%</div>

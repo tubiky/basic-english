@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>소리의 신전 소리 구별</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Sans:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#10142E}
+a{color:#C7B8FF;text-decoration:none}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #10142E; color: #EEF0FA; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column; padding: 18px 20px 26px; gap: 14px">
+
+  <div style="display: flex; align-items: center; gap: 10px">
+    <a href="Map.dc.html" aria-label="나가기" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #1C2150"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C7B8FF" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    <div style="flex: 1">
+      <div style="font-size: 12px; color: #C7B8FF">소리의 신전 · 수련 11 · [r]과 [l]</div>
+      <div style="font-family: 'Black Han Sans', sans-serif; font-size: 22px; color: #B49CFF">소리 구별</div>
+    </div>
+    <div style="font-size: 14px; font-weight: 700; color: #C7B8FF">{{num}} / 10</div>
+  </div>
+
+  <div style="padding: 14px 16px; border-radius: 18px; background: #1A1F4A; border: 1px solid #3B3F86; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+    <div style="padding: 10px; border-radius: 14px; background: #232A63; text-align: center">
+      <div style="font-family: 'Noto Sans', sans-serif; font-size: 30px; font-weight: 700; color: #FFD36B">[r]</div>
+      <div style="font-size: 12px; color: #C7B8FF; line-height: 1.5">혀끝을 어디에도<br>대지 않고 말아서</div>
+    </div>
+    <div style="padding: 10px; border-radius: 14px; background: #232A63; text-align: center">
+      <div style="font-family: 'Noto Sans', sans-serif; font-size: 30px; font-weight: 700; color: #7FE0B4">[l]</div>
+      <div style="font-size: 12px; color: #C7B8FF; line-height: 1.5">혀끝을 윗니 뒤에<br>꼭 대고</div>
+    </div>
+  </div>
+
+  <div style="padding: 24px 18px; border-radius: 24px; background: #161B42; border: 1px solid #3B3F86; display: flex; flex-direction: column; align-items: center; gap: 12px">
+    <button onClick="{{play}}" aria-label="소리 듣기" style="width: 84px; height: 84px; border-radius: 50%; border: 0; background: #B49CFF; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 0 0 10px rgba(180,156,255,.18)">
+      <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#10142E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+    </button>
+    <div style="font-size: 15px; font-weight: 700">들은 단어를 고르세요</div>
+    <div style="font-size: 12px; color: #A9B0D6">눌러서 몇 번이든 다시 들을 수 있어요</div>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+    <sc-for list="{{options}}" as="o" hint-placeholder-count="2">
+      <button onClick="{{o.pick}}" style="padding: 16px 8px; border-radius: 18px; border: 2px solid {{o.border}}; background: {{o.bg}}; color: #EEF0FA; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 4px">
+        <span style="font-size: 26px; font-weight: 900">{{o.word}}</span>
+        <span style="font-family: 'Noto Sans', sans-serif; font-size: 18px; color: #FFD36B">{{o.ipa}}</span>
+        <span style="font-size: 13px; color: #A9B0D6">{{o.mean}}</span>
+      </button>
+    </sc-for>
+  </div>
+
+  <sc-if value="{{feedback}}" hint-placeholder-val="{{ false }}">
+    <div style="padding: 12px 14px; border-radius: 14px; background: {{feedbackBg}}; font-size: 14px; font-weight: 700; text-align: center">{{feedback}}</div>
+  </sc-if>
+
+  <div style="flex: 1"></div>
+  <div style="display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-radius: 16px; background: #161B42; font-size: 13px; color: #A9B0D6">
+    <span>소리 정확도 {{acc}}</span>
+    <button onClick="{{next}}" style="padding: 10px 16px; border-radius: 12px; border: 0; background: #B49CFF; color: #10142E; font-weight: 900; font-size: 14px; cursor: pointer">다음</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { i: 0, picked: null, right: 6, total: 7 }; }
+  speak(word) {
+    try { const u = new SpeechSynthesisUtterance(word); u.lang = 'en-US'; u.rate = 0.85; window.speechSynthesis.cancel(); window.speechSynthesis.speak(u); } catch (e) {}
+  }
+  renderVals() {
+    const Q = [
+      { a: { word: 'light', ipa: '[láit]', mean: '빛' }, b: { word: 'right', ipa: '[ráit]', mean: '오른쪽' }, ans: 1 },
+      { a: { word: 'rice', ipa: '[ráis]', mean: '쌀' }, b: { word: 'lice', ipa: '[láis]', mean: '이(벌레)' }, ans: 0 },
+      { a: { word: 'glass', ipa: '[glǽs]', mean: '유리' }, b: { word: 'grass', ipa: '[grǽs]', mean: '풀' }, ans: 1 },
+    ];
+    const q = Q[this.state.i % Q.length];
+    const picked = this.state.picked;
+    const options = [q.a, q.b].map((o, k) => {
+      let bg = '#1A1F4A', border = '#3B3F86';
+      if (picked !== null && k === q.ans) { bg = '#173D30'; border = '#3FBF8F'; }
+      else if (picked === k) { bg = '#3D1C26'; border = '#FF7A59'; }
+      return { ...o, bg, border, pick: () => {
+        if (this.state.picked !== null) return;
+        const ok = k === q.ans;
+        this.setState({ picked: k, right: this.state.right + (ok ? 1 : 0), total: this.state.total + 1 });
+      } };
+    });
+    const target = [q.a, q.b][q.ans];
+    const ok = picked === q.ans;
+    return {
+      options, num: (this.state.i % 10) + 4,
+      acc: Math.round((this.state.right / this.state.total) * 100) + '%',
+      play: () => this.speak(target.word),
+      feedback: picked === null ? '' : ok ? '정답! ' + target.ipa + ' 소리를 잘 구별했어요' : '정답은 ' + target.word + ' ' + target.ipa + ' · 한 번 더 들어 보세요',
+      feedbackBg: ok ? '#1F5A43' : '#4A2420',
+      next: () => this.setState({ i: this.state.i + 1, picked: null }),
+    };
+  }
+}
+</script>
+</body>
+</html>

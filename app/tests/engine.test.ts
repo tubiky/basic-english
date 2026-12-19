@@ -1,0 +1,89 @@
+import { describe, it, expect } from "vitest";
+import { PACKS, vocabSets, grammarUnits, ipaTrials } from "@/content";
+import { validatePack } from "@/content/validate";
+import { grade } from "@/engine/card";
+import { meaningCards, ipaCards, spellingCards, pairCards, stressCards, grammarCards, battleGrammarCards } from "@/engine/generators";
+import { nextSrs } from "@/engine/srs";
+import { levelFromXp, stars } from "@/engine/xp";
+import { memoryStore } from "@/store/memory";
+import { createSession } from "@/engine/session";
+import { isOn } from "@/config/flags";
+
+describe("콘텐츠", () => {
+  it("검사기 통과", () => { for (const p of PACKS) expect(validatePack(p)).toEqual([]); });
+  it("1차 분량", () => {
+    expect(vocabSets()).toHaveLength(10);
+    expect(grammarUnits().map((u) => u.id)).toEqual(["A1", "A2", "A3", "A4", "A5"]);
+    expect(ipaTrials()).toHaveLength(5);
+  });
+});
+
+describe("문제 카드", () => {
+  const pool = vocabSets().flatMap((s) => s.words);
+  it("뜻 고르기: 보기 4개, 정답 포함, 중복 없음", () => {
+    for (const c of meaningCards(vocabSets()[0], pool, 7)) {
+      if (c.answer.kind !== "pick") throw 0;
+      expect(c.answer.options).toHaveLength(4);
+      expect(new Set(c.answer.options).size).toBe(4);
+      expect(c.answer.options).toContain(c.answer.answer);
+    }
+  });
+  it("같은 시드면 같은 순서", () => {
+    expect(meaningCards(vocabSets()[1], pool, 3)).toEqual(meaningCards(vocabSets()[1], pool, 3));
+  });
+  it("채점: 대소문자·마침표·공백 무시, 다른 철자 인정", () => {
+    const spell = spellingCards(vocabSets()[0]).find((c) => c.itemId === "w-hello")!;
+    expect(grade(spell, " Hello ")).toBe(true);
+    expect(grade(spell, "hi")).toBe(true);
+    expect(grade(spell, "helo")).toBe(false);
+    const g = grammarCards(grammarUnits()[0]);
+    const order = g.find((c) => c.answer.kind === "order")!;
+    expect(grade(order, (order.answer as { answer: string }).answer.toUpperCase())).toBe(true);
+  });
+  it("모든 생성기가 정답을 맞게 채점", () => {
+    const t = ipaTrials();
+    const cards = [
+      ...ipaCards(t[3].decode), ...pairCards(t[3]), ...stressCards(t[1]),
+      ...grammarUnits().flatMap((u) => [...grammarCards(u), ...battleGrammarCards(u)]),
+    ];
+    for (const c of cards) expect(grade(c, c.answer.answer as never)).toBe(true);
+  });
+});
+
+describe("복습·XP", () => {
+  it("맞히면 상자가 오르고 틀리면 1로", () => {
+    let s = nextSrs(undefined, "w-x", true, 0);
+    expect(s.box).toBe(1);
+    s = nextSrs(s, "w-x", true, 0); expect(s.box).toBe(2); expect(s.due).toBe(3 * 86_400_000);
+    s = nextSrs(s, "w-x", false, 0); expect(s.box).toBe(1); expect(s.lapses).toBe(1);
+  });
+  it("레벨과 별", () => {
+    expect(levelFromXp(0).level).toBe(1);
+    expect(levelFromXp(100).level).toBe(2);
+    expect(stars(0.79)).toBe(0); expect(stars(0.85)).toBe(1); expect(stars(1)).toBe(3);
+  });
+});
+
+describe("학습 한 판", () => {
+  it("기록·복습·XP 가 함께 쌓인다", async () => {
+    const store = memoryStore();
+    const s = createSession(store, "stage", () => 1000);
+    const cards = spellingCards(vocabSets()[0]).slice(0, 3);
+    await s.answer(cards[0], "people", 900);
+    await s.answer(cards[1], "man", 800);
+    await s.answer(cards[2], "wrong", 700);
+    const r = await s.finish();
+    expect(r).toMatchObject({ right: 2, total: 3 });
+    expect(r.xp).toBe(10 + 12 + 2);
+    expect(await store.attempts()).toHaveLength(3);
+    expect((await store.getSrs("w-woman"))!.box).toBe(1);
+  });
+});
+
+describe("기능 스위치", () => {
+  it("반별 설정이 기본값을 덮는다", () => {
+    expect(isOn("battle")).toBe(false);
+    expect(isOn("battle", { battle: true })).toBe(true);
+    expect(isOn("battle", { battle: true }, { battle: false })).toBe(false);
+  });
+});

@@ -1,0 +1,5172 @@
+{
+ "pack": "core-1",
+ "version": 1,
+ "vocab_sets": [
+  {
+   "id": "V001",
+   "no": 1,
+   "theme": "사람과 인사",
+   "words": [
+    {
+     "id": "w-people",
+     "word": "people",
+     "ipa": "[píːpl]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "사람들",
+     "example": "Many people live in this city.",
+     "example_ko": "많은 사람들이 이 도시에 산다.",
+     "note": "단수는 person",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-man",
+     "word": "man",
+     "ipa": "[mǽn]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "남자, 사람",
+     "example": "The man is my uncle.",
+     "example_ko": "그 남자는 우리 삼촌이다.",
+     "note": "복수 men",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-woman",
+     "word": "woman",
+     "ipa": "[wúmən]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "여자",
+     "example": "The woman is a doctor.",
+     "example_ko": "그 여자는 의사이다.",
+     "note": "복수 women [wímin]",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-boy",
+     "word": "boy",
+     "ipa": "[bɔ́i]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "소년, 남자아이",
+     "example": "The boy is very tall.",
+     "example_ko": "그 소년은 키가 아주 크다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-girl",
+     "word": "girl",
+     "ipa": "[gə́ːrl]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "소녀, 여자아이",
+     "example": "The girl likes music.",
+     "example_ko": "그 소녀는 음악을 좋아한다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-child",
+     "word": "child",
+     "ipa": "[tʃáild]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "아이, 어린이",
+     "example": "Every child needs love.",
+     "example_ko": "모든 아이에게는 사랑이 필요하다.",
+     "note": "복수 children",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-baby",
+     "word": "baby",
+     "ipa": "[béibi]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "아기",
+     "example": "The baby is sleeping.",
+     "example_ko": "아기가 자고 있다.",
+     "note": "복수 babies",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-friend",
+     "word": "friend",
+     "ipa": "[frénd]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "친구",
+     "example": "She is my best friend.",
+     "example_ko": "그녀는 나의 가장 친한 친구이다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-family",
+     "word": "family",
+     "ipa": "[fǽməli]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "가족",
+     "example": "I love my family.",
+     "example_ko": "나는 우리 가족을 사랑한다.",
+     "note": "복수 families",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-mother",
+     "word": "mother",
+     "ipa": "[mʌ́ðər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "어머니",
+     "example": "My mother is a teacher.",
+     "example_ko": "우리 어머니는 선생님이시다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-father",
+     "word": "father",
+     "ipa": "[fɑ́ðər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "아버지",
+     "example": "My father cooks dinner.",
+     "example_ko": "우리 아버지가 저녁을 요리하신다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-brother",
+     "word": "brother",
+     "ipa": "[brʌ́ðər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "형, 오빠, 남동생",
+     "example": "I have one brother.",
+     "example_ko": "나는 남자 형제가 한 명 있다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-sister",
+     "word": "sister",
+     "ipa": "[sístər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "언니, 누나, 여동생",
+     "example": "My sister is ten years old.",
+     "example_ko": "내 여동생은 열 살이다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-name",
+     "word": "name",
+     "ipa": "[néim]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "이름",
+     "example": "What is your name?",
+     "example_ko": "네 이름은 뭐니?",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-hello",
+     "word": "hello",
+     "ipa": "[həlóu]",
+     "pos": [
+      "interj"
+     ],
+     "pos_ko": "감",
+     "meaning": "안녕(하세요)",
+     "example": "Hello, nice to meet you.",
+     "example_ko": "안녕하세요, 만나서 반가워요.",
+     "note": "hi, hey 도 같은 뜻",
+     "level": "elem",
+     "alts": [
+      "hey",
+      "hi"
+     ]
+    },
+    {
+     "id": "w-goodbye",
+     "word": "goodbye",
+     "ipa": "[gùdbái]",
+     "pos": [
+      "interj"
+     ],
+     "pos_ko": "감",
+     "meaning": "잘 가, 안녕히 가세요",
+     "example": "Goodbye, see you tomorrow.",
+     "example_ko": "잘 가, 내일 보자.",
+     "note": "bye 로도 씀",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-thank",
+     "word": "thank",
+     "ipa": "[θǽŋk]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "고마워하다",
+     "example": "Thank you for your help.",
+     "example_ko": "도와줘서 고마워.",
+     "note": "thanks 고마워",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-please",
+     "word": "please",
+     "ipa": "[plíːz]",
+     "pos": [
+      "adv"
+     ],
+     "pos_ko": "부",
+     "meaning": "제발, 부디 (부탁할 때)",
+     "example": "Please sit down.",
+     "example_ko": "앉으세요.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-sorry",
+     "word": "sorry",
+     "ipa": "[sɑ́ri]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "미안한, 안된",
+     "example": "I am sorry I am late.",
+     "example_ko": "늦어서 미안해.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-welcome",
+     "word": "welcome",
+     "ipa": "[wélkəm]",
+     "pos": [
+      "verb",
+      "interj"
+     ],
+     "pos_ko": "동·감",
+     "meaning": "환영하다, 환영합니다",
+     "example": "Welcome to our school.",
+     "example_ko": "우리 학교에 온 것을 환영해.",
+     "note": "You're welcome. 천만에요.",
+     "level": "elem",
+     "alts": []
+    }
+   ]
+  },
+  {
+   "id": "V002",
+   "no": 2,
+   "theme": "학교",
+   "words": [
+    {
+     "id": "w-school",
+     "word": "school",
+     "ipa": "[skúːl]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "학교",
+     "example": "I walk to school.",
+     "example_ko": "나는 걸어서 학교에 간다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-class",
+     "word": "class",
+     "ipa": "[klǽs]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "반, 수업",
+     "example": "Our class starts at nine.",
+     "example_ko": "우리 수업은 9시에 시작한다.",
+     "note": "복수 classes",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-teach",
+     "word": "teach",
+     "ipa": "[tíːtʃ]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "가르치다",
+     "example": "She teaches English.",
+     "example_ko": "그녀는 영어를 가르친다.",
+     "note": "teach - taught - taught, teacher 선생님",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-learn",
+     "word": "learn",
+     "ipa": "[lə́ːrn]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "배우다",
+     "example": "We learn new words every day.",
+     "example_ko": "우리는 매일 새 단어를 배운다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-study",
+     "word": "study",
+     "ipa": "[stʌ́di]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "공부하다",
+     "example": "I study at the library.",
+     "example_ko": "나는 도서관에서 공부한다.",
+     "note": "studies, studied",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-read",
+     "word": "read",
+     "ipa": "[ríːd]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "읽다",
+     "example": "I read a book every night.",
+     "example_ko": "나는 매일 밤 책을 읽는다.",
+     "note": "read[ríːd] - read[réd] - read[réd]",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-write",
+     "word": "write",
+     "ipa": "[ráit]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "쓰다",
+     "example": "Write your name here.",
+     "example_ko": "여기에 네 이름을 써라.",
+     "note": "write - wrote - written",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-book",
+     "word": "book",
+     "ipa": "[búk]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "책",
+     "example": "This book is very fun.",
+     "example_ko": "이 책은 아주 재미있다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-word",
+     "word": "word",
+     "ipa": "[wə́ːrd]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "단어, 말",
+     "example": "I know this word.",
+     "example_ko": "나는 이 단어를 안다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-question",
+     "word": "question",
+     "ipa": "[kwéstʃən]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "질문, 문제",
+     "example": "Can I ask a question?",
+     "example_ko": "질문 하나 해도 될까요?",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-answer",
+     "word": "answer",
+     "ipa": "[ǽnsər]",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "pos_ko": "명·동",
+     "meaning": "대답(하다), 답",
+     "example": "I know the answer.",
+     "example_ko": "나는 답을 안다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-test",
+     "word": "test",
+     "ipa": "[tést]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "시험",
+     "example": "We have a test today.",
+     "example_ko": "우리는 오늘 시험이 있다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-homework",
+     "word": "homework",
+     "ipa": "[hóumwə̀ːrk]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "숙제",
+     "example": "Did you finish your homework?",
+     "example_ko": "너 숙제 다 했니?",
+     "note": "셀 수 없음: a homework (X)",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-pencil",
+     "word": "pencil",
+     "ipa": "[pénsəl]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "연필",
+     "example": "Can I use your pencil?",
+     "example_ko": "네 연필 좀 써도 될까?",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-paper",
+     "word": "paper",
+     "ipa": "[péipər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "종이",
+     "example": "Write it on the paper.",
+     "example_ko": "그것을 종이에 써라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-desk",
+     "word": "desk",
+     "ipa": "[désk]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "책상",
+     "example": "My bag is on the desk.",
+     "example_ko": "내 가방은 책상 위에 있다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-lesson",
+     "word": "lesson",
+     "ipa": "[lésn]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "수업, 교훈",
+     "example": "The English lesson was fun.",
+     "example_ko": "영어 수업은 재미있었다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-page",
+     "word": "page",
+     "ipa": "[péidʒ]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "쪽, 페이지",
+     "example": "Open your book to page ten.",
+     "example_ko": "책 10쪽을 펴라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-note",
+     "word": "note",
+     "ipa": "[nóut]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "메모, 쪽지",
+     "example": "I left a note on your desk.",
+     "example_ko": "네 책상에 쪽지를 남겼어.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-library",
+     "word": "library",
+     "ipa": "[láibrèri]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "도서관",
+     "example": "The library is quiet.",
+     "example_ko": "도서관은 조용하다.",
+     "note": "복수 libraries",
+     "level": "elem",
+     "alts": []
+    }
+   ]
+  },
+  {
+   "id": "V003",
+   "no": 3,
+   "theme": "시간",
+   "words": [
+    {
+     "id": "w-time",
+     "word": "time",
+     "ipa": "[táim]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "시간, 때, 번",
+     "example": "What time is it now?",
+     "example_ko": "지금 몇 시니?",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-day",
+     "word": "day",
+     "ipa": "[déi]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "날, 낮",
+     "example": "Have a nice day!",
+     "example_ko": "좋은 하루 보내!",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-night",
+     "word": "night",
+     "ipa": "[náit]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "밤",
+     "example": "I sleep at night.",
+     "example_ko": "나는 밤에 잔다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-week",
+     "word": "week",
+     "ipa": "[wíːk]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "주, 일주일",
+     "example": "I see her every week.",
+     "example_ko": "나는 매주 그녀를 본다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-month",
+     "word": "month",
+     "ipa": "[mʌ́nθ]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "달, 월",
+     "example": "My birthday is next month.",
+     "example_ko": "내 생일은 다음 달이다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-year",
+     "word": "year",
+     "ipa": "[jíər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "해, 년, 살",
+     "example": "He is fifteen years old.",
+     "example_ko": "그는 열다섯 살이다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-today",
+     "word": "today",
+     "ipa": "[tədéi]",
+     "pos": [
+      "adv",
+      "noun"
+     ],
+     "pos_ko": "부·명",
+     "meaning": "오늘",
+     "example": "It is cold today.",
+     "example_ko": "오늘은 춥다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-tomorrow",
+     "word": "tomorrow",
+     "ipa": "[təmɑ́rou]",
+     "pos": [
+      "adv",
+      "noun"
+     ],
+     "pos_ko": "부·명",
+     "meaning": "내일",
+     "example": "See you tomorrow.",
+     "example_ko": "내일 보자.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-yesterday",
+     "word": "yesterday",
+     "ipa": "[jéstərdèi]",
+     "pos": [
+      "adv",
+      "noun"
+     ],
+     "pos_ko": "부·명",
+     "meaning": "어제",
+     "example": "I was busy yesterday.",
+     "example_ko": "나는 어제 바빴다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-morning",
+     "word": "morning",
+     "ipa": "[mɔ́ːrniŋ]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "아침, 오전",
+     "example": "Good morning, everyone.",
+     "example_ko": "모두 좋은 아침이에요.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-afternoon",
+     "word": "afternoon",
+     "ipa": "[æ̀ftərnúːn]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "오후",
+     "example": "We play soccer in the afternoon.",
+     "example_ko": "우리는 오후에 축구를 한다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-evening",
+     "word": "evening",
+     "ipa": "[íːvniŋ]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "저녁",
+     "example": "I watch TV in the evening.",
+     "example_ko": "나는 저녁에 TV를 본다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-hour",
+     "word": "hour",
+     "ipa": "[áuər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "시간 (60분)",
+     "example": "I studied for two hours.",
+     "example_ko": "나는 두 시간 동안 공부했다.",
+     "note": "h는 소리 나지 않음 [áuər]",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-early",
+     "word": "early",
+     "ipa": "[ə́ːrli]",
+     "pos": [
+      "adj",
+      "adv"
+     ],
+     "pos_ko": "형·부",
+     "meaning": "이른, 일찍",
+     "example": "I get up early.",
+     "example_ko": "나는 일찍 일어난다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-late",
+     "word": "late",
+     "ipa": "[léit]",
+     "pos": [
+      "adj",
+      "adv"
+     ],
+     "pos_ko": "형·부",
+     "meaning": "늦은, 늦게",
+     "example": "Don't be late for school.",
+     "example_ko": "학교에 늦지 마라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-now",
+     "word": "now",
+     "ipa": "[náu]",
+     "pos": [
+      "adv"
+     ],
+     "pos_ko": "부",
+     "meaning": "지금",
+     "example": "I am busy now.",
+     "example_ko": "나는 지금 바쁘다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-ago",
+     "word": "ago",
+     "ipa": "[əgóu]",
+     "pos": [
+      "adv"
+     ],
+     "pos_ko": "부",
+     "meaning": "~ 전에",
+     "example": "I met him two days ago.",
+     "example_ko": "나는 이틀 전에 그를 만났다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-before",
+     "word": "before",
+     "ipa": "[bifɔ́ːr]",
+     "pos": [
+      "prep",
+      "adv"
+     ],
+     "pos_ko": "전·부",
+     "meaning": "~ 전에",
+     "example": "Wash your hands before lunch.",
+     "example_ko": "점심 먹기 전에 손을 씻어라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-after",
+     "word": "after",
+     "ipa": "[ǽftər]",
+     "pos": [
+      "prep",
+      "adv"
+     ],
+     "pos_ko": "전·부",
+     "meaning": "~ 후에",
+     "example": "Let's play after school.",
+     "example_ko": "방과 후에 놀자.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-weekend",
+     "word": "weekend",
+     "ipa": "[wíːkènd]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "주말",
+     "example": "What did you do on the weekend?",
+     "example_ko": "주말에 뭐 했니?",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    }
+   ]
+  },
+  {
+   "id": "V004",
+   "no": 4,
+   "theme": "집",
+   "words": [
+    {
+     "id": "w-home",
+     "word": "home",
+     "ipa": "[hóum]",
+     "pos": [
+      "noun",
+      "adv"
+     ],
+     "pos_ko": "명·부",
+     "meaning": "집, 집에",
+     "example": "I go home at five.",
+     "example_ko": "나는 5시에 집에 간다.",
+     "note": "go home (to 없이)",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-house",
+     "word": "house",
+     "ipa": "[háus]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "집, 주택",
+     "example": "Their house is big.",
+     "example_ko": "그들의 집은 크다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-room",
+     "word": "room",
+     "ipa": "[rúːm]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "방",
+     "example": "My room is small.",
+     "example_ko": "내 방은 작다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-door",
+     "word": "door",
+     "ipa": "[dɔ́ːr]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "문",
+     "example": "Please close the door.",
+     "example_ko": "문을 닫아 주세요.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-window",
+     "word": "window",
+     "ipa": "[wíndou]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "창문",
+     "example": "Open the window, please.",
+     "example_ko": "창문을 열어 주세요.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-bed",
+     "word": "bed",
+     "ipa": "[béd]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "침대",
+     "example": "I go to bed at ten.",
+     "example_ko": "나는 10시에 잠자리에 든다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-table",
+     "word": "table",
+     "ipa": "[téibl]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "탁자, 식탁",
+     "example": "The food is on the table.",
+     "example_ko": "음식이 식탁 위에 있다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-chair",
+     "word": "chair",
+     "ipa": "[tʃɛ́ər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "의자",
+     "example": "Sit on the chair.",
+     "example_ko": "의자에 앉아라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-kitchen",
+     "word": "kitchen",
+     "ipa": "[kítʃən]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "부엌",
+     "example": "Mom is in the kitchen.",
+     "example_ko": "엄마는 부엌에 계신다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-floor",
+     "word": "floor",
+     "ipa": "[flɔ́ːr]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "바닥, 층",
+     "example": "The cat is on the floor.",
+     "example_ko": "고양이가 바닥에 있다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-wall",
+     "word": "wall",
+     "ipa": "[wɔ́ːl]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "벽",
+     "example": "There is a clock on the wall.",
+     "example_ko": "벽에 시계가 있다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-bath",
+     "word": "bath",
+     "ipa": "[bǽθ]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "목욕",
+     "example": "I take a bath every night.",
+     "example_ko": "나는 매일 밤 목욕을 한다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-sleep",
+     "word": "sleep",
+     "ipa": "[slíːp]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "자다",
+     "example": "The baby sleeps a lot.",
+     "example_ko": "아기는 잠을 많이 잔다.",
+     "note": "sleep - slept - slept",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-wake",
+     "word": "wake",
+     "ipa": "[wéik]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "깨다, 깨우다",
+     "example": "I wake up at seven.",
+     "example_ko": "나는 7시에 잠에서 깬다.",
+     "note": "wake - woke - woken",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-eat",
+     "word": "eat",
+     "ipa": "[íːt]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "먹다",
+     "example": "We eat lunch at noon.",
+     "example_ko": "우리는 정오에 점심을 먹는다.",
+     "note": "eat - ate - eaten",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-drink",
+     "word": "drink",
+     "ipa": "[dríŋk]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "마시다",
+     "example": "Drink a lot of water.",
+     "example_ko": "물을 많이 마셔라.",
+     "note": "drink - drank - drunk",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-cook",
+     "word": "cook",
+     "ipa": "[kúk]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "요리하다",
+     "example": "My father cooks well.",
+     "example_ko": "우리 아버지는 요리를 잘하신다.",
+     "note": "cook 요리사도 됨",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-wash",
+     "word": "wash",
+     "ipa": "[wɑ́ʃ]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "씻다",
+     "example": "Wash your hands.",
+     "example_ko": "손을 씻어라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-clean",
+     "word": "clean",
+     "ipa": "[klíːn]",
+     "pos": [
+      "verb",
+      "adj"
+     ],
+     "pos_ko": "동·형",
+     "meaning": "청소하다, 깨끗한",
+     "example": "I clean my room on Sunday.",
+     "example_ko": "나는 일요일에 내 방을 청소한다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-live",
+     "word": "live",
+     "ipa": "[lív]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "살다",
+     "example": "I live in Cheongju.",
+     "example_ko": "나는 청주에 산다.",
+     "note": "[lív] (형용사 live는 [láiv])",
+     "level": "elem",
+     "alts": []
+    }
+   ]
+  },
+  {
+   "id": "V005",
+   "no": 5,
+   "theme": "기본 동사",
+   "words": [
+    {
+     "id": "w-go",
+     "word": "go",
+     "ipa": "[góu]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "가다",
+     "example": "I go to school by bus.",
+     "example_ko": "나는 버스로 학교에 간다.",
+     "note": "go - went - gone",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-come",
+     "word": "come",
+     "ipa": "[kʌ́m]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "오다",
+     "example": "Come here, please.",
+     "example_ko": "이리 와 주세요.",
+     "note": "come - came - come",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-get",
+     "word": "get",
+     "ipa": "[gét]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "얻다, 받다, ~하게 되다",
+     "example": "I got a letter from her.",
+     "example_ko": "나는 그녀에게서 편지를 받았다.",
+     "note": "get - got - got(ten)",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-make",
+     "word": "make",
+     "ipa": "[méik]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "만들다",
+     "example": "Let's make a cake.",
+     "example_ko": "케이크를 만들자.",
+     "note": "make - made - made",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-take",
+     "word": "take",
+     "ipa": "[téik]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "가져가다, (시간이) 걸리다",
+     "example": "Take your umbrella.",
+     "example_ko": "우산을 가져가라.",
+     "note": "take - took - taken",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-give",
+     "word": "give",
+     "ipa": "[gív]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "주다",
+     "example": "Give me the book, please.",
+     "example_ko": "그 책 좀 줘.",
+     "note": "give - gave - given",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-see",
+     "word": "see",
+     "ipa": "[síː]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "보다, 알다",
+     "example": "I can see the sea.",
+     "example_ko": "나는 바다를 볼 수 있다.",
+     "note": "see - saw - seen",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-look",
+     "word": "look",
+     "ipa": "[lúk]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "보다, ~해 보이다",
+     "example": "Look at the sky.",
+     "example_ko": "하늘을 봐.",
+     "note": "look at ~을 보다",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-find",
+     "word": "find",
+     "ipa": "[fáind]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "찾다, 발견하다",
+     "example": "I can't find my bag.",
+     "example_ko": "내 가방을 못 찾겠어.",
+     "note": "find - found - found",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-know",
+     "word": "know",
+     "ipa": "[nóu]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "알다",
+     "example": "Do you know his name?",
+     "example_ko": "너 그의 이름을 아니?",
+     "note": "k는 소리 나지 않음 [nóu], know - knew - known",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-think",
+     "word": "think",
+     "ipa": "[θíŋk]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "생각하다",
+     "example": "I think you are right.",
+     "example_ko": "나는 네가 옳다고 생각해.",
+     "note": "think - thought - thought",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-want",
+     "word": "want",
+     "ipa": "[wɑ́nt]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "원하다",
+     "example": "I want some water.",
+     "example_ko": "나는 물을 좀 원해.",
+     "note": "want to ~하고 싶다",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-need",
+     "word": "need",
+     "ipa": "[níːd]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "필요하다",
+     "example": "I need your help.",
+     "example_ko": "나는 네 도움이 필요해.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-like",
+     "word": "like",
+     "ipa": "[láik]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "좋아하다",
+     "example": "I like ice cream.",
+     "example_ko": "나는 아이스크림을 좋아한다.",
+     "note": "전치사로 '~처럼'",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-love",
+     "word": "love",
+     "ipa": "[lʌ́v]",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "pos_ko": "동·명",
+     "meaning": "사랑하다, 사랑",
+     "example": "I love my dog.",
+     "example_ko": "나는 우리 개를 사랑한다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-help",
+     "word": "help",
+     "ipa": "[hélp]",
+     "pos": [
+      "verb",
+      "noun"
+     ],
+     "pos_ko": "동·명",
+     "meaning": "돕다, 도움",
+     "example": "Can you help me?",
+     "example_ko": "나를 도와줄 수 있니?",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-use",
+     "word": "use",
+     "ipa": "[júːz]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "사용하다",
+     "example": "Can I use your phone?",
+     "example_ko": "네 전화를 써도 될까?",
+     "note": "동사 [júːz], 명사 [júːs]",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-say",
+     "word": "say",
+     "ipa": "[séi]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "말하다",
+     "example": "Say it again, please.",
+     "example_ko": "다시 말해 주세요.",
+     "note": "say - said[séd] - said",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-tell",
+     "word": "tell",
+     "ipa": "[tél]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "말하다, 알려 주다",
+     "example": "Tell me your name.",
+     "example_ko": "네 이름을 말해 줘.",
+     "note": "tell - told - told",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-ask",
+     "word": "ask",
+     "ipa": "[ǽsk]",
+     "pos": [
+      "verb"
+     ],
+     "pos_ko": "동",
+     "meaning": "묻다, 부탁하다",
+     "example": "Ask your teacher.",
+     "example_ko": "선생님께 여쭤봐라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    }
+   ]
+  },
+  {
+   "id": "V006",
+   "no": 6,
+   "theme": "크기와 모양, 기분",
+   "words": [
+    {
+     "id": "w-big",
+     "word": "big",
+     "ipa": "[bíg]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "큰",
+     "example": "That is a big dog.",
+     "example_ko": "저것은 큰 개이다.",
+     "note": "bigger - biggest",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-small",
+     "word": "small",
+     "ipa": "[smɔ́ːl]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "작은",
+     "example": "My room is small.",
+     "example_ko": "내 방은 작다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-long",
+     "word": "long",
+     "ipa": "[lɔ́ːŋ]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "긴",
+     "example": "She has long hair.",
+     "example_ko": "그녀는 머리가 길다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-short",
+     "word": "short",
+     "ipa": "[ʃɔ́ːrt]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "짧은, 키가 작은",
+     "example": "The movie was short.",
+     "example_ko": "그 영화는 짧았다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-high",
+     "word": "high",
+     "ipa": "[hái]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "높은",
+     "example": "The mountain is very high.",
+     "example_ko": "그 산은 아주 높다.",
+     "note": "gh는 소리 나지 않음 [hái]",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-low",
+     "word": "low",
+     "ipa": "[lóu]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "낮은",
+     "example": "The table is low.",
+     "example_ko": "그 탁자는 낮다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-new",
+     "word": "new",
+     "ipa": "[njúː]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "새로운",
+     "example": "I have a new bike.",
+     "example_ko": "나는 새 자전거가 있다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-old",
+     "word": "old",
+     "ipa": "[óuld]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "늙은, 오래된",
+     "example": "This is an old house.",
+     "example_ko": "이것은 오래된 집이다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-good",
+     "word": "good",
+     "ipa": "[gúd]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "좋은, 잘하는",
+     "example": "This is a good idea.",
+     "example_ko": "이것은 좋은 생각이다.",
+     "note": "better - best",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-bad",
+     "word": "bad",
+     "ipa": "[bǽd]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "나쁜",
+     "example": "I had a bad dream.",
+     "example_ko": "나는 나쁜 꿈을 꾸었다.",
+     "note": "worse - worst",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-great",
+     "word": "great",
+     "ipa": "[gréit]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "큰, 훌륭한",
+     "example": "You did a great job!",
+     "example_ko": "정말 잘했어!",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-nice",
+     "word": "nice",
+     "ipa": "[náis]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "좋은, 친절한",
+     "example": "She is very nice.",
+     "example_ko": "그녀는 아주 친절하다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-happy",
+     "word": "happy",
+     "ipa": "[hǽpi]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "행복한",
+     "example": "I am happy today.",
+     "example_ko": "나는 오늘 행복하다.",
+     "note": "happier - happiest",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-sad",
+     "word": "sad",
+     "ipa": "[sǽd]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "슬픈",
+     "example": "Why are you sad?",
+     "example_ko": "너 왜 슬프니?",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-hot",
+     "word": "hot",
+     "ipa": "[hɑ́t]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "뜨거운, 더운",
+     "example": "It is hot in summer.",
+     "example_ko": "여름에는 덥다.",
+     "note": "hotter - hottest",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-cold",
+     "word": "cold",
+     "ipa": "[kóuld]",
+     "pos": [
+      "adj",
+      "noun"
+     ],
+     "pos_ko": "형·명",
+     "meaning": "추운, 차가운, 감기",
+     "example": "The water is cold.",
+     "example_ko": "물이 차갑다.",
+     "note": "have a cold 감기에 걸리다",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-fast",
+     "word": "fast",
+     "ipa": "[fǽst]",
+     "pos": [
+      "adj",
+      "adv"
+     ],
+     "pos_ko": "형·부",
+     "meaning": "빠른, 빨리",
+     "example": "He runs fast.",
+     "example_ko": "그는 빨리 달린다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-slow",
+     "word": "slow",
+     "ipa": "[slóu]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "느린",
+     "example": "The bus is slow today.",
+     "example_ko": "오늘은 버스가 느리다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-heavy",
+     "word": "heavy",
+     "ipa": "[hévi]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "무거운",
+     "example": "This box is heavy.",
+     "example_ko": "이 상자는 무겁다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-hard",
+     "word": "hard",
+     "ipa": "[hɑ́ːrd]",
+     "pos": [
+      "adj",
+      "adv"
+     ],
+     "pos_ko": "형·부",
+     "meaning": "어려운, 딱딱한, 열심히",
+     "example": "Math is hard for me.",
+     "example_ko": "수학은 나에게 어렵다.",
+     "note": "study hard 열심히 공부하다",
+     "level": "elem",
+     "alts": []
+    }
+   ]
+  },
+  {
+   "id": "V007",
+   "no": 7,
+   "theme": "숫자와 양",
+   "words": [
+    {
+     "id": "w-one",
+     "word": "one",
+     "ipa": "[wʌ́n]",
+     "pos": [
+      "num"
+     ],
+     "pos_ko": "수",
+     "meaning": "하나, 1",
+     "example": "I have one sister.",
+     "example_ko": "나는 여자 형제가 한 명 있다.",
+     "note": "[wʌ́n]",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-two",
+     "word": "two",
+     "ipa": "[túː]",
+     "pos": [
+      "num"
+     ],
+     "pos_ko": "수",
+     "meaning": "둘, 2",
+     "example": "I have two cats.",
+     "example_ko": "나는 고양이 두 마리가 있다.",
+     "note": "w는 소리 나지 않음 [túː]",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-three",
+     "word": "three",
+     "ipa": "[θríː]",
+     "pos": [
+      "num"
+     ],
+     "pos_ko": "수",
+     "meaning": "셋, 3",
+     "example": "Three students are absent.",
+     "example_ko": "학생 세 명이 결석했다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-four",
+     "word": "four",
+     "ipa": "[fɔ́ːr]",
+     "pos": [
+      "num"
+     ],
+     "pos_ko": "수",
+     "meaning": "넷, 4",
+     "example": "A car has four wheels.",
+     "example_ko": "차는 바퀴가 네 개다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-five",
+     "word": "five",
+     "ipa": "[fáiv]",
+     "pos": [
+      "num"
+     ],
+     "pos_ko": "수",
+     "meaning": "다섯, 5",
+     "example": "I get up at five.",
+     "example_ko": "나는 5시에 일어난다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-six",
+     "word": "six",
+     "ipa": "[síks]",
+     "pos": [
+      "num"
+     ],
+     "pos_ko": "수",
+     "meaning": "여섯, 6",
+     "example": "There are six eggs.",
+     "example_ko": "달걀이 여섯 개 있다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-seven",
+     "word": "seven",
+     "ipa": "[sévən]",
+     "pos": [
+      "num"
+     ],
+     "pos_ko": "수",
+     "meaning": "일곱, 7",
+     "example": "A week has seven days.",
+     "example_ko": "일주일은 7일이다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-eight",
+     "word": "eight",
+     "ipa": "[éit]",
+     "pos": [
+      "num"
+     ],
+     "pos_ko": "수",
+     "meaning": "여덟, 8",
+     "example": "School starts at eight.",
+     "example_ko": "학교는 8시에 시작한다.",
+     "note": "gh는 소리 나지 않음 [éit]",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-nine",
+     "word": "nine",
+     "ipa": "[náin]",
+     "pos": [
+      "num"
+     ],
+     "pos_ko": "수",
+     "meaning": "아홉, 9",
+     "example": "My brother is nine.",
+     "example_ko": "내 남동생은 아홉 살이다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-ten",
+     "word": "ten",
+     "ipa": "[tén]",
+     "pos": [
+      "num"
+     ],
+     "pos_ko": "수",
+     "meaning": "열, 10",
+     "example": "I have ten fingers.",
+     "example_ko": "나는 손가락이 열 개다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-first",
+     "word": "first",
+     "ipa": "[fə́ːrst]",
+     "pos": [
+      "adj",
+      "adv"
+     ],
+     "pos_ko": "형·부",
+     "meaning": "첫 번째의, 먼저",
+     "example": "This is my first trip.",
+     "example_ko": "이것은 나의 첫 여행이다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-second",
+     "word": "second",
+     "ipa": "[sékənd]",
+     "pos": [
+      "adj",
+      "noun"
+     ],
+     "pos_ko": "형·명",
+     "meaning": "두 번째의, 초",
+     "example": "He came second.",
+     "example_ko": "그는 2등으로 들어왔다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-third",
+     "word": "third",
+     "ipa": "[θə́ːrd]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "세 번째의",
+     "example": "It is my third time here.",
+     "example_ko": "여기 온 것은 세 번째이다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-many",
+     "word": "many",
+     "ipa": "[méni]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "(수가) 많은",
+     "example": "I have many friends.",
+     "example_ko": "나는 친구가 많다.",
+     "note": "셀 수 있는 명사와 함께",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-much",
+     "word": "much",
+     "ipa": "[mʌ́tʃ]",
+     "pos": [
+      "adj",
+      "adv"
+     ],
+     "pos_ko": "형·부",
+     "meaning": "(양이) 많은, 많이",
+     "example": "I don't have much time.",
+     "example_ko": "나는 시간이 많지 않다.",
+     "note": "셀 수 없는 명사와 함께",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-some",
+     "word": "some",
+     "ipa": "[sʌ́m]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "약간의, 몇몇의",
+     "example": "I want some milk.",
+     "example_ko": "나는 우유를 좀 원해.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-all",
+     "word": "all",
+     "ipa": "[ɔ́ːl]",
+     "pos": [
+      "adj",
+      "pron"
+     ],
+     "pos_ko": "형·대",
+     "meaning": "모든, 모두",
+     "example": "All my friends came.",
+     "example_ko": "내 친구들이 모두 왔다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-every",
+     "word": "every",
+     "ipa": "[évri]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "모든, 매~",
+     "example": "I run every morning.",
+     "example_ko": "나는 매일 아침 달린다.",
+     "note": "뒤에 단수 명사",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-only",
+     "word": "only",
+     "ipa": "[óunli]",
+     "pos": [
+      "adj",
+      "adv"
+     ],
+     "pos_ko": "형·부",
+     "meaning": "유일한, 오직",
+     "example": "I have only one pen.",
+     "example_ko": "나는 펜이 하나밖에 없다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-number",
+     "word": "number",
+     "ipa": "[nʌ́mbər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "수, 번호",
+     "example": "What is your phone number?",
+     "example_ko": "네 전화번호가 뭐니?",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    }
+   ]
+  },
+  {
+   "id": "V008",
+   "no": 8,
+   "theme": "마을과 장소",
+   "words": [
+    {
+     "id": "w-city",
+     "word": "city",
+     "ipa": "[síti]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "도시",
+     "example": "Seoul is a big city.",
+     "example_ko": "서울은 큰 도시이다.",
+     "note": "복수 cities",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-town",
+     "word": "town",
+     "ipa": "[táun]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "마을, 소도시",
+     "example": "I live in a small town.",
+     "example_ko": "나는 작은 마을에 산다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-country",
+     "word": "country",
+     "ipa": "[kʌ́ntri]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "나라, 시골",
+     "example": "Korea is my country.",
+     "example_ko": "한국은 나의 나라이다.",
+     "note": "복수 countries",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-world",
+     "word": "world",
+     "ipa": "[wə́ːrld]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "세계",
+     "example": "I want to travel the world.",
+     "example_ko": "나는 세계를 여행하고 싶다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-street",
+     "word": "street",
+     "ipa": "[stríːt]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "거리",
+     "example": "The street is busy.",
+     "example_ko": "거리가 붐빈다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-road",
+     "word": "road",
+     "ipa": "[róud]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "도로, 길",
+     "example": "Be careful on the road.",
+     "example_ko": "도로에서 조심해라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-park",
+     "word": "park",
+     "ipa": "[pɑ́ːrk]",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "pos_ko": "명·동",
+     "meaning": "공원, 주차하다",
+     "example": "Let's walk in the park.",
+     "example_ko": "공원에서 걷자.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-store",
+     "word": "store",
+     "ipa": "[stɔ́ːr]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "가게",
+     "example": "The store opens at ten.",
+     "example_ko": "그 가게는 10시에 연다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-market",
+     "word": "market",
+     "ipa": "[mɑ́ːrkit]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "시장",
+     "example": "We buy fruit at the market.",
+     "example_ko": "우리는 시장에서 과일을 산다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-bank",
+     "word": "bank",
+     "ipa": "[bǽŋk]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "은행",
+     "example": "The bank is next to the store.",
+     "example_ko": "은행은 가게 옆에 있다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-hospital",
+     "word": "hospital",
+     "ipa": "[hɑ́spitl]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "병원",
+     "example": "He is in the hospital.",
+     "example_ko": "그는 병원에 입원해 있다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-restaurant",
+     "word": "restaurant",
+     "ipa": "[réstərənt]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "식당",
+     "example": "This restaurant is good.",
+     "example_ko": "이 식당은 좋다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-church",
+     "word": "church",
+     "ipa": "[tʃə́ːrtʃ]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "교회",
+     "example": "They go to church on Sunday.",
+     "example_ko": "그들은 일요일에 교회에 간다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-zoo",
+     "word": "zoo",
+     "ipa": "[zúː]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "동물원",
+     "example": "We saw lions at the zoo.",
+     "example_ko": "우리는 동물원에서 사자를 봤다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-bus",
+     "word": "bus",
+     "ipa": "[bʌ́s]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "버스",
+     "example": "I take the bus to school.",
+     "example_ko": "나는 버스를 타고 학교에 간다.",
+     "note": "복수 buses",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-car",
+     "word": "car",
+     "ipa": "[kɑ́ːr]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "자동차",
+     "example": "My father has a new car.",
+     "example_ko": "우리 아버지는 새 차가 있다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-train",
+     "word": "train",
+     "ipa": "[tréin]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "기차",
+     "example": "The train is fast.",
+     "example_ko": "기차는 빠르다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-bridge",
+     "word": "bridge",
+     "ipa": "[brídʒ]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "다리",
+     "example": "We walked across the bridge.",
+     "example_ko": "우리는 다리를 걸어서 건넜다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-map",
+     "word": "map",
+     "ipa": "[mǽp]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "지도",
+     "example": "Look at the map.",
+     "example_ko": "지도를 봐라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-near",
+     "word": "near",
+     "ipa": "[níər]",
+     "pos": [
+      "prep",
+      "adj"
+     ],
+     "pos_ko": "전·형",
+     "meaning": "~ 가까이에, 가까운",
+     "example": "I live near the school.",
+     "example_ko": "나는 학교 근처에 산다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    }
+   ]
+  },
+  {
+   "id": "V009",
+   "no": 9,
+   "theme": "몸",
+   "words": [
+    {
+     "id": "w-body",
+     "word": "body",
+     "ipa": "[bɑ́di]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "몸",
+     "example": "Exercise is good for your body.",
+     "example_ko": "운동은 몸에 좋다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-head",
+     "word": "head",
+     "ipa": "[héd]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "머리",
+     "example": "My head hurts.",
+     "example_ko": "머리가 아프다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-face",
+     "word": "face",
+     "ipa": "[féis]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "얼굴",
+     "example": "Wash your face.",
+     "example_ko": "얼굴을 씻어라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-eye",
+     "word": "eye",
+     "ipa": "[ái]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "눈",
+     "example": "She has blue eyes.",
+     "example_ko": "그녀는 파란 눈을 가졌다.",
+     "note": "[ái]",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-ear",
+     "word": "ear",
+     "ipa": "[íər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "귀",
+     "example": "Rabbits have long ears.",
+     "example_ko": "토끼는 귀가 길다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-nose",
+     "word": "nose",
+     "ipa": "[nóuz]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "코",
+     "example": "My nose is cold.",
+     "example_ko": "코가 차갑다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-mouth",
+     "word": "mouth",
+     "ipa": "[máuθ]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "입",
+     "example": "Open your mouth.",
+     "example_ko": "입을 벌려라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-hand",
+     "word": "hand",
+     "ipa": "[hǽnd]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "손",
+     "example": "Raise your hand.",
+     "example_ko": "손을 들어라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-arm",
+     "word": "arm",
+     "ipa": "[ɑ́ːrm]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "팔",
+     "example": "I hurt my arm.",
+     "example_ko": "나는 팔을 다쳤다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-leg",
+     "word": "leg",
+     "ipa": "[lég]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "다리",
+     "example": "A dog has four legs.",
+     "example_ko": "개는 다리가 네 개다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-foot",
+     "word": "foot",
+     "ipa": "[fút]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "발",
+     "example": "My foot hurts.",
+     "example_ko": "발이 아프다.",
+     "note": "복수 feet",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-finger",
+     "word": "finger",
+     "ipa": "[fíŋgər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "손가락",
+     "example": "I cut my finger.",
+     "example_ko": "나는 손가락을 베었다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-hair",
+     "word": "hair",
+     "ipa": "[hɛ́ər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "머리카락",
+     "example": "She has short hair.",
+     "example_ko": "그녀는 머리가 짧다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-tooth",
+     "word": "tooth",
+     "ipa": "[túːθ]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "이, 치아",
+     "example": "Brush your teeth.",
+     "example_ko": "이를 닦아라.",
+     "note": "복수 teeth",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-neck",
+     "word": "neck",
+     "ipa": "[nék]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "목",
+     "example": "A giraffe has a long neck.",
+     "example_ko": "기린은 목이 길다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-heart",
+     "word": "heart",
+     "ipa": "[hɑ́ːrt]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "심장, 마음",
+     "example": "My heart is beating fast.",
+     "example_ko": "심장이 빨리 뛰고 있다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-skin",
+     "word": "skin",
+     "ipa": "[skín]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "피부",
+     "example": "Her skin is soft.",
+     "example_ko": "그녀의 피부는 부드럽다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-sick",
+     "word": "sick",
+     "ipa": "[sík]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "아픈",
+     "example": "I am sick today.",
+     "example_ko": "나는 오늘 아프다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-doctor",
+     "word": "doctor",
+     "ipa": "[dɑ́ktər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "의사",
+     "example": "You should see a doctor.",
+     "example_ko": "너는 의사에게 진찰을 받아야 해.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-nurse",
+     "word": "nurse",
+     "ipa": "[nə́ːrs]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "간호사",
+     "example": "The nurse is kind.",
+     "example_ko": "그 간호사는 친절하다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    }
+   ]
+  },
+  {
+   "id": "V010",
+   "no": 10,
+   "theme": "날씨와 계절",
+   "words": [
+    {
+     "id": "w-weather",
+     "word": "weather",
+     "ipa": "[wéðər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "날씨",
+     "example": "How is the weather today?",
+     "example_ko": "오늘 날씨는 어때?",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-season",
+     "word": "season",
+     "ipa": "[síːzn]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "계절",
+     "example": "My favorite season is spring.",
+     "example_ko": "내가 가장 좋아하는 계절은 봄이다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-spring",
+     "word": "spring",
+     "ipa": "[spríŋ]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "봄",
+     "example": "Flowers grow in spring.",
+     "example_ko": "봄에는 꽃이 자란다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-summer",
+     "word": "summer",
+     "ipa": "[sʌ́mər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "여름",
+     "example": "We swim in summer.",
+     "example_ko": "우리는 여름에 수영한다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-autumn",
+     "word": "autumn",
+     "ipa": "[ɔ́ːtəm]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "가을",
+     "example": "Leaves fall in autumn.",
+     "example_ko": "가을에는 잎이 떨어진다.",
+     "note": "미국에서는 fall, n은 소리 나지 않음",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-winter",
+     "word": "winter",
+     "ipa": "[wíntər]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "겨울",
+     "example": "It snows in winter.",
+     "example_ko": "겨울에는 눈이 온다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-rain",
+     "word": "rain",
+     "ipa": "[réin]",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "pos_ko": "명·동",
+     "meaning": "비, 비가 오다",
+     "example": "It will rain tomorrow.",
+     "example_ko": "내일 비가 올 것이다.",
+     "note": "rainy 비가 오는",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-snow",
+     "word": "snow",
+     "ipa": "[snóu]",
+     "pos": [
+      "noun",
+      "verb"
+     ],
+     "pos_ko": "명·동",
+     "meaning": "눈, 눈이 오다",
+     "example": "The snow is white.",
+     "example_ko": "눈은 하얗다.",
+     "note": "snowy 눈이 오는",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-wind",
+     "word": "wind",
+     "ipa": "[wínd]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "바람",
+     "example": "The wind is strong today.",
+     "example_ko": "오늘은 바람이 세다.",
+     "note": "windy 바람이 부는",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-cloud",
+     "word": "cloud",
+     "ipa": "[kláud]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "구름",
+     "example": "There are no clouds in the sky.",
+     "example_ko": "하늘에 구름이 없다.",
+     "note": "cloudy 흐린",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-sun",
+     "word": "sun",
+     "ipa": "[sʌ́n]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "해, 태양",
+     "example": "The sun is hot.",
+     "example_ko": "해가 뜨겁다.",
+     "note": "sunny 화창한",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-sky",
+     "word": "sky",
+     "ipa": "[skái]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "하늘",
+     "example": "The sky is blue.",
+     "example_ko": "하늘이 파랗다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-warm",
+     "word": "warm",
+     "ipa": "[wɔ́ːrm]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "따뜻한",
+     "example": "It is warm in spring.",
+     "example_ko": "봄에는 따뜻하다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-cool",
+     "word": "cool",
+     "ipa": "[kúːl]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "시원한, 멋진",
+     "example": "The wind is cool.",
+     "example_ko": "바람이 시원하다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-dry",
+     "word": "dry",
+     "ipa": "[drái]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "마른, 건조한",
+     "example": "The air is dry in winter.",
+     "example_ko": "겨울에는 공기가 건조하다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-wet",
+     "word": "wet",
+     "ipa": "[wét]",
+     "pos": [
+      "adj"
+     ],
+     "pos_ko": "형",
+     "meaning": "젖은",
+     "example": "My shoes are wet.",
+     "example_ko": "내 신발이 젖었다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-ice",
+     "word": "ice",
+     "ipa": "[áis]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "얼음",
+     "example": "Put ice in the water.",
+     "example_ko": "물에 얼음을 넣어라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-moon",
+     "word": "moon",
+     "ipa": "[múːn]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "달",
+     "example": "The moon is bright tonight.",
+     "example_ko": "오늘 밤 달이 밝다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-star",
+     "word": "star",
+     "ipa": "[stɑ́ːr]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "별",
+     "example": "I can see many stars.",
+     "example_ko": "별이 많이 보인다.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    },
+    {
+     "id": "w-umbrella",
+     "word": "umbrella",
+     "ipa": "[ʌmbrélə]",
+     "pos": [
+      "noun"
+     ],
+     "pos_ko": "명",
+     "meaning": "우산",
+     "example": "Take an umbrella with you.",
+     "example_ko": "우산을 가지고 가라.",
+     "note": "",
+     "level": "elem",
+     "alts": []
+    }
+   ]
+  }
+ ],
+ "ipa_trials": [
+  {
+   "id": "P01",
+   "no": 1,
+   "title": "발음기호란?",
+   "rune_title": "첫 번째 룬: 소리를 담은 문자",
+   "cards": [
+    {
+     "title": "철자와 소리는 따로 논다",
+     "body": "영어는 철자만 보고 소리를 알기 어렵다. 같은 a가 cat에서는 [æ], name에서는 [ei], car에서는 [ɑː]로 소리 난다."
+    },
+    {
+     "title": "[ ] 안은 소리다",
+     "body": "사전에서 단어 옆의 [ ] 안에 쓰인 기호가 발음기호다. 한 기호는 언제나 한 소리만 낸다. 그래서 발음기호를 읽을 수 있으면 처음 보는 단어도 소리 낼 수 있다."
+    },
+    {
+     "title": "알파벳과 모양이 같은 기호",
+     "body": "[b] [d] [f] [g] [h] [k] [l] [m] [n] [p] [s] [t] [v] [w] [z] 는 알파벳 소리 그대로 읽으면 된다. [j]는 '이' 소리로, yes [jés]의 y 소리다."
+    },
+    {
+     "title": "처음 보는 모양의 기호",
+     "body": "[θ] [ð] [ʃ] [ʒ] [ŋ] [æ] [ə] [ʌ] [ɔ] 처럼 알파벳에 없는 기호도 있다. 하나씩 수련에서 배운다."
+    }
+   ],
+   "runes": [
+    {
+     "symbol": "[j]",
+     "desc": "혀를 '이' 자리에 두고 바로 다음 모음으로 넘어가는 소리",
+     "words": [
+      {
+       "word": "yes",
+       "ipa": "[jés]"
+      },
+      {
+       "word": "year",
+       "ipa": "[jíər]"
+      },
+      {
+       "word": "yesterday",
+       "ipa": "[jéstərdèi]"
+      }
+     ]
+    },
+    {
+     "symbol": "[k]",
+     "desc": "c, k, ck 철자가 모두 [k]로 소리 날 수 있다",
+     "words": [
+      {
+       "word": "cook",
+       "ipa": "[kúk]"
+      },
+      {
+       "word": "class",
+       "ipa": "[klǽs]"
+      },
+      {
+       "word": "kitchen",
+       "ipa": "[kítʃən]"
+      }
+     ]
+    },
+    {
+     "symbol": "[s]",
+     "desc": "c와 s가 모두 [s]로 소리 날 수 있다",
+     "words": [
+      {
+       "word": "city",
+       "ipa": "[síti]"
+      },
+      {
+       "word": "nice",
+       "ipa": "[náis]"
+      },
+      {
+       "word": "sister",
+       "ipa": "[sístər]"
+      }
+     ]
+    }
+   ],
+   "pairs": [],
+   "decode": [
+    {
+     "word": "cat",
+     "ipa": "[kǽt]"
+    },
+    {
+     "word": "name",
+     "ipa": "[néim]"
+    },
+    {
+     "word": "car",
+     "ipa": "[kɑ́ːr]"
+    },
+    {
+     "word": "city",
+     "ipa": "[síti]"
+    },
+    {
+     "word": "cook",
+     "ipa": "[kúk]"
+    },
+    {
+     "word": "yes",
+     "ipa": "[jés]"
+    },
+    {
+     "word": "bus",
+     "ipa": "[bʌ́s]"
+    },
+    {
+     "word": "map",
+     "ipa": "[mǽp]"
+    },
+    {
+     "word": "pen",
+     "ipa": "[pén]"
+    },
+    {
+     "word": "sun",
+     "ipa": "[sʌ́n]"
+    },
+    {
+     "word": "desk",
+     "ipa": "[désk]"
+    },
+    {
+     "word": "milk",
+     "ipa": "[mílk]"
+    }
+   ],
+   "stress": []
+  },
+  {
+   "id": "P02",
+   "no": 2,
+   "title": "강세 표시 읽기",
+   "rune_title": "두 번째 룬: 힘의 표식",
+   "cards": [
+    {
+     "title": "센 소리, 약한 소리",
+     "body": "영어 단어는 음절마다 힘이 다르다. 가장 세고 길고 높게 읽는 음절에 강세가 있다."
+    },
+    {
+     "title": "강세는 모음 위의 ´ 표시",
+     "body": "교과서식 표기에서는 강세 받는 모음 위에 ´ 를 찍는다. weather [wéðər] 는 앞의 e 를 세게, banana [bənǽnə] 는 가운데 æ 를 세게 읽는다."
+    },
+    {
+     "title": "두 번째 강세 `",
+     "body": "긴 단어에는 조금 약한 강세 ` 가 더 붙기도 한다. understand [ʌ̀ndərstǽnd] 는 stand 가 가장 세고 un 이 그다음이다."
+    },
+    {
+     "title": "강세가 틀리면 안 들린다",
+     "body": "철자를 알아도 강세를 틀리게 기억하면 원어민 발음을 들었을 때 같은 단어인 줄 모른다. 단어를 외울 때 강세 위치를 꼭 함께 외우자."
+    }
+   ],
+   "runes": [
+    {
+     "symbol": "´",
+     "desc": "가장 센 강세",
+     "words": [
+      {
+       "word": "weather",
+       "ipa": "[wéðər]"
+      },
+      {
+       "word": "banana",
+       "ipa": "[bənǽnə]"
+      },
+      {
+       "word": "hospital",
+       "ipa": "[hɑ́spitl]"
+      }
+     ]
+    },
+    {
+     "symbol": "`",
+     "desc": "두 번째 강세",
+     "words": [
+      {
+       "word": "understand",
+       "ipa": "[ʌ̀ndərstǽnd]"
+      },
+      {
+       "word": "afternoon",
+       "ipa": "[æ̀ftərnúːn]"
+      },
+      {
+       "word": "weekend",
+       "ipa": "[wíːkènd]"
+      }
+     ]
+    }
+   ],
+   "pairs": [],
+   "decode": [
+    {
+     "word": "banana",
+     "ipa": "[bənǽnə]"
+    },
+    {
+     "word": "hospital",
+     "ipa": "[hɑ́spitl]"
+    },
+    {
+     "word": "computer",
+     "ipa": "[kəmpjúːtər]"
+    },
+    {
+     "word": "tomorrow",
+     "ipa": "[təmɑ́rou]"
+    },
+    {
+     "word": "afternoon",
+     "ipa": "[æ̀ftərnúːn]"
+    },
+    {
+     "word": "umbrella",
+     "ipa": "[ʌmbrélə]"
+    },
+    {
+     "word": "family",
+     "ipa": "[fǽməli]"
+    },
+    {
+     "word": "library",
+     "ipa": "[láibrèri]"
+    }
+   ],
+   "stress": [
+    {
+     "word": "weather",
+     "syllables": [
+      "wea",
+      "ther"
+     ],
+     "stressed": 0
+    },
+    {
+     "word": "season",
+     "syllables": [
+      "sea",
+      "son"
+     ],
+     "stressed": 0
+    },
+    {
+     "word": "today",
+     "syllables": [
+      "to",
+      "day"
+     ],
+     "stressed": 1
+    },
+    {
+     "word": "banana",
+     "syllables": [
+      "ba",
+      "na",
+      "na"
+     ],
+     "stressed": 1
+    },
+    {
+     "word": "hospital",
+     "syllables": [
+      "hos",
+      "pi",
+      "tal"
+     ],
+     "stressed": 0
+    },
+    {
+     "word": "tomorrow",
+     "syllables": [
+      "to",
+      "mor",
+      "row"
+     ],
+     "stressed": 1
+    },
+    {
+     "word": "umbrella",
+     "syllables": [
+      "um",
+      "brel",
+      "la"
+     ],
+     "stressed": 1
+    },
+    {
+     "word": "family",
+     "syllables": [
+      "fa",
+      "mi",
+      "ly"
+     ],
+     "stressed": 0
+    },
+    {
+     "word": "afternoon",
+     "syllables": [
+      "af",
+      "ter",
+      "noon"
+     ],
+     "stressed": 2
+    },
+    {
+     "word": "restaurant",
+     "syllables": [
+      "res",
+      "tau",
+      "rant"
+     ],
+     "stressed": 0
+    },
+    {
+     "word": "hotel",
+     "syllables": [
+      "ho",
+      "tel"
+     ],
+     "stressed": 1
+    },
+    {
+     "word": "computer",
+     "syllables": [
+      "com",
+      "pu",
+      "ter"
+     ],
+     "stressed": 1
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "no": 3,
+   "title": "철자와 소리가 다른 이유",
+   "rune_title": "세 번째 룬: 숨은 글자",
+   "cards": [
+    {
+     "title": "소리 나지 않는 글자",
+     "body": "know [nóu] 의 k, hour [áuər] 의 h, eight [éit] 의 gh, autumn [ɔ́ːtəm] 의 n 처럼 쓰지만 읽지 않는 글자가 있다."
+    },
+    {
+     "title": "같은 철자, 다른 소리",
+     "body": "ea 는 sea [síː] 에서는 [iː], head [héd] 에서는 [e] 로 소리 난다. ou 는 house [háus] 와 country [kʌ́ntri] 에서 다르다."
+    },
+    {
+     "title": "다른 철자, 같은 소리",
+     "body": "two, too, to 는 모두 [tuː] 로 소리 날 수 있고, see 와 sea 는 둘 다 [síː] 이다."
+    },
+    {
+     "title": "그래서 발음기호",
+     "body": "철자 규칙에는 예외가 많다. 헷갈릴 때는 발음기호를 보는 것이 가장 정확하다."
+    }
+   ],
+   "runes": [
+    {
+     "symbol": "묵음 k",
+     "desc": "kn 으로 시작하면 k 는 읽지 않는다",
+     "words": [
+      {
+       "word": "know",
+       "ipa": "[nóu]"
+      },
+      {
+       "word": "knife",
+       "ipa": "[náif]"
+      },
+      {
+       "word": "knee",
+       "ipa": "[níː]"
+      }
+     ]
+    },
+    {
+     "symbol": "묵음 gh",
+     "desc": "igh, eigh 의 gh 는 읽지 않는다",
+     "words": [
+      {
+       "word": "high",
+       "ipa": "[hái]"
+      },
+      {
+       "word": "light",
+       "ipa": "[láit]"
+      },
+      {
+       "word": "eight",
+       "ipa": "[éit]"
+      }
+     ]
+    },
+    {
+     "symbol": "묵음 w",
+     "desc": "wr 로 시작하면 w 는 읽지 않는다",
+     "words": [
+      {
+       "word": "write",
+       "ipa": "[ráit]"
+      },
+      {
+       "word": "wrong",
+       "ipa": "[rɔ́ːŋ]"
+      },
+      {
+       "word": "two",
+       "ipa": "[túː]"
+      }
+     ]
+    }
+   ],
+   "pairs": [
+    {
+     "a": "see",
+     "a_ipa": "[síː]",
+     "b": "sea",
+     "b_ipa": "[síː]"
+    },
+    {
+     "a": "right",
+     "a_ipa": "[ráit]",
+     "b": "write",
+     "b_ipa": "[ráit]"
+    },
+    {
+     "a": "hour",
+     "a_ipa": "[áuər]",
+     "b": "our",
+     "b_ipa": "[áuər]"
+    },
+    {
+     "a": "know",
+     "a_ipa": "[nóu]",
+     "b": "no",
+     "b_ipa": "[nóu]"
+    },
+    {
+     "a": "two",
+     "a_ipa": "[túː]",
+     "b": "too",
+     "b_ipa": "[túː]"
+    },
+    {
+     "a": "son",
+     "a_ipa": "[sʌ́n]",
+     "b": "sun",
+     "b_ipa": "[sʌ́n]"
+    }
+   ],
+   "decode": [
+    {
+     "word": "know",
+     "ipa": "[nóu]"
+    },
+    {
+     "word": "hour",
+     "ipa": "[áuər]"
+    },
+    {
+     "word": "eight",
+     "ipa": "[éit]"
+    },
+    {
+     "word": "autumn",
+     "ipa": "[ɔ́ːtəm]"
+    },
+    {
+     "word": "write",
+     "ipa": "[ráit]"
+    },
+    {
+     "word": "high",
+     "ipa": "[hái]"
+    },
+    {
+     "word": "head",
+     "ipa": "[héd]"
+    },
+    {
+     "word": "sea",
+     "ipa": "[síː]"
+    },
+    {
+     "word": "country",
+     "ipa": "[kʌ́ntri]"
+    },
+    {
+     "word": "house",
+     "ipa": "[háus]"
+    },
+    {
+     "word": "two",
+     "ipa": "[túː]"
+    },
+    {
+     "word": "light",
+     "ipa": "[láit]"
+    }
+   ],
+   "stress": []
+  },
+  {
+   "id": "P04",
+   "no": 4,
+   "title": "[i] 와 [iː]",
+   "rune_title": "네 번째 룬: 짧은 이, 긴 이",
+   "cards": [
+    {
+     "title": "[i] 는 짧고 힘을 뺀 '이'",
+     "body": "sit [sít], ship [ʃíp] 의 [i] 는 짧게, 입에 힘을 빼고 '이'와 '에' 사이 느낌으로 낸다."
+    },
+    {
+     "title": "[iː] 는 길고 팽팽한 '이-'",
+     "body": "seat [síːt], sheep [ʃíːp] 의 [iː] 는 입꼬리를 옆으로 당겨 길게 '이-' 하고 낸다. ː 표시는 길게 읽으라는 뜻이다."
+    },
+    {
+     "title": "길이만이 아니다",
+     "body": "두 소리는 길이뿐 아니라 입 모양도 다르다. 짧은 [i] 는 입이 조금 더 열린다."
+    },
+    {
+     "title": "철자 힌트",
+     "body": "ee, ea 는 대개 [iː] (see, sea), i 하나는 대개 [i] (sit, big) 이다. 예외도 있으니 발음기호로 확인하자."
+    }
+   ],
+   "runes": [
+    {
+     "symbol": "[i]",
+     "desc": "짧고 힘 뺀 '이'",
+     "words": [
+      {
+       "word": "sit",
+       "ipa": "[sít]"
+      },
+      {
+       "word": "big",
+       "ipa": "[bíg]"
+      },
+      {
+       "word": "finger",
+       "ipa": "[fíŋgər]"
+      }
+     ]
+    },
+    {
+     "symbol": "[iː]",
+     "desc": "길고 팽팽한 '이-'",
+     "words": [
+      {
+       "word": "see",
+       "ipa": "[síː]"
+      },
+      {
+       "word": "eat",
+       "ipa": "[íːt]"
+      },
+      {
+       "word": "sleep",
+       "ipa": "[slíːp]"
+      }
+     ]
+    }
+   ],
+   "pairs": [
+    {
+     "a": "ship",
+     "a_ipa": "[ʃíp]",
+     "b": "sheep",
+     "b_ipa": "[ʃíːp]"
+    },
+    {
+     "a": "sit",
+     "a_ipa": "[sít]",
+     "b": "seat",
+     "b_ipa": "[síːt]"
+    },
+    {
+     "a": "live",
+     "a_ipa": "[lív]",
+     "b": "leave",
+     "b_ipa": "[líːv]"
+    },
+    {
+     "a": "fill",
+     "a_ipa": "[fíl]",
+     "b": "feel",
+     "b_ipa": "[fíːl]"
+    },
+    {
+     "a": "hit",
+     "a_ipa": "[hít]",
+     "b": "heat",
+     "b_ipa": "[híːt]"
+    },
+    {
+     "a": "bit",
+     "a_ipa": "[bít]",
+     "b": "beat",
+     "b_ipa": "[bíːt]"
+    },
+    {
+     "a": "chip",
+     "a_ipa": "[tʃíp]",
+     "b": "cheap",
+     "b_ipa": "[tʃíːp]"
+    },
+    {
+     "a": "still",
+     "a_ipa": "[stíl]",
+     "b": "steal",
+     "b_ipa": "[stíːl]"
+    },
+    {
+     "a": "fit",
+     "a_ipa": "[fít]",
+     "b": "feet",
+     "b_ipa": "[fíːt]"
+    },
+    {
+     "a": "slip",
+     "a_ipa": "[slíp]",
+     "b": "sleep",
+     "b_ipa": "[slíːp]"
+    }
+   ],
+   "decode": [
+    {
+     "word": "ship",
+     "ipa": "[ʃíp]"
+    },
+    {
+     "word": "sheep",
+     "ipa": "[ʃíːp]"
+    },
+    {
+     "word": "sit",
+     "ipa": "[sít]"
+    },
+    {
+     "word": "seat",
+     "ipa": "[síːt]"
+    },
+    {
+     "word": "live",
+     "ipa": "[lív]"
+    },
+    {
+     "word": "leave",
+     "ipa": "[líːv]"
+    },
+    {
+     "word": "fill",
+     "ipa": "[fíl]"
+    },
+    {
+     "word": "feel",
+     "ipa": "[fíːl]"
+    },
+    {
+     "word": "big",
+     "ipa": "[bíg]"
+    },
+    {
+     "word": "eat",
+     "ipa": "[íːt]"
+    },
+    {
+     "word": "milk",
+     "ipa": "[mílk]"
+    },
+    {
+     "word": "tree",
+     "ipa": "[tríː]"
+    }
+   ],
+   "stress": []
+  },
+  {
+   "id": "P05",
+   "no": 5,
+   "title": "[e] 와 [æ]",
+   "rune_title": "다섯 번째 룬: 에와 애",
+   "cards": [
+    {
+     "title": "[e] 는 입을 조금 연 '에'",
+     "body": "bed [béd], pen [pén] 의 [e] 는 우리말 '에'와 비슷하다."
+    },
+    {
+     "title": "[æ] 는 입을 크게 벌린 '애'",
+     "body": "bad [bǽd], man [mǽn] 의 [æ] 는 턱을 아래로 크게 내리고 '애'와 '아' 사이로 낸다. 우리말 '애'보다 입이 훨씬 크게 벌어진다."
+    },
+    {
+     "title": "구별이 안 되면 뜻이 바뀐다",
+     "body": "men(남자들) 과 man(남자), said(말했다) 와 sad(슬픈) 처럼 이 두 소리로 뜻이 갈린다."
+    },
+    {
+     "title": "철자 힌트",
+     "body": "a 하나에 자음이 붙으면 (cat, map, bag) 대개 [æ], e 하나에 자음이 붙으면 (bed, pen) 대개 [e] 이다."
+    }
+   ],
+   "runes": [
+    {
+     "symbol": "[e]",
+     "desc": "입을 조금 연 '에'",
+     "words": [
+      {
+       "word": "bed",
+       "ipa": "[béd]"
+      },
+      {
+       "word": "pen",
+       "ipa": "[pén]"
+      },
+      {
+       "word": "ten",
+       "ipa": "[tén]"
+      }
+     ]
+    },
+    {
+     "symbol": "[æ]",
+     "desc": "입을 크게 벌린 '애'",
+     "words": [
+      {
+       "word": "cat",
+       "ipa": "[kǽt]"
+      },
+      {
+       "word": "bag",
+       "ipa": "[bǽg]"
+      },
+      {
+       "word": "hand",
+       "ipa": "[hǽnd]"
+      }
+     ]
+    }
+   ],
+   "pairs": [
+    {
+     "a": "bed",
+     "a_ipa": "[béd]",
+     "b": "bad",
+     "b_ipa": "[bǽd]"
+    },
+    {
+     "a": "pen",
+     "a_ipa": "[pén]",
+     "b": "pan",
+     "b_ipa": "[pǽn]"
+    },
+    {
+     "a": "men",
+     "a_ipa": "[mén]",
+     "b": "man",
+     "b_ipa": "[mǽn]"
+    },
+    {
+     "a": "said",
+     "a_ipa": "[séd]",
+     "b": "sad",
+     "b_ipa": "[sǽd]"
+    },
+    {
+     "a": "set",
+     "a_ipa": "[sét]",
+     "b": "sat",
+     "b_ipa": "[sǽt]"
+    },
+    {
+     "a": "head",
+     "a_ipa": "[héd]",
+     "b": "had",
+     "b_ipa": "[hǽd]"
+    },
+    {
+     "a": "met",
+     "a_ipa": "[mét]",
+     "b": "mat",
+     "b_ipa": "[mǽt]"
+    },
+    {
+     "a": "beg",
+     "a_ipa": "[bég]",
+     "b": "bag",
+     "b_ipa": "[bǽg]"
+    },
+    {
+     "a": "ten",
+     "a_ipa": "[tén]",
+     "b": "tan",
+     "b_ipa": "[tǽn]"
+    },
+    {
+     "a": "left",
+     "a_ipa": "[léft]",
+     "b": "laughed",
+     "b_ipa": "[lǽft]"
+    }
+   ],
+   "decode": [
+    {
+     "word": "bed",
+     "ipa": "[béd]"
+    },
+    {
+     "word": "bad",
+     "ipa": "[bǽd]"
+    },
+    {
+     "word": "pen",
+     "ipa": "[pén]"
+    },
+    {
+     "word": "pan",
+     "ipa": "[pǽn]"
+    },
+    {
+     "word": "men",
+     "ipa": "[mén]"
+    },
+    {
+     "word": "man",
+     "ipa": "[mǽn]"
+    },
+    {
+     "word": "head",
+     "ipa": "[héd]"
+    },
+    {
+     "word": "had",
+     "ipa": "[hǽd]"
+    },
+    {
+     "word": "cat",
+     "ipa": "[kǽt]"
+    },
+    {
+     "word": "desk",
+     "ipa": "[désk]"
+    },
+    {
+     "word": "apple",
+     "ipa": "[ǽpl]"
+    },
+    {
+     "word": "ten",
+     "ipa": "[tén]"
+    }
+   ],
+   "stress": []
+  }
+ ],
+ "grammar_units": [
+  {
+   "id": "A1",
+   "title": "문장의 구성 (주어와 동사)",
+   "floor": "문법 던전 1층",
+   "cards": [
+    {
+     "title": "문장 = 주어 + 동사",
+     "body": "영어 문장에는 '누가'(주어)와 '~하다/~이다'(동사)가 꼭 있어야 한다.",
+     "example": "I run. 나는 달린다. / Birds sing. 새들이 노래한다."
+    },
+    {
+     "title": "순서가 중요하다",
+     "body": "우리말은 '나는 사과를 먹는다'처럼 동사가 끝에 오지만, 영어는 주어 바로 뒤에 동사가 온다.",
+     "example": "I eat an apple. (나는 / 먹는다 / 사과를)"
+    },
+    {
+     "title": "동사 뒤에 오는 것",
+     "body": "동사 뒤에는 '무엇을'(목적어)이나 '어떠하다'(보어), '언제·어디서'가 붙는다.",
+     "example": "She reads books. / He is happy. / We play in the park."
+    },
+    {
+     "title": "문장의 시작과 끝",
+     "body": "문장은 대문자로 시작하고 마침표(.)나 물음표(?)로 끝난다.",
+     "example": "My friend is kind."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "A1-q01",
+     "type": "choice",
+     "prompt": "다음 문장에서 주어를 고르세요: My sister sleeps early.",
+     "answer": "My sister",
+     "explain": "'누가' 자는지 → My sister",
+     "options": [
+      "My sister",
+      "sleeps",
+      "early"
+     ]
+    },
+    {
+     "id": "A1-q02",
+     "type": "choice",
+     "prompt": "다음 문장에서 동사를 고르세요: The boy reads a book.",
+     "answer": "reads",
+     "explain": "'읽는다'가 동사",
+     "options": [
+      "The boy",
+      "reads",
+      "a book"
+     ]
+    },
+    {
+     "id": "A1-q03",
+     "type": "choice",
+     "prompt": "올바른 문장을 고르세요.",
+     "answer": "I like music.",
+     "explain": "주어 + 동사 + 목적어 순서",
+     "options": [
+      "I like music.",
+      "I music like.",
+      "Like I music."
+     ]
+    },
+    {
+     "id": "A1-q04",
+     "type": "choice",
+     "prompt": "올바른 문장을 고르세요.",
+     "answer": "We play soccer.",
+     "explain": "주어 We, 동사 play",
+     "options": [
+      "We soccer play.",
+      "We play soccer.",
+      "Play soccer we."
+     ]
+    },
+    {
+     "id": "A1-q05",
+     "type": "order",
+     "prompt": "나는 매일 아침 달린다.",
+     "answer": "I run every morning.",
+     "explain": "주어 I → 동사 run → 언제",
+     "tokens": [
+      "run",
+      "I",
+      "every",
+      "morning"
+     ]
+    },
+    {
+     "id": "A1-q06",
+     "type": "order",
+     "prompt": "그녀는 영어를 가르친다.",
+     "answer": "She teaches English.",
+     "explain": "주어 → 동사 → 목적어",
+     "tokens": [
+      "English",
+      "teaches",
+      "She"
+     ]
+    },
+    {
+     "id": "A1-q07",
+     "type": "order",
+     "prompt": "우리 아버지는 저녁을 요리하신다.",
+     "answer": "My father cooks dinner.",
+     "explain": "주어 My father",
+     "tokens": [
+      "cooks",
+      "dinner",
+      "My",
+      "father"
+     ]
+    },
+    {
+     "id": "A1-q08",
+     "type": "blank",
+     "prompt": "빈칸에 알맞은 동사를 쓰세요: I ___ water. (나는 물을 마신다.)",
+     "answer": "drink",
+     "explain": "마시다 = drink"
+    },
+    {
+     "id": "A1-q09",
+     "type": "blank",
+     "prompt": "빈칸에 알맞은 주어를 쓰세요: ___ love my family. (나는 우리 가족을 사랑한다.)",
+     "answer": "I",
+     "explain": "나는 = I (항상 대문자)"
+    },
+    {
+     "id": "A1-q10",
+     "type": "fix",
+     "prompt": "틀린 곳을 고치세요: i walk to school.",
+     "answer": "I walk to school.",
+     "explain": "문장 첫 글자와 I 는 대문자",
+     "wrong_part": "i"
+    },
+    {
+     "id": "A1-q11",
+     "type": "write",
+     "prompt": "영작하세요: 나는 책을 읽는다.",
+     "answer": "I read books.",
+     "explain": "주어 I + 동사 read + 목적어",
+     "also_accept": [
+      "I read a book."
+     ]
+    },
+    {
+     "id": "A1-q12",
+     "type": "write",
+     "prompt": "영작하세요: 아기가 잔다.",
+     "answer": "The baby sleeps.",
+     "explain": "주어 The baby + 동사 sleeps",
+     "also_accept": [
+      "A baby sleeps."
+     ]
+    }
+   ],
+   "battle": [
+    {
+     "id": "A1-b01",
+     "sentence": "I ___ to school.",
+     "answer": "walk",
+     "wrong": [
+      "school",
+      "my"
+     ]
+    },
+    {
+     "id": "A1-b02",
+     "sentence": "___ like ice cream.",
+     "answer": "I",
+     "wrong": [
+      "My",
+      "Me"
+     ]
+    },
+    {
+     "id": "A1-b03",
+     "sentence": "We ___ soccer after school.",
+     "answer": "play",
+     "wrong": [
+      "ball",
+      "happy"
+     ]
+    },
+    {
+     "id": "A1-b04",
+     "sentence": "The baby ___.",
+     "answer": "sleeps",
+     "wrong": [
+      "bed",
+      "small"
+     ]
+    },
+    {
+     "id": "A1-b05",
+     "sentence": "She ___ English.",
+     "answer": "teaches",
+     "wrong": [
+      "teacher",
+      "class"
+     ]
+    },
+    {
+     "id": "A1-b06",
+     "sentence": "My father ___ dinner.",
+     "answer": "cooks",
+     "wrong": [
+      "kitchen",
+      "food"
+     ]
+    },
+    {
+     "id": "A1-b07",
+     "sentence": "I ___ my family.",
+     "answer": "love",
+     "wrong": [
+      "family",
+      "happy"
+     ]
+    },
+    {
+     "id": "A1-b08",
+     "sentence": "Birds ___.",
+     "answer": "sing",
+     "wrong": [
+      "song",
+      "sky"
+     ]
+    },
+    {
+     "id": "A1-b09",
+     "sentence": "They ___ in Seoul.",
+     "answer": "live",
+     "wrong": [
+      "city",
+      "home"
+     ]
+    },
+    {
+     "id": "A1-b10",
+     "sentence": "I ___ a book every night.",
+     "answer": "read",
+     "wrong": [
+      "book",
+      "night"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "title": "be동사 현재 (am, are, is)",
+   "floor": "문법 던전 2층",
+   "cards": [
+    {
+     "title": "be동사의 뜻",
+     "body": "be동사는 '~이다', '~에 있다'라는 뜻이다.",
+     "example": "I am a student. 나는 학생이다. / She is in the kitchen. 그녀는 부엌에 있다."
+    },
+    {
+     "title": "주어에 따라 모양이 바뀐다",
+     "body": "I → am / you, we, they, 복수 → are / he, she, it, 단수 → is",
+     "example": "I am happy. You are kind. He is tall. They are friends."
+    },
+    {
+     "title": "줄여 쓰기",
+     "body": "I am → I'm, you are → you're, he is → he's, she is → she's, it is → it's, we are → we're, they are → they're",
+     "example": "I'm fine. It's cold today."
+    },
+    {
+     "title": "be동사 뒤에 오는 것",
+     "body": "명사(누구·무엇), 형용사(어떠한), 장소(어디에)가 온다.",
+     "example": "He is a doctor. / The water is cold. / My bag is on the desk."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "A2-q01",
+     "type": "choice",
+     "prompt": "I ___ a student.",
+     "answer": "am",
+     "explain": "I 는 am",
+     "options": [
+      "am",
+      "are",
+      "is"
+     ]
+    },
+    {
+     "id": "A2-q02",
+     "type": "choice",
+     "prompt": "She ___ my sister.",
+     "answer": "is",
+     "explain": "She 는 is",
+     "options": [
+      "am",
+      "are",
+      "is"
+     ]
+    },
+    {
+     "id": "A2-q03",
+     "type": "choice",
+     "prompt": "They ___ my friends.",
+     "answer": "are",
+     "explain": "They 는 are",
+     "options": [
+      "am",
+      "are",
+      "is"
+     ]
+    },
+    {
+     "id": "A2-q04",
+     "type": "choice",
+     "prompt": "My mother ___ a teacher.",
+     "answer": "is",
+     "explain": "My mother = she → is",
+     "options": [
+      "am",
+      "are",
+      "is"
+     ]
+    },
+    {
+     "id": "A2-q05",
+     "type": "choice",
+     "prompt": "Tom and I ___ in the same class.",
+     "answer": "are",
+     "explain": "Tom and I = we → are",
+     "options": [
+      "am",
+      "are",
+      "is"
+     ]
+    },
+    {
+     "id": "A2-q06",
+     "type": "blank",
+     "prompt": "The weather ___ cold today.",
+     "answer": "is",
+     "explain": "The weather = it → is"
+    },
+    {
+     "id": "A2-q07",
+     "type": "blank",
+     "prompt": "We ___ happy.",
+     "answer": "are",
+     "explain": "We 는 are"
+    },
+    {
+     "id": "A2-q08",
+     "type": "blank",
+     "prompt": "줄여 쓰세요: It is hot. → ___ hot.",
+     "answer": "It's",
+     "explain": "it is → it's"
+    },
+    {
+     "id": "A2-q09",
+     "type": "order",
+     "prompt": "그 책들은 책상 위에 있다.",
+     "answer": "The books are on the desk.",
+     "explain": "복수 주어 → are",
+     "tokens": [
+      "are",
+      "on",
+      "The",
+      "books",
+      "the",
+      "desk"
+     ]
+    },
+    {
+     "id": "A2-q10",
+     "type": "fix",
+     "prompt": "틀린 곳을 고치세요: He are tall.",
+     "answer": "He is tall.",
+     "explain": "He 는 is",
+     "wrong_part": "are"
+    },
+    {
+     "id": "A2-q11",
+     "type": "fix",
+     "prompt": "틀린 곳을 고치세요: I is hungry.",
+     "answer": "I am hungry.",
+     "explain": "I 는 am",
+     "wrong_part": "is"
+    },
+    {
+     "id": "A2-q12",
+     "type": "write",
+     "prompt": "영작하세요: 우리 아버지는 의사이다.",
+     "answer": "My father is a doctor.",
+     "explain": "My father + is + a doctor"
+    }
+   ],
+   "battle": [
+    {
+     "id": "A2-b01",
+     "sentence": "I ___ fifteen years old.",
+     "answer": "am",
+     "wrong": [
+      "is",
+      "are"
+     ]
+    },
+    {
+     "id": "A2-b02",
+     "sentence": "You ___ my best friend.",
+     "answer": "are",
+     "wrong": [
+      "am",
+      "is"
+     ]
+    },
+    {
+     "id": "A2-b03",
+     "sentence": "He ___ in the hospital.",
+     "answer": "is",
+     "wrong": [
+      "am",
+      "are"
+     ]
+    },
+    {
+     "id": "A2-b04",
+     "sentence": "The children ___ in the park.",
+     "answer": "are",
+     "wrong": [
+      "is",
+      "am"
+     ]
+    },
+    {
+     "id": "A2-b05",
+     "sentence": "It ___ a nice day.",
+     "answer": "is",
+     "wrong": [
+      "are",
+      "am"
+     ]
+    },
+    {
+     "id": "A2-b06",
+     "sentence": "My brother and I ___ tall.",
+     "answer": "are",
+     "wrong": [
+      "is",
+      "am"
+     ]
+    },
+    {
+     "id": "A2-b07",
+     "sentence": "The sky ___ blue.",
+     "answer": "is",
+     "wrong": [
+      "are",
+      "am"
+     ]
+    },
+    {
+     "id": "A2-b08",
+     "sentence": "We ___ late for school.",
+     "answer": "are",
+     "wrong": [
+      "is",
+      "am"
+     ]
+    },
+    {
+     "id": "A2-b09",
+     "sentence": "My shoes ___ wet.",
+     "answer": "are",
+     "wrong": [
+      "is",
+      "am"
+     ]
+    },
+    {
+     "id": "A2-b10",
+     "sentence": "She ___ a nurse.",
+     "answer": "is",
+     "wrong": [
+      "are",
+      "am"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "title": "be동사 부정문과 의문문",
+   "floor": "문법 던전 3층",
+   "cards": [
+    {
+     "title": "부정문: be동사 + not",
+     "body": "be동사 바로 뒤에 not 을 붙인다.",
+     "example": "I am not tired. / He is not a teacher. / They are not here."
+    },
+    {
+     "title": "줄여 쓰기",
+     "body": "is not → isn't, are not → aren't (am not 은 줄이지 않는다: I'm not)",
+     "example": "She isn't sad. We aren't late. I'm not hungry."
+    },
+    {
+     "title": "의문문: be동사를 맨 앞으로",
+     "body": "주어와 be동사의 자리를 바꾸고 물음표를 붙인다.",
+     "example": "You are happy. → Are you happy?"
+    },
+    {
+     "title": "대답하기",
+     "body": "Yes, 주어 + be동사. / No, 주어 + be동사 + not.",
+     "example": "Is she your sister? - Yes, she is. / No, she isn't."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "A3-q01",
+     "type": "choice",
+     "prompt": "부정문을 바르게 쓴 것은?",
+     "answer": "I am not sick.",
+     "explain": "be동사 뒤에 not",
+     "options": [
+      "I am not sick.",
+      "I not am sick.",
+      "I don't am sick."
+     ]
+    },
+    {
+     "id": "A3-q02",
+     "type": "choice",
+     "prompt": "___ you a student?",
+     "answer": "Are",
+     "explain": "you 는 are",
+     "options": [
+      "Am",
+      "Are",
+      "Is"
+     ]
+    },
+    {
+     "id": "A3-q03",
+     "type": "choice",
+     "prompt": "Is he your brother? - No, he ___.",
+     "answer": "isn't",
+     "explain": "he → is not",
+     "options": [
+      "isn't",
+      "aren't",
+      "doesn't"
+     ]
+    },
+    {
+     "id": "A3-q04",
+     "type": "choice",
+     "prompt": "Are they at home? - Yes, they ___.",
+     "answer": "are",
+     "explain": "they → are",
+     "options": [
+      "is",
+      "are",
+      "do"
+     ]
+    },
+    {
+     "id": "A3-q05",
+     "type": "blank",
+     "prompt": "줄여 쓰세요: The test is not easy. → The test ___ easy.",
+     "answer": "isn't",
+     "explain": "is not → isn't"
+    },
+    {
+     "id": "A3-q06",
+     "type": "blank",
+     "prompt": "We ___ late. (우리는 늦지 않았다.) — 두 단어",
+     "answer": "are not",
+     "explain": "are + not",
+     "also_accept": [
+      "aren't"
+     ]
+    },
+    {
+     "id": "A3-q07",
+     "type": "blank",
+     "prompt": "___ it cold today? (오늘 춥니?)",
+     "answer": "Is",
+     "explain": "it 은 is, 맨 앞이니 대문자"
+    },
+    {
+     "id": "A3-q08",
+     "type": "order",
+     "prompt": "너는 배고프니?",
+     "answer": "Are you hungry?",
+     "explain": "be동사가 맨 앞",
+     "tokens": [
+      "hungry",
+      "you",
+      "Are"
+     ]
+    },
+    {
+     "id": "A3-q09",
+     "type": "order",
+     "prompt": "그녀는 교실에 없다.",
+     "answer": "She is not in the classroom.",
+     "explain": "be동사 + not",
+     "tokens": [
+      "not",
+      "She",
+      "in",
+      "is",
+      "the",
+      "classroom"
+     ]
+    },
+    {
+     "id": "A3-q10",
+     "type": "fix",
+     "prompt": "틀린 곳을 고치세요: Is you happy?",
+     "answer": "Are you happy?",
+     "explain": "you 는 are",
+     "wrong_part": "Is"
+    },
+    {
+     "id": "A3-q11",
+     "type": "fix",
+     "prompt": "틀린 곳을 고치세요: He not is tall.",
+     "answer": "He is not tall.",
+     "explain": "not 은 be동사 뒤",
+     "wrong_part": "not is"
+    },
+    {
+     "id": "A3-q12",
+     "type": "write",
+     "prompt": "영작하세요: 이 상자는 무겁지 않다.",
+     "answer": "This box is not heavy.",
+     "explain": "be동사 + not",
+     "also_accept": [
+      "This box isn't heavy."
+     ]
+    }
+   ],
+   "battle": [
+    {
+     "id": "A3-b01",
+     "sentence": "I ___ not busy now.",
+     "answer": "am",
+     "wrong": [
+      "is",
+      "are"
+     ]
+    },
+    {
+     "id": "A3-b02",
+     "sentence": "___ she your mother?",
+     "answer": "Is",
+     "wrong": [
+      "Are",
+      "Am"
+     ]
+    },
+    {
+     "id": "A3-b03",
+     "sentence": "They ___ at school today.",
+     "answer": "aren't",
+     "wrong": [
+      "isn't",
+      "not"
+     ]
+    },
+    {
+     "id": "A3-b04",
+     "sentence": "___ you tired?",
+     "answer": "Are",
+     "wrong": [
+      "Is",
+      "Do"
+     ]
+    },
+    {
+     "id": "A3-b05",
+     "sentence": "Is it hot? - No, it ___.",
+     "answer": "isn't",
+     "wrong": [
+      "aren't",
+      "doesn't"
+     ]
+    },
+    {
+     "id": "A3-b06",
+     "sentence": "Are you sick? - Yes, I ___.",
+     "answer": "am",
+     "wrong": [
+      "are",
+      "do"
+     ]
+    },
+    {
+     "id": "A3-b07",
+     "sentence": "The bus ___ here yet.",
+     "answer": "isn't",
+     "wrong": [
+      "aren't",
+      "don't"
+     ]
+    },
+    {
+     "id": "A3-b08",
+     "sentence": "___ your friends kind?",
+     "answer": "Are",
+     "wrong": [
+      "Is",
+      "Am"
+     ]
+    },
+    {
+     "id": "A3-b09",
+     "sentence": "My room ___ big.",
+     "answer": "isn't",
+     "wrong": [
+      "aren't",
+      "not"
+     ]
+    },
+    {
+     "id": "A3-b10",
+     "sentence": "We ___ hungry.",
+     "answer": "aren't",
+     "wrong": [
+      "isn't",
+      "not"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "title": "일반동사 현재",
+   "floor": "문법 던전 4층",
+   "cards": [
+    {
+     "title": "일반동사란?",
+     "body": "be동사(am, are, is)가 아닌 동사는 모두 일반동사다. 움직임이나 상태를 나타낸다.",
+     "example": "go, eat, like, read, live, want ..."
+    },
+    {
+     "title": "현재 시제는 습관과 사실",
+     "body": "늘 하는 일, 사실을 말할 때 현재 시제를 쓴다.",
+     "example": "I get up at seven. 나는 7시에 일어난다. / Cats like fish. 고양이는 생선을 좋아한다."
+    },
+    {
+     "title": "be동사와 같이 쓰지 않는다",
+     "body": "한 문장의 동사는 하나다. 일반동사 앞에 am, are, is 를 붙이지 않는다.",
+     "example": "I like music. (O) / I am like music. (X)"
+    },
+    {
+     "title": "I, you, we, they, 복수 주어",
+     "body": "이 주어들 뒤에서는 동사 원래 모양 그대로 쓴다.",
+     "example": "We play soccer. They live in Busan. My friends walk to school."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "A4-q01",
+     "type": "choice",
+     "prompt": "일반동사를 고르세요.",
+     "answer": "eat",
+     "explain": "is 는 be동사, happy 는 형용사",
+     "options": [
+      "is",
+      "eat",
+      "happy"
+     ]
+    },
+    {
+     "id": "A4-q02",
+     "type": "choice",
+     "prompt": "올바른 문장을 고르세요.",
+     "answer": "I like music.",
+     "explain": "be동사와 일반동사를 함께 쓰지 않음",
+     "options": [
+      "I like music.",
+      "I am like music.",
+      "I liking music."
+     ]
+    },
+    {
+     "id": "A4-q03",
+     "type": "choice",
+     "prompt": "They ___ in a small town.",
+     "answer": "live",
+     "explain": "They + 동사원형",
+     "options": [
+      "live",
+      "are live",
+      "is live"
+     ]
+    },
+    {
+     "id": "A4-q04",
+     "type": "blank",
+     "prompt": "We ___ English every day. (공부하다)",
+     "answer": "study",
+     "explain": "We + 동사원형"
+    },
+    {
+     "id": "A4-q05",
+     "type": "blank",
+     "prompt": "I ___ up early. (일어나다)",
+     "answer": "get",
+     "explain": "get up 일어나다"
+    },
+    {
+     "id": "A4-q06",
+     "type": "blank",
+     "prompt": "My friends ___ to school. (걷다)",
+     "answer": "walk",
+     "explain": "복수 주어 + 동사원형"
+    },
+    {
+     "id": "A4-q07",
+     "type": "order",
+     "prompt": "나는 물이 필요하다.",
+     "answer": "I need water.",
+     "explain": "주어 + 동사 + 목적어",
+     "tokens": [
+      "water",
+      "need",
+      "I"
+     ]
+    },
+    {
+     "id": "A4-q08",
+     "type": "order",
+     "prompt": "그들은 매주 토요일에 축구를 한다.",
+     "answer": "They play soccer every Saturday.",
+     "explain": "주어 + 동사 + 목적어 + 언제",
+     "tokens": [
+      "play",
+      "soccer",
+      "They",
+      "every",
+      "Saturday"
+     ]
+    },
+    {
+     "id": "A4-q09",
+     "type": "fix",
+     "prompt": "틀린 곳을 고치세요: I am want a new bike.",
+     "answer": "I want a new bike.",
+     "explain": "be동사 am 을 빼야 함",
+     "wrong_part": "am"
+    },
+    {
+     "id": "A4-q10",
+     "type": "fix",
+     "prompt": "틀린 곳을 고치세요: We are go to the park.",
+     "answer": "We go to the park.",
+     "explain": "are 를 빼야 함",
+     "wrong_part": "are"
+    },
+    {
+     "id": "A4-q11",
+     "type": "write",
+     "prompt": "영작하세요: 나는 우리 개를 사랑한다.",
+     "answer": "I love my dog.",
+     "explain": "I + love + my dog"
+    },
+    {
+     "id": "A4-q12",
+     "type": "write",
+     "prompt": "영작하세요: 우리는 7시에 아침을 먹는다.",
+     "answer": "We eat breakfast at seven.",
+     "explain": "eat/have breakfast",
+     "also_accept": [
+      "We have breakfast at seven."
+     ]
+    }
+   ],
+   "battle": [
+    {
+     "id": "A4-b01",
+     "sentence": "I ___ pizza.",
+     "answer": "like",
+     "wrong": [
+      "am like",
+      "likes"
+     ]
+    },
+    {
+     "id": "A4-b02",
+     "sentence": "We ___ in Cheongju.",
+     "answer": "live",
+     "wrong": [
+      "are live",
+      "lives"
+     ]
+    },
+    {
+     "id": "A4-b03",
+     "sentence": "They ___ TV in the evening.",
+     "answer": "watch",
+     "wrong": [
+      "watches",
+      "are watch"
+     ]
+    },
+    {
+     "id": "A4-b04",
+     "sentence": "You ___ my help.",
+     "answer": "need",
+     "wrong": [
+      "needs",
+      "are need"
+     ]
+    },
+    {
+     "id": "A4-b05",
+     "sentence": "I ___ to bed at ten.",
+     "answer": "go",
+     "wrong": [
+      "goes",
+      "am go"
+     ]
+    },
+    {
+     "id": "A4-b06",
+     "sentence": "My parents ___ coffee.",
+     "answer": "drink",
+     "wrong": [
+      "drinks",
+      "are drink"
+     ]
+    },
+    {
+     "id": "A4-b07",
+     "sentence": "The students ___ hard.",
+     "answer": "study",
+     "wrong": [
+      "studies",
+      "are study"
+     ]
+    },
+    {
+     "id": "A4-b08",
+     "sentence": "I ___ a brother.",
+     "answer": "have",
+     "wrong": [
+      "has",
+      "am have"
+     ]
+    },
+    {
+     "id": "A4-b09",
+     "sentence": "We ___ our hands before lunch.",
+     "answer": "wash",
+     "wrong": [
+      "washes",
+      "are wash"
+     ]
+    },
+    {
+     "id": "A4-b10",
+     "sentence": "Dogs ___ fast.",
+     "answer": "run",
+     "wrong": [
+      "runs",
+      "are run"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "title": "3인칭 단수 -s",
+   "floor": "문법 던전 5층",
+   "cards": [
+    {
+     "title": "3인칭 단수란?",
+     "body": "나(I)와 너(you)가 아닌 '한 사람, 한 개'가 주어일 때다. he, she, it, Tom, my mother, the dog 등.",
+     "example": "He plays. / My mother cooks. / The dog runs."
+    },
+    {
+     "title": "동사 뒤에 -s",
+     "body": "현재 시제에서 3인칭 단수 주어 뒤의 동사에는 -s 를 붙인다.",
+     "example": "I like → She likes / They live → He lives"
+    },
+    {
+     "title": "-es 를 붙이는 경우",
+     "body": "-s, -x, -sh, -ch, -o 로 끝나면 -es: watch → watches, go → goes, do → does, wash → washes",
+     "example": "He watches TV. She goes to school."
+    },
+    {
+     "title": "y 로 끝나는 동사, have",
+     "body": "자음 + y → y 를 i 로 바꾸고 -es: study → studies, cry → cries (모음 + y 는 -s: play → plays). have → has",
+     "example": "She studies hard. He has a cat."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "A5-q01",
+     "type": "choice",
+     "prompt": "She ___ English.",
+     "answer": "teaches",
+     "explain": "-ch 로 끝나면 -es",
+     "options": [
+      "teach",
+      "teachs",
+      "teaches"
+     ]
+    },
+    {
+     "id": "A5-q02",
+     "type": "choice",
+     "prompt": "My father ___ a new car.",
+     "answer": "has",
+     "explain": "have → has",
+     "options": [
+      "have",
+      "has",
+      "haves"
+     ]
+    },
+    {
+     "id": "A5-q03",
+     "type": "choice",
+     "prompt": "Tom ___ to school by bus.",
+     "answer": "goes",
+     "explain": "-o 로 끝나면 -es",
+     "options": [
+      "go",
+      "gos",
+      "goes"
+     ]
+    },
+    {
+     "id": "A5-q04",
+     "type": "choice",
+     "prompt": "The baby ___ a lot.",
+     "answer": "cries",
+     "explain": "자음 + y → ies",
+     "options": [
+      "crys",
+      "cries",
+      "cry"
+     ]
+    },
+    {
+     "id": "A5-q05",
+     "type": "blank",
+     "prompt": "He ___ soccer after school. (play)",
+     "answer": "plays",
+     "explain": "모음 + y → s"
+    },
+    {
+     "id": "A5-q06",
+     "type": "blank",
+     "prompt": "My sister ___ hard. (study)",
+     "answer": "studies",
+     "explain": "자음 + y → ies"
+    },
+    {
+     "id": "A5-q07",
+     "type": "blank",
+     "prompt": "The store ___ at ten. (open)",
+     "answer": "opens",
+     "explain": "The store = it → opens"
+    },
+    {
+     "id": "A5-q08",
+     "type": "order",
+     "prompt": "그녀는 매일 아침 그녀의 얼굴을 씻는다.",
+     "answer": "She washes her face every morning.",
+     "explain": "wash → washes",
+     "tokens": [
+      "washes",
+      "She",
+      "her",
+      "face",
+      "every",
+      "morning"
+     ]
+    },
+    {
+     "id": "A5-q09",
+     "type": "fix",
+     "prompt": "틀린 곳을 고치세요: He like ice cream.",
+     "answer": "He likes ice cream.",
+     "explain": "He 뒤에서 likes",
+     "wrong_part": "like"
+    },
+    {
+     "id": "A5-q10",
+     "type": "fix",
+     "prompt": "틀린 곳을 고치세요: My mother cook dinner.",
+     "answer": "My mother cooks dinner.",
+     "explain": "My mother 뒤에서 cooks",
+     "wrong_part": "cook"
+    },
+    {
+     "id": "A5-q11",
+     "type": "write",
+     "prompt": "영작하세요: 그는 서울에 산다.",
+     "answer": "He lives in Seoul.",
+     "explain": "live → lives"
+    },
+    {
+     "id": "A5-q12",
+     "type": "write",
+     "prompt": "영작하세요: 우리 고양이는 많이 잔다.",
+     "answer": "My cat sleeps a lot.",
+     "explain": "sleep → sleeps",
+     "also_accept": [
+      "Our cat sleeps a lot."
+     ]
+    }
+   ],
+   "battle": [
+    {
+     "id": "A5-b01",
+     "sentence": "She ___ music.",
+     "answer": "likes",
+     "wrong": [
+      "like",
+      "likies"
+     ]
+    },
+    {
+     "id": "A5-b02",
+     "sentence": "He ___ TV every night.",
+     "answer": "watches",
+     "wrong": [
+      "watchs",
+      "watch"
+     ]
+    },
+    {
+     "id": "A5-b03",
+     "sentence": "My mother ___ two sisters.",
+     "answer": "has",
+     "wrong": [
+      "have",
+      "haves"
+     ]
+    },
+    {
+     "id": "A5-b04",
+     "sentence": "Tom ___ hard.",
+     "answer": "studies",
+     "wrong": [
+      "studys",
+      "study"
+     ]
+    },
+    {
+     "id": "A5-b05",
+     "sentence": "The bus ___ at eight.",
+     "answer": "comes",
+     "wrong": [
+      "come",
+      "comies"
+     ]
+    },
+    {
+     "id": "A5-b06",
+     "sentence": "It ___ a lot in summer.",
+     "answer": "rains",
+     "wrong": [
+      "rain",
+      "raines"
+     ]
+    },
+    {
+     "id": "A5-b07",
+     "sentence": "My brother ___ his homework.",
+     "answer": "does",
+     "wrong": [
+      "dos",
+      "do"
+     ]
+    },
+    {
+     "id": "A5-b08",
+     "sentence": "She ___ to school early.",
+     "answer": "goes",
+     "wrong": [
+      "gos",
+      "go"
+     ]
+    },
+    {
+     "id": "A5-b09",
+     "sentence": "He ___ games after school.",
+     "answer": "plays",
+     "wrong": [
+      "plaies",
+      "play"
+     ]
+    },
+    {
+     "id": "A5-b10",
+     "sentence": "The girl ___ her hands.",
+     "answer": "washes",
+     "wrong": [
+      "washs",
+      "wash"
+     ]
+    }
+   ]
+  }
+ ]
+}

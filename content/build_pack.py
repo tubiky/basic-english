@@ -1,0 +1,128 @@
+"""1차 내용(어휘 1~10세트, 발음 수련 1~5, 문법 A1~A5)을 앱용 콘텐츠 팩 JSON으로 만든다."""
+import json, sys, unicodedata
+from pathlib import Path
+
+HERE = Path(__file__).parent
+sys.path.insert(0, str(HERE / "data"))
+sys.path.insert(0, str(HERE))
+from sets_1_10 import SETS
+from vocab_1_10 import V
+from ipa_trials_1_5 import TRIALS
+from grammar_a1_a5 import UNITS
+from ipa import to_ipa
+import cmudict
+
+CMU = cmudict.dict()
+WORDS = {x["word"]: x for x in json.load(open(HERE / "data/curriculum_words.json"))}
+
+# 여러 발음이 있는 단어: 이 세트의 뜻·예문에 맞는 발음으로 고정 (교과서식)
+IPA_PICK = {
+    "family": "[fǽməli]", "hello": "[həlóu]", "read": "[ríːd]", "question": "[kwéstʃən]",
+    "today": "[tədéi]", "tomorrow": "[təmɑ́rou]", "yesterday": "[jéstərdèi]", "hour": "[áuər]",
+    "before": "[bifɔ́ːr]", "weekend": "[wíːkènd]", "live": "[lív]", "get": "[gét]",
+    "want": "[wɑ́nt]", "use": "[júːz]", "new": "[njúː]", "good": "[gúd]", "nice": "[náis]",
+    "every": "[évri]", "market": "[mɑ́ːrkit]", "restaurant": "[réstərənt]", "library": "[láibrèri]", "pencil": "[pénsəl]", "thirty": "[θə́ːrti]", "ear": "[íər]",
+    "doctor": "[dɑ́ktər]", "spring": "[spríŋ]", "wind": "[wínd]", "umbrella": "[ʌmbrélə]",
+}
+POS = {"명": "noun", "동": "verb", "형": "adj", "부": "adv", "전": "prep", "감": "interj", "수": "num", "대": "pron"}
+
+
+def nfc(s):
+    return unicodedata.normalize("NFC", s)
+
+
+def ipa_of(word):
+    if word in IPA_PICK:
+        return IPA_PICK[word]
+    if word in WORDS:
+        return WORDS[word]["ipa"]
+    prons = CMU.get(word.lower())
+    if not prons:
+        raise SystemExit(f"발음 없음: {word}")
+    return to_ipa(prons[0])
+
+
+def build():
+    vocab_sets = []
+    for i, (theme, ws) in enumerate(SETS, 1):
+        items = []
+        for w in ws.split():
+            pos, mean, ex, ex_ko, note = V[w]
+            items.append({
+                "id": f"w-{w}", "word": w, "ipa": nfc(ipa_of(w)), "pos": [POS[p] for p in pos.split("·")],
+                "pos_ko": pos, "meaning": mean, "example": ex, "example_ko": ex_ko, "note": note,
+                "level": WORDS[w]["level"], "alts": WORDS[w].get("alts", []),
+            })
+        vocab_sets.append({"id": f"V{i:03d}", "no": i, "theme": theme, "words": items})
+
+    trials = []
+    for t in TRIALS:
+        trials.append({
+            "id": f"P{t['no']:02d}", **{k: t[k] for k in ("no", "title", "rune_title")},
+            "cards": [{"title": a, "body": b} for a, b in t["cards"]],
+            "runes": [{"symbol": s, "desc": d, "words": [{"word": w, "ipa": nfc(ipa_of(w))} for w in ws]} for s, d, ws in t["runes"]],
+            "pairs": [{"a": a, "a_ipa": nfc(ipa_of(a)), "b": b, "b_ipa": nfc(ipa_of(b))} for a, b in t["pairs"]],
+            "decode": [{"word": w, "ipa": nfc(ipa_of(w))} for w in t["decode"]],
+            "stress": [{"word": w, "syllables": s, "stressed": k} for w, s, k in t["stress"]],
+        })
+
+    units = []
+    for u in UNITS:
+        quiz = []
+        for n, (typ, prompt, ans, opts, expl) in enumerate(u["quiz"], 1):
+            q = {"id": f"{u['id']}-q{n:02d}", "type": typ, "prompt": prompt, "answer": ans, "explain": expl}
+            if typ == "choice":
+                q["options"] = opts
+            elif typ == "order":
+                q["tokens"] = opts
+            elif typ == "fix":
+                q["wrong_part"] = opts[0]
+            elif typ in ("blank", "write") and opts:
+                q["also_accept"] = opts
+            quiz.append(q)
+        units.append({
+            "id": u["id"], "title": u["title"], "floor": u["floor"],
+            "cards": [{"title": a, "body": b, "example": c} for a, b, c in u["cards"]],
+            "quiz": quiz,
+            "battle": [{"id": f"{u['id']}-b{n:02d}", "sentence": s, "answer": a, "wrong": w}
+                       for n, (s, a, w) in enumerate(u["battle"], 1)],
+        })
+    return {"pack": "core-1", "version": 1, "vocab_sets": vocab_sets, "ipa_trials": trials, "grammar_units": units}
+
+
+def validate(p):
+    errs = []
+    seen = set()
+    for s in p["vocab_sets"]:
+        if len(s["words"]) != 20: errs.append(f"{s['id']} 단어 수 {len(s['words'])}")
+        for w in s["words"]:
+            if w["id"] in seen: errs.append(f"중복 {w['id']}")
+            seen.add(w["id"])
+            if not (w["ipa"].startswith("[") and w["ipa"].endswith("]")): errs.append(f"발음 형식 {w['word']}")
+            if "\u0301" not in unicodedata.normalize("NFD", w["ipa"]): errs.append(f"강세 없음 {w['word']}")
+    for u in p["grammar_units"]:
+        if len(u["quiz"]) != 12: errs.append(f"{u['id']} 문제 수")
+        if len(u["battle"]) != 10: errs.append(f"{u['id']} 배틀 수")
+        for q in u["quiz"]:
+            if q["type"] == "choice" and q["answer"] not in q["options"]: errs.append(f"{q['id']} 정답이 보기에 없음")
+            if q["type"] == "order":
+                if sorted(q["answer"].rstrip(".?").split()) != sorted(q["tokens"]): errs.append(f"{q['id']} 배열 단어 불일치")
+            if q["type"] == "fix" and q["wrong_part"] not in q["prompt"]: errs.append(f"{q['id']} 틀린 부분이 문제에 없음")
+        for b in u["battle"]:
+            if "___" not in b["sentence"] or b["answer"] in b["wrong"]: errs.append(f"{b['id']} 형식")
+    for t in p["ipa_trials"]:
+        for st in t["stress"]:
+            if "".join(st["syllables"]).lower() != st["word"]: errs.append(f"{t['id']} 음절 {st['word']}")
+    raw = json.dumps(p, ensure_ascii=False)
+    if "[[" in raw or "]]" in raw: errs.append("발음기호 괄호 중복")
+    return errs
+
+
+if __name__ == "__main__":
+    pack = build()
+    errs = validate(pack)
+    for e in errs: print("오류:", e)
+    out = HERE / "packs/core-1.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(pack, ensure_ascii=False, indent=1))
+    print("ok" if not errs else f"{len(errs)}개 오류", out)

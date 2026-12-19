@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>콤보 러시</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E1328}
+a{color:#A9B0D6;text-decoration:none}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #0E1328; color: #EEF0FA; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column; padding: 18px 20px 26px; gap: 16px">
+
+  <div style="display: flex; align-items: center; gap: 10px">
+    <a href="Map.dc.html" aria-label="나가기" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #161D3D"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A9B0D6" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    <div style="flex: 1">
+      <div style="font-size: 12px; color: #A9B0D6">스테이지 18 · 3단계</div>
+      <div style="font-family: 'Black Han Sans', sans-serif; font-size: 22px; color: #6FC3FF">콤보 러시</div>
+    </div>
+    <div style="display: flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 12px; background: #161D3D; font-weight: 900">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6FC3FF" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>
+      0:42
+    </div>
+  </div>
+  <div style="height: 8px; border-radius: 4px; background: #1E2650; overflow: hidden"><div style="width: 70%; height: 100%; background: #6FC3FF"></div></div>
+
+  <div style="display: flex; justify-content: space-between; align-items: flex-end">
+    <div>
+      <div style="font-size: 12px; color: #A9B0D6">점수</div>
+      <div style="font-size: 26px; font-weight: 900">{{score}}</div>
+    </div>
+    <div style="text-align: right">
+      <div style="font-family: 'Black Han Sans', sans-serif; font-size: 44px; line-height: 1; color: {{comboColor}}">COMBO ×{{combo}}</div>
+      <div style="font-size: 12px; color: #A9B0D6">연속 정답 {{streak}}개</div>
+    </div>
+  </div>
+
+  <div style="padding: 28px 20px; border-radius: 24px; background: #161D3D; border: 1px solid #2A3366; display: flex; flex-direction: column; align-items: center; gap: 12px">
+    <button aria-label="발음 듣기" style="width: 52px; height: 52px; border-radius: 50%; border: 0; background: #1E3A5C; display: flex; align-items: center; justify-content: center; cursor: pointer">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6FC3FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+    </button>
+    <div style="font-size: 44px; font-weight: 900; letter-spacing: .5px">{{word}}</div>
+    <div style="font-size: 20px; color: #FFD36B">{{ipa}}</div>
+    <div style="font-size: 13px; color: #A9B0D6">알맞은 뜻을 고르세요</div>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+    <sc-for list="{{options}}" as="o" hint-placeholder-count="4">
+      <button onClick="{{o.pick}}" style="min-height: 72px; padding: 12px; border-radius: 18px; border: 2px solid {{o.border}}; background: {{o.bg}}; color: #EEF0FA; font-size: 17px; font-weight: 700; cursor: pointer">{{o.text}}</button>
+    </sc-for>
+  </div>
+
+  <sc-if value="{{feedback}}" hint-placeholder-val="{{ true }}">
+    <div style="text-align: center; font-weight: 900; font-size: 16px; color: {{feedbackColor}}">{{feedback}}</div>
+  </sc-if>
+
+  <div style="flex: 1"></div>
+  <div style="display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-radius: 16px; background: #161D3D; font-size: 13px; color: #A9B0D6">
+    <span>정답 +10 · 콤보마다 보너스</span>
+    <button onClick="{{next}}" style="padding: 10px 16px; border-radius: 12px; border: 0; background: #6FC3FF; color: #0E1328; font-weight: 900; font-size: 14px; cursor: pointer">다음 문제</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { i: 0, picked: null, streak: 4, score: 260 }; }
+  renderVals() {
+    const Q = [
+      { word: 'weather', ipa: '[wéðər]', options: ['날씨', '계절', '구름', '바람'], answer: 0 },
+      { word: 'season', ipa: '[síːzn]', options: ['하늘', '계절', '온도', '눈'], answer: 1 },
+      { word: 'cloudy', ipa: '[kláudi]', options: ['맑은', '추운', '비가 오는', '흐린'], answer: 3 },
+    ];
+    const q = Q[this.state.i % Q.length];
+    const picked = this.state.picked;
+    const streak = this.state.streak;
+    const combo = Math.min(1 + Math.floor(streak / 3), 5);
+    const options = q.options.map((text, k) => {
+      let bg = '#1A2247', border = '#2A3366';
+      if (picked !== null && k === q.answer) { bg = '#173D30'; border = '#3FBF8F'; }
+      else if (picked === k) { bg = '#3D1C26'; border = '#FF7A59'; }
+      return { text, bg, border, pick: () => {
+        if (this.state.picked !== null) return;
+        const ok = k === q.answer;
+        this.setState({ picked: k, streak: ok ? streak + 1 : 0, score: this.state.score + (ok ? 10 * combo : 0) });
+      } };
+    });
+    const right = picked !== null && picked === q.answer;
+    return {
+      word: q.word, ipa: q.ipa, options, streak, combo, score: this.state.score,
+      comboColor: combo >= 3 ? '#FF8A5B' : '#E8B84A',
+      feedback: picked === null ? '' : right ? '정답! 콤보 유지' : '아쉬워요 · 정답은 ' + q.options[q.answer],
+      feedbackColor: right ? '#3FBF8F' : '#FF8A5B',
+      next: () => this.setState({ i: this.state.i + 1, picked: null }),
+    };
+  }
+}
+</script>
+</body>
+</html>

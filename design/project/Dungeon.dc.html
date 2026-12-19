@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>문법 던전 문장 블록 쌓기</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0C1A16}
+a{color:#A6E3C7;text-decoration:none}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #0C1A16; color: #EEF0FA; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column; padding: 18px 20px 26px; gap: 14px">
+
+  <div style="display: flex; align-items: center; gap: 10px">
+    <a href="Main.dc.html" aria-label="나가기" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #15302A"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A6E3C7" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    <div style="flex: 1">
+      <div style="font-size: 12px; color: #A6E3C7">시간의 탑 · 던전 B-5 · 조동사 can</div>
+      <div style="font-family: 'Black Han Sans', sans-serif; font-size: 22px; color: #7FE0B4">문장 블록 쌓기</div>
+    </div>
+    <div style="font-size: 14px; font-weight: 700; color: #A6E3C7">4 / 8</div>
+  </div>
+
+  <div style="padding: 14px 16px; border-radius: 18px; background: #15302A; border: 1px solid #2F6B4E; display: flex; gap: 12px; align-items: flex-start">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FFD36B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6"/></svg>
+    <div style="font-size: 14px; line-height: 1.6">
+      <b style="color: #FFD36B">비법서</b> · <b>can + 동사원형</b> = ~할 수 있다<br>
+      <span style="color: #A6E3C7">주어가 He/She여도 can 뒤에는 -s를 붙이지 않아요.</span>
+    </div>
+  </div>
+
+  <div style="font-size: 20px; font-weight: 700; padding-top: 6px">그녀는 아주 빨리 수영할 수 있다.</div>
+
+  <div style="min-height: 112px; padding: 14px; border-radius: 18px; background: #10241F; border: 2px dashed {{slotBorder}}; display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start">
+    <sc-for list="{{placed}}" as="b" hint-placeholder-count="2">
+      <button onClick="{{b.remove}}" style="height: 48px; padding: 0 16px; border-radius: 12px; border: 0; background: #7FE0B4; color: #0C1A16; font-size: 18px; font-weight: 900; cursor: pointer; box-shadow: 0 4px 0 #3E9C74">{{b.text}}</button>
+    </sc-for>
+    <sc-if value="{{empty}}" hint-placeholder-val="{{ false }}">
+      <span style="align-self: center; font-size: 14px; color: #6E9B88">아래 블록을 눌러 순서대로 쌓으세요</span>
+    </sc-if>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; padding: 6px 0">
+    <sc-for list="{{pool}}" as="b" hint-placeholder-count="5">
+      <button onClick="{{b.add}}" style="height: 52px; padding: 0 18px; border-radius: 14px; border: 2px solid #2F6B4E; background: #15302A; color: #EEF0FA; font-size: 18px; font-weight: 700; cursor: pointer; box-shadow: 0 4px 0 #0A1310">{{b.text}}</button>
+    </sc-for>
+  </div>
+
+  <sc-if value="{{result}}" hint-placeholder-val="{{ false }}">
+    <div style="padding: 12px 14px; border-radius: 14px; background: {{resultBg}}; font-weight: 700; font-size: 15px; text-align: center">{{result}}</div>
+  </sc-if>
+
+  <div style="flex: 1"></div>
+  <div style="display: flex; gap: 10px">
+    <button onClick="{{reset}}" style="height: 54px; padding: 0 18px; border-radius: 14px; border: 2px solid #2F6B4E; background: transparent; color: #A6E3C7; font-weight: 700; font-size: 15px; cursor: pointer">다시</button>
+    <button onClick="{{check}}" style="flex: 1; height: 54px; border-radius: 14px; border: 0; background: #7FE0B4; color: #0C1A16; font-weight: 900; font-size: 17px; cursor: pointer">확인 · 시간 보너스 +5</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { placed: [0, 1], checked: null }; }
+  renderVals() {
+    const words = ['She', 'can', 'swim', 'very', 'fast', 'cans', 'swims'];
+    const answer = [0, 1, 2, 3, 4];
+    const placedIdx = this.state.placed;
+    const placed = placedIdx.map((w, k) => ({ text: words[w], remove: () => this.setState({ placed: placedIdx.filter((_, j) => j !== k), checked: null }) }));
+    const pool = words.map((text, w) => ({ text, w })).filter((b) => !placedIdx.includes(b.w))
+      .map((b) => ({ text: b.text, add: () => this.setState({ placed: [...placedIdx, b.w], checked: null }) }));
+    const ok = this.state.checked === true;
+    return {
+      placed, pool, empty: placedIdx.length === 0,
+      slotBorder: this.state.checked === null ? '#2F6B4E' : ok ? '#7FE0B4' : '#FF8A5B',
+      result: this.state.checked === null ? '' : ok ? '정답! 문장 블록 완성 · +15 XP' : '다시 보세요: can 뒤에는 동사원형!',
+      resultBg: ok ? '#1F5A43' : '#4A2420',
+      check: () => this.setState({ checked: placedIdx.length === answer.length && placedIdx.every((w, k) => w === answer[k]) }),
+      reset: () => this.setState({ placed: [], checked: null }),
+    };
+  }
+}
+</script>
+</body>
+</html>

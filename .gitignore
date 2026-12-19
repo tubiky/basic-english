@@ -1,0 +1,5 @@
+node_modules/
+.next/
+content/__pycache__/
+content/data/__pycache__/
+content/src/

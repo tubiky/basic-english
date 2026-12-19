@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>스테이지 보스전</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#160E24}
+a{color:#A9B0D6;text-decoration:none}
+@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+@media (prefers-reduced-motion: reduce){.bob{animation:none}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #160E24; color: #EEF0FA; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column; padding: 18px 20px 26px; gap: 14px">
+
+  <div style="display: flex; align-items: center; gap: 10px">
+    <a href="Map.dc.html" aria-label="나가기" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #24173A"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A9B0D6" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    <div style="flex: 1">
+      <div style="font-size: 12px; color: #C9A9DD">스테이지 18 · 5단계</div>
+      <div style="font-family: 'Black Han Sans', sans-serif; font-size: 22px; color: #FF8A5B">보스전</div>
+    </div>
+    <div style="font-size: 14px; font-weight: 700; color: #C9A9DD">13 / 20</div>
+  </div>
+
+  <div style="padding: 14px 16px 18px; border-radius: 22px; background: #2A1640; border: 1px solid #4E2B6E; display: flex; flex-direction: column; align-items: center; gap: 10px">
+    <div style="align-self: stretch; display: flex; justify-content: space-between; font-size: 13px">
+      <span style="font-weight: 700">구름 골렘 <span style="color: #C9A9DD; font-weight: 400">· 날씨의 정령</span></span>
+      <span style="color: #FF8A5B; font-weight: 700">HP 35%</span>
+    </div>
+    <div style="align-self: stretch; height: 14px; border-radius: 7px; background: #170C26; overflow: hidden; border: 1px solid #4E2B6E"><div style="width: 35%; height: 100%; background: #FF7A59"></div></div>
+    <svg class="bob" width="170" height="150" viewBox="0 0 170 150" role="img" aria-label="구름 골렘" style="animation: bob 1.6s ease-in-out infinite alternate">
+      <path d="M30 110c-18 0-24-22-8-30-4-22 20-34 34-22 8-22 44-22 52 0 16-10 38 2 32 22 16 6 12 30-6 30z" fill="#8FA2C9"/>
+      <path d="M40 110v20M70 110v26M100 110v26M130 110v20" stroke="#6F81A8" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="68" cy="76" r="9" fill="#FFF"/><circle cx="104" cy="76" r="9" fill="#FFF"/>
+      <circle cx="70" cy="78" r="4" fill="#1B1030"/><circle cx="102" cy="78" r="4" fill="#1B1030"/>
+      <path d="M60 64l14 6M112 64l-14 6" stroke="#1B1030" stroke-width="4" stroke-linecap="round"/>
+      <path d="M74 96q12-8 24 0" stroke="#1B1030" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M140 40l-8 16h10l-8 16" stroke="#FFD36B" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div style="font-family: 'Black Han Sans', sans-serif; font-size: 28px; color: #FFD36B">-30 크리티컬!</div>
+  </div>
+
+  <div style="display: flex; align-items: center; gap: 10px">
+    <span style="font-size: 13px; color: #C9A9DD; width: 56px">내 방패</span>
+    <div style="flex: 1; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
+      <span style="height: 12px; border-radius: 6px; background: #6FC3FF"></span>
+      <span style="height: 12px; border-radius: 6px; background: #6FC3FF"></span>
+      <span style="height: 12px; border-radius: 6px; background: #6FC3FF"></span>
+      <span style="height: 12px; border-radius: 6px; background: #6FC3FF"></span>
+      <span style="height: 12px; border-radius: 6px; background: #3A2A55"></span>
+    </div>
+  </div>
+
+  <div style="padding: 18px; border-radius: 22px; background: #1D1433; border: 1px solid #3A2A55; display: flex; flex-direction: column; gap: 12px">
+    <div style="display: flex; align-items: center; gap: 10px">
+      <span style="padding: 4px 10px; border-radius: 8px; background: #3A2A55; font-size: 12px; color: #C9A9DD">철자 쓰기</span>
+      <button aria-label="발음 듣기" style="margin-left: auto; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #2A1F4A; display: flex; align-items: center; justify-content: center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A9DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 8.5a5 5 0 0 1 0 7"/></svg>
+      </button>
+    </div>
+    <div style="font-size: 24px; font-weight: 900">눈이 오는</div>
+    <div style="font-size: 13px; color: #A9B0D6">It is ______ today. Let's make a snowman!</div>
+    <label for="spell" style="font-size: 12px; color: #A9B0D6">영어 철자를 입력하세요</label>
+    <div style="display: flex; gap: 8px">
+      <input id="spell" value="snowy" style="flex: 1; min-width: 0; height: 52px; box-sizing: border-box; padding: 0 14px; border-radius: 14px; border: 2px solid #3FBF8F; background: #120B20; color: #EEF0FA; font-size: 22px; font-weight: 700; letter-spacing: 2px">
+      <button style="height: 52px; padding: 0 18px; border-radius: 14px; border: 0; background: #FF7A59; color: #1B1030; font-weight: 900; font-size: 16px">공격</button>
+    </div>
+    <div style="display: flex; gap: 8px; font-size: 13px; color: #A9B0D6">
+      <span>힌트:</span>
+      <span style="padding: 2px 8px; border-radius: 6px; background: #2A1F4A">s _ _ _ y</span>
+      <span style="margin-left: auto">힌트 쓰면 ★★★ 불가</span>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

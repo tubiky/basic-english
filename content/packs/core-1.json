@@ -283,7 +283,7 @@
     {
      "id": "w-sorry",
      "word": "sorry",
-     "ipa": "[sɑ́ri]",
+     "ipa": "[sɔ́ːri]",
      "pos": [
       "adj"
      ],
@@ -735,7 +735,7 @@
     {
      "id": "w-tomorrow",
      "word": "tomorrow",
-     "ipa": "[təmɑ́rou]",
+     "ipa": "[təmɔ́ːrou]",
      "pos": [
       "adv",
       "noun"
@@ -1417,7 +1417,7 @@
     {
      "id": "w-want",
      "word": "want",
-     "ipa": "[wɑ́nt]",
+     "ipa": "[wɔ́ːnt]",
      "pos": [
       "verb"
      ],
@@ -3311,7 +3311,7 @@
     },
     {
      "word": "tomorrow",
-     "ipa": "[təmɑ́rou]"
+     "ipa": "[təmɔ́ːrou]"
     },
     {
      "word": "afternoon",

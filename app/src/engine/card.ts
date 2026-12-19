@@ -31,3 +31,21 @@ export function grade(card: QuestionCard, response: string | number): boolean {
     case "type": return [a.answer, ...(a.accept ?? [])].some((x) => norm(x) === norm(String(response)));
   }
 }
+
+/** 두 글자열의 편집 거리 (철자 '거의 맞음' 판단용) */
+export function editDistance(a: string, b: string): number {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++)
+    for (let j = 1; j <= b.length; j++)
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length];
+}
+
+/** 쓰기 문제에서 한 글자만 틀렸는지 (오답이지만 '거의 맞았어요' 안내) */
+export function nearMiss(card: QuestionCard, response: string | number): boolean {
+  const a = card.answer;
+  if (a.kind !== "type" || grade(card, response)) return false;
+  const r = norm(String(response));
+  return [a.answer, ...(a.accept ?? [])].some((x) => editDistance(norm(x), r) === 1);
+}

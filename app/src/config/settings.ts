@@ -7,6 +7,8 @@ export const SETTINGS = {
   xp: { correct: 10, wrong: 2, comboBonus: 2, comboMax: 10, stageClear: 50, bossClear: 100, review: 5 },
   levelXp: (level: number) => 100 + (level - 1) * 50, // 다음 레벨까지 필요한 XP
   battle: { questions: 10, secondsPerQuestion: 10, wrongLockoutMs: 1000 },
+  // 콤보 러시: 10초에서 시작, 맞힐 때마다 1초씩 줄어 최소 6초
+  comboRush: { startSec: 10, minSec: 6, stepSec: 1 },
   dailyGoalMinutes: 15,
 } as const;
 export type Settings = typeof SETTINGS;

@@ -22,7 +22,7 @@ const STEPS = [
   { key: "cards", name: "카드 수집", desc: "소리·발음기호·뜻·예문 익히기" },
   { key: "rune", name: "룬 해독", desc: "발음기호만 보고 단어 고르기" },
   { key: "match", name: "메모리 매치", desc: "단어와 뜻 짝 맞추기" },
-  { key: "combo", name: "콤보 러시", desc: "제한 시간 안에 뜻 고르기" },
+  { key: "combo", name: "콤보 러시", desc: "10초부터 맞힐수록 짧아지는 시간 안에 뜻 고르기" },
   { key: "spell", name: "스펠링 배틀", desc: "듣고 철자 쓰기" },
   { key: "boss", name: "보스전", desc: "80% 이상 맞히면 스테이지 클리어" },
 ] as const;
@@ -107,7 +107,7 @@ export default function StagePage() {
         {s.key === "match" && <MemoryMatch words={set.words} seed={seed} onDone={({ tries, pairs }) => finish(step, Math.max(10, 40 - (tries - pairs) * 3))} />}
         {cards.length > 0 && (
           <QuizRunner key={`${step}-${seed}`} cards={cards} mode={s.key === "boss" ? "boss" : "stage"} variant={s.key === "boss" ? "boss" : s.key === "combo" ? "combo" : "normal"}
-            timerSec={s.key === "combo" ? 6 : undefined} color="var(--green)" bossName={`${set.theme}의 수호 몬스터`} onDone={(r) => finish(step, r.xp, r)} />
+            rush={s.key === "combo"} color="var(--green)" bossName={`${set.theme}의 수호 몬스터`} onDone={(r) => finish(step, r.xp, r)} />
         )}
       </div>
     );

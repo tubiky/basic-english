@@ -3,6 +3,8 @@
 // 게임마다 다른 것은 variant(보통·콤보·보스)와 색, 시간 제한뿐이다.
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { QuestionCard } from "@/engine/card";
+import { nearMiss } from "@/engine/card";
+import { SETTINGS } from "@/config/settings";
 import type { Mode } from "@/engine/attempt";
 import { createSession } from "@/engine/session";
 import { getStore } from "@/store";
@@ -17,18 +19,22 @@ type Props = {
   mode: Mode;
   variant?: "normal" | "combo" | "boss";
   timerSec?: number;
+  /** 콤보 러시: 맞힐 때마다 시간이 줄어든다 (timerSec 대신) */
+  rush?: boolean;
   color?: string;
   bossName?: string;
   onDone: (r: RunResult) => void;
 };
 
-export function QuizRunner({ cards, mode, variant = "normal", timerSec, color = "var(--blue)", bossName = "보스", onDone }: Props) {
+export function QuizRunner({ cards, mode, variant = "normal", timerSec: fixedSec, rush, color = "var(--blue)", bossName = "보스", onDone }: Props) {
   const session = useMemo(() => createSession(getStore(), mode), [mode]);
   const [i, setI] = useState(0);
+  const [right, setRight] = useState(0);
+  const R = SETTINGS.comboRush;
+  const timerSec = rush ? Math.max(R.minSec, R.startSec - right * R.stepSec) : fixedSec;
   const [combo, setCombo] = useState(0);
   const [xp, setXp] = useState(0);
-  const [right, setRight] = useState(0);
-  const [state, setState] = useState<{ correct: boolean; picked: string | number } | null>(null);
+  const [state, setState] = useState<{ correct: boolean; picked: string | number; near?: boolean } | null>(null);
   const [left, setLeft] = useState(timerSec ?? 0);
   const wrong = useRef<QuestionCard[]>([]);
   const started = useRef(Date.now());
@@ -42,7 +48,8 @@ export function QuizRunner({ cards, mode, variant = "normal", timerSec, color = 
       const t = setTimeout(() => speak(card.audio!), 250);
       return () => clearTimeout(t);
     }
-  }, [i, card, timerSec]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [i, card]);
 
   // 콤보 러시: 시간 제한
   useEffect(() => {
@@ -56,7 +63,7 @@ export function QuizRunner({ cards, mode, variant = "normal", timerSec, color = 
   async function submit(resp: string | number) {
     if (state || !card) return;
     const r = await session.answer(card, resp, Date.now() - started.current);
-    setState({ correct: r.correct, picked: resp });
+    setState({ correct: r.correct, picked: resp, near: nearMiss(card, resp) });
     setCombo(r.combo);
     setXp((x) => x + r.xp);
     if (r.correct) { setRight((x) => x + 1); if (variant === "boss") sfx.hit(); else sfx.right(); }
@@ -101,16 +108,32 @@ export function QuizRunner({ cards, mode, variant = "normal", timerSec, color = 
       <Answer key={card.id} card={card} state={state} onSubmit={submit} />
 
       <div className="feedback" style={{ color: state ? (state.correct ? "var(--green)" : "var(--red)") : undefined }}>
-        {state ? (state.correct ? (combo >= 3 ? `${combo} 콤보!` : "정답!") : "아쉬워요") : ""}
+        {state ? (state.correct ? (combo >= 3 ? `${combo} 콤보!` : "정답!") : state.near ? "거의 맞았어요! 철자를 확인하세요" : "아쉬워요") : ""}
       </div>
       {state && !state.correct && (
         <div className="card pop" style={{ borderColor: "var(--red)" }}>
-          <div className="small muted">정답</div>
-          <div style={{ fontSize: 18, fontWeight: 900, marginTop: 4 }}>{answerText(card)}</div>
+          <div className="small muted">{state.near ? "철자 비교" : "정답"}</div>
+          {state.near ? <SpellDiff mine={String(state.picked).trim()} answer={answerText(card)} /> : <div style={{ fontSize: 18, fontWeight: 900, marginTop: 4 }}>{answerText(card)}</div>}
           {card.explain && <div className="small muted" style={{ marginTop: 6 }}>{card.explain}</div>}
           <button className="btn wide" style={{ marginTop: 12 }} onClick={next}>다음</button>
         </div>
       )}
+    </div>
+  );
+}
+
+/** 내 답과 정답을 글자 단위로 비교해 다른 글자를 표시 */
+function SpellDiff({ mine, answer }: { mine: string; answer: string }) {
+  const m = mine.toLowerCase(), a = answer.toLowerCase();
+  let p = 0; while (p < m.length && p < a.length && m[p] === a[p]) p++;
+  let s = 0; while (s < m.length - p && s < a.length - p && m[m.length - 1 - s] === a[a.length - 1 - s]) s++;
+  const part = (t: string, color: string) => (
+    <span>{t.slice(0, p)}<span style={{ color, textDecoration: "underline" }}>{t.slice(p, t.length - s) || "_"}</span>{t.slice(t.length - s)}</span>
+  );
+  return (
+    <div style={{ marginTop: 4, display: "flex", flexDirection: "column", gap: 4, fontSize: 18, fontWeight: 900 }}>
+      <div><span className="small muted" style={{ fontWeight: 400 }}>내 답 </span>{part(mine, "var(--red)")}</div>
+      <div><span className="small muted" style={{ fontWeight: 400 }}>정답 </span>{part(answer, "var(--green)")}</div>
     </div>
   );
 }

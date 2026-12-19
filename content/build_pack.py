@@ -15,14 +15,15 @@ import cmudict
 CMU = cmudict.dict()
 WORDS = {x["word"]: x for x in json.load(open(HERE / "data/curriculum_words.json"))}
 
-# 여러 발음이 있는 단어: 이 세트의 뜻·예문에 맞는 발음으로 고정 (교과서식)
+# 여러 발음이 있는 단어: 이 세트의 뜻·예문에 맞는 발음으로 고정
+# 교과서에 흔한 표기를 따른다 (2026-12-19 결정): tomorrow [təmɔ́ːrou], want [wɔ́ːnt], new [njúː], sorry [sɔ́ːri]
 IPA_PICK = {
     "family": "[fǽməli]", "hello": "[həlóu]", "read": "[ríːd]", "question": "[kwéstʃən]",
-    "today": "[tədéi]", "tomorrow": "[təmɑ́rou]", "yesterday": "[jéstərdèi]", "hour": "[áuər]",
+    "today": "[tədéi]", "tomorrow": "[təmɔ́ːrou]", "yesterday": "[jéstərdèi]", "hour": "[áuər]",
     "before": "[bifɔ́ːr]", "weekend": "[wíːkènd]", "live": "[lív]", "get": "[gét]",
-    "want": "[wɑ́nt]", "use": "[júːz]", "new": "[njúː]", "good": "[gúd]", "nice": "[náis]",
+    "want": "[wɔ́ːnt]", "use": "[júːz]", "new": "[njúː]", "good": "[gúd]", "nice": "[náis]",
     "every": "[évri]", "market": "[mɑ́ːrkit]", "restaurant": "[réstərənt]", "library": "[láibrèri]", "pencil": "[pénsəl]", "thirty": "[θə́ːrti]", "ear": "[íər]",
-    "doctor": "[dɑ́ktər]", "spring": "[spríŋ]", "wind": "[wínd]", "umbrella": "[ʌmbrélə]",
+    "doctor": "[dɑ́ktər]", "spring": "[spríŋ]", "sorry": "[sɔ́ːri]", "wind": "[wínd]", "umbrella": "[ʌmbrélə]",
 }
 POS = {"명": "noun", "동": "verb", "형": "adj", "부": "adv", "전": "prep", "감": "interj", "수": "num", "대": "pron"}
 

@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { PACKS, vocabSets, grammarUnits, ipaTrials } from "@/content";
 import { validatePack } from "@/content/validate";
-import { grade } from "@/engine/card";
+import { grade, nearMiss } from "@/engine/card";
 import { meaningCards, ipaCards, spellingCards, pairCards, stressCards, grammarCards, battleGrammarCards } from "@/engine/generators";
 import { nextSrs } from "@/engine/srs";
 import { levelFromXp, stars } from "@/engine/xp";
@@ -36,6 +36,8 @@ describe("문제 카드", () => {
     expect(grade(spell, " Hello ")).toBe(true);
     expect(grade(spell, "hi")).toBe(true);
     expect(grade(spell, "helo")).toBe(false);
+    expect(nearMiss(spell, "helo")).toBe(true);    // 한 글자 틀림: 오답이지만 '거의 맞음'
+    expect(nearMiss(spell, "hallow")).toBe(false);
     const g = grammarCards(grammarUnits()[0]);
     const order = g.find((c) => c.answer.kind === "order")!;
     expect(grade(order, (order.answer as { answer: string }).answer.toUpperCase())).toBe(true);

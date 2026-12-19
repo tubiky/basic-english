@@ -11,6 +11,7 @@ import { titleFor } from "@/config/settings";
 import { Nav } from "@/components/Nav";
 import { Icon } from "@/components/Icon";
 import { Monster } from "@/components/QuizRunner";
+import { InstallCard } from "@/components/InstallCard";
 
 function nextOf<T extends { id: string }>(list: T[], stars: Record<string, number>) {
   const ids = list.map((x) => x.id);
@@ -110,6 +111,7 @@ export default function Home() {
           </div>
           <Icon name="next" color="var(--muted)" />
         </Link>
+        <InstallCard />
       </div>
       <Nav />
     </>

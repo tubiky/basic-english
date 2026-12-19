@@ -7,6 +7,7 @@ import { levelFromXp } from "@/engine/xp";
 import { titleFor } from "@/config/settings";
 import { Nav } from "@/components/Nav";
 import { Icon } from "@/components/Icon";
+import { InstallCard } from "@/components/InstallCard";
 
 export default function Me() {
   const { profile, update } = useProfile();
@@ -23,6 +24,7 @@ export default function Me() {
           <h1 className="title" style={{ fontSize: 30, color: "var(--gold)" }}>{profile.nickname}</h1>
           <div className="muted">Lv.{lv.level} {titleFor(lv.level)}</div>
         </div>
+        <InstallCard />
         <div className="grid2">
           <div className="card"><div className="small muted">총 XP</div><div style={{ fontSize: 22, fontWeight: 900 }}>{profile.xp}</div></div>
           <div className="card"><div className="small muted">클리어</div><div style={{ fontSize: 22, fontWeight: 900 }}>{cleared}곳</div></div>
@@ -34,7 +36,7 @@ export default function Me() {
           <div className="small muted">실명 대신 별명을 써 주세요.</div>
           <div className="row" style={{ marginTop: 10 }}>
             <input className="input" style={{ fontSize: 16, textAlign: "left" }} maxLength={12} value={name ?? profile.nickname} onChange={(e) => setName(e.target.value)} />
-            <button className="btn" disabled={!name?.trim() || name === profile.nickname} onClick={async () => { await update((p) => ({ ...p, nickname: name!.trim() })); setName(null); }}>저장</button>
+            <button className="btn" style={{ flexShrink: 0, whiteSpace: "nowrap" }} disabled={!name?.trim() || name === profile.nickname} onClick={async () => { await update((p) => ({ ...p, nickname: name!.trim() })); setName(null); }}>저장</button>
           </div>
         </div>
         <button className="card row" onClick={() => update((p) => ({ ...p, sound: !p.sound }))}>

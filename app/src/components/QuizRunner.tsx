@@ -146,14 +146,14 @@ function answerText(c: QuestionCard) {
 }
 
 function Prompt({ card }: { card: QuestionCard }) {
-  const isIpa = card.skill === "ipa";
+  const isIpa = card.skill === "ipa" && !card.label;
   const label: Record<string, string> = {
     meaning: "이 단어의 뜻은?", ipa: "이 발음기호가 나타내는 단어는?", spelling: "들리는 단어를 쓰세요",
     listening: "들리는 단어는?", stress: "가장 세게 들리는 부분은?", grammar: "",
   };
   return (
     <div className="card" style={{ padding: "24px 18px", display: "flex", flexDirection: "column", alignItems: "center", gap: 10, borderRadius: 24 }}>
-      {label[card.skill] && <div className="small muted">{label[card.skill]}</div>}
+      {(card.label ?? label[card.skill]) && <div className="small muted">{card.label ?? label[card.skill]}</div>}
       {card.skill === "grammar" ? (
         <div style={{ fontSize: 19, fontWeight: 700, lineHeight: 1.5, textAlign: "center", whiteSpace: "pre-wrap" }}>{card.prompt}</div>
       ) : card.skill === "listening" ? null : card.skill === "stress" ? (
@@ -162,7 +162,7 @@ function Prompt({ card }: { card: QuestionCard }) {
         <div className={`big ${isIpa ? "ipa" : ""}`} style={card.skill === "spelling" ? { fontSize: 28 } : undefined}>{card.prompt}</div>
       )}
       {card.sub && <div className={card.skill === "grammar" ? "small muted" : "ipa"} style={{ fontSize: card.skill === "grammar" ? 13 : 20 }}>{card.sub}</div>}
-      {card.audio && card.skill !== "ipa" && (
+      {card.audio && (card.skill !== "ipa" || card.label) && (
         <button className="iconbtn" style={{ width: 56, height: 56, borderRadius: "50%", background: "#1E3A5C" }} onClick={() => speak(card.audio!)} aria-label="듣기">
           <Icon name="sound" size={26} color="var(--blue)" />
         </button>

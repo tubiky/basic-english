@@ -51,6 +51,17 @@ export function pairCards(trial: IpaTrial, seed = 1): QuestionCard[] {
   });
 }
 
+/** 같은 소리 찾기: 철자는 다르고 소리는 같은 단어 (see/sea). 소리로는 구별할 수 없으므로 발음기호로 묶는다 */
+export function homophoneCards(trial: IpaTrial, seed = 1): QuestionCard[] {
+  const r = rng(seed);
+  return trial.homophones.map((h) => ({
+    id: `homo:${h.a}-${h.b}`, itemId: `homo:${h.a}-${h.b}`, skill: "ipa", label: "이 단어와 소리가 똑같은 단어는?",
+    prompt: h.a, sub: h.ipa, audio: h.a,
+    answer: { kind: "pick", options: shuffle([h.b, ...h.wrong.map((w) => w.word)], r), answer: h.b },
+    explain: `${h.a}와 ${h.b}는 철자는 달라도 둘 다 ${h.ipa}. ` + h.wrong.map((w) => `${w.word} ${w.ipa}`).join(", "),
+  }));
+}
+
 /** 강세 맞히기 */
 export function stressCards(trial: IpaTrial): QuestionCard[] {
   return trial.stress.map((s) => ({

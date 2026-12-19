@@ -3182,6 +3182,7 @@
     }
    ],
    "pairs": [],
+   "homophones": [],
    "decode": [
     {
      "word": "cat",
@@ -3296,6 +3297,7 @@
     }
    ],
    "pairs": [],
+   "homophones": [],
    "decode": [
     {
      "word": "banana",
@@ -3516,42 +3518,97 @@
      ]
     }
    ],
-   "pairs": [
+   "pairs": [],
+   "homophones": [
     {
      "a": "see",
-     "a_ipa": "[síː]",
      "b": "sea",
-     "b_ipa": "[síː]"
+     "ipa": "[síː]",
+     "wrong": [
+      {
+       "word": "say",
+       "ipa": "[séi]"
+      },
+      {
+       "word": "she",
+       "ipa": "[ʃíː]"
+      }
+     ]
     },
     {
      "a": "right",
-     "a_ipa": "[ráit]",
      "b": "write",
-     "b_ipa": "[ráit]"
+     "ipa": "[ráit]",
+     "wrong": [
+      {
+       "word": "light",
+       "ipa": "[láit]"
+      },
+      {
+       "word": "white",
+       "ipa": "[wáit]"
+      }
+     ]
     },
     {
      "a": "hour",
-     "a_ipa": "[áuər]",
      "b": "our",
-     "b_ipa": "[áuər]"
+     "ipa": "[áuər]",
+     "wrong": [
+      {
+       "word": "here",
+       "ipa": "[híər]"
+      },
+      {
+       "word": "or",
+       "ipa": "[ɔ́ːr]"
+      }
+     ]
     },
     {
      "a": "know",
-     "a_ipa": "[nóu]",
      "b": "no",
-     "b_ipa": "[nóu]"
+     "ipa": "[nóu]",
+     "wrong": [
+      {
+       "word": "now",
+       "ipa": "[náu]"
+      },
+      {
+       "word": "new",
+       "ipa": "[njúː]"
+      }
+     ]
     },
     {
      "a": "two",
-     "a_ipa": "[túː]",
      "b": "too",
-     "b_ipa": "[túː]"
+     "ipa": "[túː]",
+     "wrong": [
+      {
+       "word": "tree",
+       "ipa": "[tríː]"
+      },
+      {
+       "word": "toe",
+       "ipa": "[tóu]"
+      }
+     ]
     },
     {
      "a": "son",
-     "a_ipa": "[sʌ́n]",
      "b": "sun",
-     "b_ipa": "[sʌ́n]"
+     "ipa": "[sʌ́n]",
+     "wrong": [
+      {
+       "word": "soon",
+       "ipa": "[súːn]"
+      },
+      {
+       "word": "sing",
+       "ipa": "[síŋ]"
+      }
+     ]
     }
    ],
    "decode": [
@@ -3729,6 +3786,7 @@
      "b_ipa": "[slíːp]"
     }
    ],
+   "homophones": [],
    "decode": [
     {
      "word": "ship",
@@ -3904,6 +3962,7 @@
      "b_ipa": "[lǽft]"
     }
    ],
+   "homophones": [],
    "decode": [
     {
      "word": "bed",

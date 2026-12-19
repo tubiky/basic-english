@@ -12,6 +12,7 @@ export type QuestionCard = {
   id: string;            // 같은 문제는 항상 같은 id (기록·복습 연결)
   itemId: string;        // 배우는 대상 (단어 id, 문법 문제 id 등)
   skill: Skill;
+  label?: string;        // 질문 위 안내 문구 (없으면 skill 기본 문구)
   prompt: string;        // 화면에 보이는 질문
   sub?: string;          // 보조 정보 (발음기호, 해석 등)
   audio?: string;        // 들려줄 영어 (음성 합성/파일)

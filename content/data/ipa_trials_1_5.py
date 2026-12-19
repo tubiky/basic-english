@@ -2,6 +2,7 @@
 # cards: 설명 카드 (제목, 내용)
 # runes: 룬 카드 (기호, 소리 설명, 예시 단어들)
 # pairs: 최소대립쌍 (단어A, 단어B) - 발음기호는 빌드할 때 사전에서 채운다
+# homophones: 같은 소리 다른 철자 (단어A, 단어B, 헷갈리게 할 보기들) - 소리로 구별할 수 없으므로 "같은 소리 찾기"로 낸다
 # decode: 룬 해독 - 발음기호만 보고 고를 단어들 (정답 후보는 같은 목록에서 뽑는다)
 # stress: 강세 맞히기 - (단어, 음절 나눔, 센 음절 번호 0부터)
 TRIALS = [
@@ -56,7 +57,9 @@ TRIALS = [
       ("묵음 gh", "igh, eigh 의 gh 는 읽지 않는다", ["high", "light", "eight"]),
       ("묵음 w", "wr 로 시작하면 w 는 읽지 않는다", ["write", "wrong", "two"]),
     ],
-    "pairs": [("see", "sea"), ("right", "write"), ("hour", "our"), ("know", "no"), ("two", "too"), ("son", "sun")],
+    "pairs": [],
+    "homophones": [("see", "sea", ["say", "she"]), ("right", "write", ["light", "white"]), ("hour", "our", ["here", "or"]),
+                   ("know", "no", ["now", "new"]), ("two", "too", ["tree", "toe"]), ("son", "sun", ["soon", "sing"])],
     "decode": ["know", "hour", "eight", "autumn", "write", "high", "head", "sea", "country", "house", "two", "light"],
     "stress": [],
   },

@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { ipaTrials } from "@/content";
-import { ipaCards, pairCards, stressCards } from "@/engine/generators";
+import { ipaCards, pairCards, stressCards, homophoneCards } from "@/engine/generators";
 import { rng, shuffle } from "@/engine/random";
 import { stars as starsFor } from "@/engine/xp";
 import { SETTINGS } from "@/config/settings";
@@ -30,7 +30,7 @@ export default function TemplePage() {
   const cards = useMemo(() => {
     if (!t) return [];
     const r = rng(seed);
-    return [...shuffle(pairCards(t, seed), r).slice(0, 8), ...shuffle(ipaCards(t.decode, seed), r).slice(0, 8), ...shuffle(stressCards(t), r).slice(0, 8)];
+    return [...shuffle(pairCards(t, seed), r).slice(0, 8), ...shuffle(homophoneCards(t, seed), r).slice(0, 6), ...shuffle(ipaCards(t.decode, seed), r).slice(0, 8), ...shuffle(stressCards(t), r).slice(0, 8)];
   }, [t, seed]);
 
   if (!t) return <div className="page">수련을 찾을 수 없어요. <Link href="/map">지도로</Link></div>;

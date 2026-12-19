@@ -63,6 +63,8 @@ def build():
             "cards": [{"title": a, "body": b} for a, b in t["cards"]],
             "runes": [{"symbol": s, "desc": d, "words": [{"word": w, "ipa": nfc(ipa_of(w))} for w in ws]} for s, d, ws in t["runes"]],
             "pairs": [{"a": a, "a_ipa": nfc(ipa_of(a)), "b": b, "b_ipa": nfc(ipa_of(b))} for a, b in t["pairs"]],
+            "homophones": [{"a": a, "b": b, "ipa": nfc(ipa_of(a)), "wrong": [{"word": x, "ipa": nfc(ipa_of(x))} for x in wr]}
+                           for a, b, wr in t.get("homophones", [])],
             "decode": [{"word": w, "ipa": nfc(ipa_of(w))} for w in t["decode"]],
             "stress": [{"word": w, "syllables": s, "stressed": k} for w, s, k in t["stress"]],
         })
@@ -115,6 +117,11 @@ def validate(p):
         for b in u["battle"]:
             if "___" not in b["sentence"] or b["answer"] in b["wrong"]: errs.append(f"{b['id']} 형식")
     for t in p["ipa_trials"]:
+        for x in t["pairs"]:
+            if x["a_ipa"] == x["b_ipa"]: errs.append(f"{t['id']} 소리 구별 불가 (발음 같음): {x['a']}/{x['b']}")
+        for h in t["homophones"]:
+            if ipa_of(h["b"]) != h["ipa"]: errs.append(f"{t['id']} 같은 소리 아님: {h['a']}/{h['b']}")
+            if any(w["ipa"] == h["ipa"] for w in h["wrong"]): errs.append(f"{t['id']} 보기도 같은 소리: {h['a']}")
         for st in t["stress"]:
             if "".join(st["syllables"]).lower() != st["word"]: errs.append(f"{t['id']} 음절 {st['word']}")
     raw = json.dumps(p, ensure_ascii=False)

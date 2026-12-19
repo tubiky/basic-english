@@ -2,7 +2,7 @@ import { describe, it, expect } from "vitest";
 import { PACKS, vocabSets, grammarUnits, ipaTrials } from "@/content";
 import { validatePack } from "@/content/validate";
 import { grade, nearMiss } from "@/engine/card";
-import { meaningCards, ipaCards, spellingCards, pairCards, stressCards, grammarCards, battleGrammarCards } from "@/engine/generators";
+import { meaningCards, ipaCards, spellingCards, pairCards, stressCards, grammarCards, battleGrammarCards, homophoneCards } from "@/engine/generators";
 import { nextSrs } from "@/engine/srs";
 import { levelFromXp, stars } from "@/engine/xp";
 import { memoryStore } from "@/store/memory";
@@ -45,10 +45,19 @@ describe("문제 카드", () => {
   it("모든 생성기가 정답을 맞게 채점", () => {
     const t = ipaTrials();
     const cards = [
-      ...ipaCards(t[3].decode), ...pairCards(t[3]), ...stressCards(t[1]),
+      ...ipaCards(t[3].decode), ...pairCards(t[3]), ...homophoneCards(t[2]), ...stressCards(t[1]),
       ...grammarUnits().flatMap((u) => [...grammarCards(u), ...battleGrammarCards(u)]),
     ];
     for (const c of cards) expect(grade(c, c.answer.answer as never)).toBe(true);
+  });
+});
+
+describe("소리 구별", () => {
+  it("소리 구별 문제의 두 단어는 발음기호가 달라야 한다", () => {
+    for (const t of ipaTrials()) for (const x of t.pairs) expect(x.a_ipa, `${x.a}/${x.b}`).not.toBe(x.b_ipa);
+  });
+  it("같은 소리 찾기는 수련 3에 6문제", () => {
+    expect(homophoneCards(ipaTrials()[2])).toHaveLength(6);
   });
 });
 

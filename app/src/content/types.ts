@@ -12,6 +12,7 @@ export type IpaTrial = {
   cards: { title: string; body: string }[];
   runes: { symbol: string; desc: string; words: IpaWord[] }[];
   pairs: { a: string; a_ipa: string; b: string; b_ipa: string }[];
+  homophones: { a: string; b: string; ipa: string; wrong: IpaWord[] }[];
   decode: IpaWord[];
   stress: { word: string; syllables: string[]; stressed: number }[];
 };

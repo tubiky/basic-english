@@ -18,6 +18,7 @@ for s in p["vocab_sets"]:
 for t in p["ipa_trials"]:
     for r in t["runes"]: words.update(x["word"] for x in r["words"])
     for x in t["pairs"]: words.update([x["a"], x["b"]])
+    for h in t.get("homophones", []): words.update([h["a"], h["b"], *(w["word"] for w in h["wrong"])])
     words.update(x["word"] for x in t["decode"]); words.update(x["word"] for x in t["stress"])
 
 k = Kokoro("kokoro-v1.0.onnx", "voices-v1.0.bin")

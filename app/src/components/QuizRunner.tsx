@@ -8,9 +8,13 @@ import { SETTINGS } from "@/config/settings";
 import type { Mode } from "@/engine/attempt";
 import { createSession } from "@/engine/session";
 import { getStore } from "@/store";
-import { speak, preload } from "@/lib/speak";
+import { speak, speakVaried, preload } from "@/lib/speak";
 import { sfx } from "@/lib/sfx";
 import { Icon } from "./Icon";
+
+// 듣고 구별하는 문제는 여러 화자의 목소리로 번갈아 들려준다 (HVPT)
+const VARIED = new Set(["listening", "stress"]);
+const say = (c: QuestionCard) => (VARIED.has(c.skill) ? speakVaried(c.audio!) : speak(c.audio!));
 
 export type RunResult = { xp: number; right: number; total: number; rate: number; wrong: QuestionCard[] };
 
@@ -40,14 +44,17 @@ export function QuizRunner({ cards, mode, variant = "normal", timerSec: fixedSec
   const started = useRef(Date.now());
   const card = cards[i];
 
-  useEffect(() => { preload(cards.flatMap((c) => (c.audio ? [c.audio] : []))); }, [cards]);
+  useEffect(() => {
+    preload(cards.flatMap((c) => (c.audio && !VARIED.has(c.skill) ? [c.audio] : [])));
+    preload(cards.flatMap((c) => (c.audio && VARIED.has(c.skill) ? [c.audio] : [])), true);
+  }, [cards]);
 
   // 새 카드: 시간 재기 시작, 소리 문제면 자동 재생
   useEffect(() => {
     started.current = Date.now();
     setLeft(timerSec ?? 0);
     if (card?.audio && (["listening", "stress", "meaning", "spelling"].includes(card.skill))) {
-      const t = setTimeout(() => speak(card.audio!), 250);
+      const t = setTimeout(() => say(card), 250);
       return () => clearTimeout(t);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -165,7 +172,7 @@ function Prompt({ card }: { card: QuestionCard }) {
       )}
       {card.sub && <div className={card.skill === "grammar" ? "small muted" : "ipa"} style={{ fontSize: card.skill === "grammar" ? 13 : 20 }}>{card.sub}</div>}
       {card.audio && (card.skill !== "ipa" || card.label) && (
-        <button className="iconbtn" style={{ width: 56, height: 56, borderRadius: "50%", background: "#1E3A5C" }} onClick={() => speak(card.audio!)} aria-label="듣기">
+        <button className="iconbtn" style={{ width: 56, height: 56, borderRadius: "50%", background: "#1E3A5C" }} onClick={() => say(card)} aria-label="듣기">
           <Icon name="sound" size={26} color="var(--blue)" />
         </button>
       )}

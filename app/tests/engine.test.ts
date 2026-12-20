@@ -8,6 +8,8 @@ import { levelFromXp, stars } from "@/engine/xp";
 import { memoryStore } from "@/store/memory";
 import { createSession } from "@/engine/session";
 import { isOn } from "@/config/flags";
+import probe from "@/content/packs/probe.json";
+import voices from "@/content/audio-voices.json";
 
 describe("콘텐츠", () => {
   it("검사기 통과", () => { for (const p of PACKS) expect(validatePack(p)).toEqual([]); });
@@ -125,5 +127,18 @@ describe("기능 스위치", () => {
     expect(isOn("battle")).toBe(false);
     expect(isOn("battle", { battle: true })).toBe(true);
     expect(isOn("battle", { battle: true }, { battle: false })).toBe(false);
+  });
+});
+
+describe("여러 화자 음성 (HVPT)", () => {
+  it("검사 화자 목소리는 연습 음성에 쓰지 않는다", () => {
+    const all = Object.values(voices as Record<string, string[]>).flat();
+    expect(all.some((p) => p.includes(probe.voice_perception))).toBe(false);
+  });
+  it("소리 구별 단어마다 연습 화자가 여러 명", () => {
+    const v = voices as Record<string, string[]>;
+    for (const u of phonicsUnits()) for (const x of u.pairs) {
+      expect(v[x.a.toLowerCase()]?.length ?? 0, x.a).toBeGreaterThanOrEqual(3);
+    }
   });
 });

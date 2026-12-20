@@ -1,7 +1,10 @@
 // 영어 소리 내기. AI 음성 파일(public/audio)이 있으면 그것을, 없으면 브라우저 음성 합성을 쓴다.
 import audioIndex from "@/content/audio-index.json";
+import audioVoices from "@/content/audio-voices.json";
 
 const INDEX = audioIndex as Record<string, string>;
+// 소리 구별 연습용 여러 화자 음성 (HVPT): 단어 → 화자별 파일 목록
+const VOICES = audioVoices as Record<string, string[]>;
 const key = (t: string) => t.normalize("NFC").trim().toLowerCase();
 
 let voice: SpeechSynthesisVoice | undefined;
@@ -20,12 +23,29 @@ const cache = new Map<string, HTMLAudioElement>();
 export const hasAudio = (text: string) => key(text) in INDEX;
 
 /** 다음에 나올 소리를 미리 받아 두기 (끊김 줄이기) */
-export function preload(texts: string[]) {
+export function preload(texts: string[], varied = false) {
   if (typeof Audio === "undefined") return;
   for (const t of texts) {
-    const src = INDEX[key(t)];
-    if (src && !cache.has(src)) { const a = new Audio(src); a.preload = "auto"; cache.set(src, a); }
+    const srcs = varied && VOICES[key(t)] ? VOICES[key(t)] : [INDEX[key(t)]];
+    for (const src of srcs) if (src && !cache.has(src)) { const a = new Audio(src); a.preload = "auto"; cache.set(src, a); }
   }
+}
+
+function play(src: string, fallback: () => void) {
+  player?.pause();
+  if (typeof speechSynthesis !== "undefined") speechSynthesis.cancel();
+  const a = cache.get(src) ?? new Audio(src);
+  cache.set(src, a);
+  a.currentTime = 0;
+  player = a;
+  a.play().catch(fallback);
+}
+
+/** 여러 화자 중 한 명의 목소리로 (매번 무작위). 여러 화자 음성이 없으면 기본 목소리 */
+export function speakVaried(text: string) {
+  const list = VOICES[key(text)];
+  if (list?.length && typeof Audio !== "undefined") { play(list[Math.floor(Math.random() * list.length)], () => speak(text)); return; }
+  speak(text);
 }
 
 function synth(text: string, rate: number) {
@@ -41,15 +61,6 @@ function synth(text: string, rate: number) {
 
 export function speak(text: string, rate = 0.85) {
   const src = INDEX[key(text)];
-  if (src && typeof Audio !== "undefined") {
-    player?.pause();
-    if (typeof speechSynthesis !== "undefined") speechSynthesis.cancel();
-    const a = cache.get(src) ?? new Audio(src);
-    cache.set(src, a);
-    a.currentTime = 0;
-    player = a;
-    a.play().catch(() => synth(text, rate)); // 파일을 못 받으면 음성 합성으로
-    return;
-  }
+  if (src && typeof Audio !== "undefined") { play(src, () => synth(text, rate)); return; } // 파일을 못 받으면 음성 합성으로
   synth(text, rate);
 }

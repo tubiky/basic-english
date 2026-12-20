@@ -121,6 +121,26 @@ export default function Teacher() {
       </div>
 
       <div className="card">
+        <div style={{ fontWeight: 900 }}>기준 음성 채점 (AI 원어민 6명)</div>
+        <div className="small muted" style={{ marginTop: 4 }}>검사 48단어를 AI 원어민 음성 6명(여 3, 남 3)이 읽은 녹음을 Azure로 채점해 엑셀로 받아요. 약 5분, 화면을 닫지 마세요.</div>
+        <button className="btn ghost wide" style={{ marginTop: 10 }} onClick={async () => {
+          const voices = ["af_heart", "af_bella", "af_nicole", "am_fenrir", "am_michael", "am_puck"];
+          const results: unknown[] = [];
+          try {
+            for (const v of voices) for (let from = 0; from < 48; from += 8) {
+              setMsg(`기준 음성 채점 중… ${results.length} / ${voices.length * 48}`);
+              const r = await api<{ results: unknown[] }>("/api/admin/baseline/score", { voice: v, from, count: 8 });
+              results.push(...r.results);
+            }
+            const res = await fetch("/api/admin/baseline/xlsx", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ results }) });
+            if (!res.ok) throw new Error("엑셀을 만들지 못했어요");
+            const a = document.createElement("a"); a.href = URL.createObjectURL(await res.blob()); a.download = "기준음성_채점결과_6명.xlsx"; a.click();
+            setMsg(`기준 음성 ${results.length}개를 채점해 엑셀로 받았어요`);
+          } catch (e) { setMsg((e as Error).message); }
+        }}>기준 음성 채점하고 엑셀 받기</button>
+      </div>
+
+      <div className="card">
         <div style={{ fontWeight: 900 }}>연구 데이터 내려받기</div>
         <a className="btn wide" style={{ marginTop: 10 }} href="/api/admin/export">엑셀 (검사·학습량·연습 기록)</a>
         {isSuper && <button className="btn ghost wide" style={{ marginTop: 8 }} onClick={async () => { try { const r = await api<{ scored: number; left: number }>("/api/admin/rescore", {}); setMsg(`AI 점수가 빠진 녹음 ${r.scored}개를 다시 채점했어요 (남은 것 ${r.left}개)`); } catch (e) { setMsg((e as Error).message); } }}>빠진 AI 점수 다시 채점</button>}
